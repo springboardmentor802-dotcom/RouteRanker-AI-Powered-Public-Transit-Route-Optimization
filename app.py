@@ -1,10 +1,9 @@
 """
 app.py — RouteRanker Streamlit dashboard
-Talks to the FastAPI backend at API_URL.
+Includes API integration, login, and GTFS file uploader.
 """
 
 import os
-import ast
 import requests
 import pandas as pd
 import streamlit as st
@@ -18,7 +17,6 @@ STOPS_CSV = "data/processed/stops_slim.csv"
 
 st.set_page_config(page_title="RouteRanker", layout="wide")
 
-
 # ---------- Session helpers ----------
 def _init_state():
     if "token" not in st.session_state:
@@ -26,13 +24,11 @@ def _init_state():
     if "user" not in st.session_state:
         st.session_state.user = None
 
-
 def api_get(path, params=None):
     headers = {}
     if st.session_state.token:
         headers["Authorization"] = f"Bearer {st.session_state.token}"
     return requests.get(f"{API_URL}{path}", headers=headers, params=params, timeout=60)
-
 
 def api_post(path, json_body):
     headers = {"Content-Type": "application/json"}
@@ -40,15 +36,12 @@ def api_post(path, json_body):
         headers["Authorization"] = f"Bearer {st.session_state.token}"
     return requests.post(f"{API_URL}{path}", headers=headers, json=json_body, timeout=60)
 
-
 _init_state()
-
 
 # ---------- Login screen ----------
 if st.session_state.token is None:
     st.title("🚌 RouteRanker — Sign in")
     st.caption("AI-Powered Public Transit Route Optimization")
-
     tab_login, tab_signup = st.tabs(["Log in", "Sign up"])
 
     with tab_login:
@@ -76,9 +69,7 @@ if st.session_state.token is None:
                 st.rerun()
             else:
                 st.error(f"Signup failed: {r.text}")
-
     st.stop()
-
 
 # ---------- Logged in ----------
 user = st.session_state.user
@@ -88,7 +79,27 @@ if st.sidebar.button("Log out"):
     st.session_state.user = None
     st.rerun()
 
-# Load data from API
+# ---------- GTFS File Uploader (Week 7 Requirement) ----------
+st.sidebar.divider()
+st.sidebar.subheader("📁 Upload GTFS Data")
+uploaded_files = st.sidebar.file_uploader(
+    "Upload raw GTFS .txt files", 
+    accept_multiple_files=True, 
+    type=["txt"]
+)
+
+if uploaded_files:
+    st.sidebar.success(f"Uploaded {len(uploaded_files)} file(s)!")
+    with st.sidebar.expander("Preview Uploaded Data"):
+        for file in uploaded_files:
+            st.write(f"**{file.name}**")
+            try:
+                df_preview = pd.read_csv(file, nrows=5)
+                st.dataframe(df_preview, use_container_width=True)
+            except Exception as e:
+                st.error(f"Error reading {file.name}: {e}")
+
+# ---------- Load data from API ----------
 with st.spinner("Loading routes from API..."):
     r = api_get("/routes", params={"limit": 10000})
     if r.status_code != 200:
@@ -108,7 +119,7 @@ c4.metric("Balanced", int((df["performance"] == "balanced").sum()))
 
 st.divider()
 
-# Tabs
+# ---------- Tabs ----------
 tab1, tab2, tab3, tab4 = st.tabs(["📊 Overview", "🗺️ Map", "⚙️ Optimization", "📈 Simulation"])
 
 with tab1:
