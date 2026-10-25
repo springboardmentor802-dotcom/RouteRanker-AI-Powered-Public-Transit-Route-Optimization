@@ -1,0 +1,6 @@
+,total_trips,total_trips,total_trips,mean_trip_duration_minutes,mean_trip_duration_minutes,mean_trip_duration_minutes,distinct_stops_served,distinct_stops_served,distinct_stops_served,mean_departure_hour,mean_departure_hour,mean_departure_hour,mean_trip_straight_line_distance_km,mean_trip_straight_line_distance_km,mean_trip_straight_line_distance_km
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+cluster,,,,,,,,,,,,,,,
+0,54,43.46296296296296,22.5,54,52.22897679866231,54.299498746867165,54,29.27777777777778,30.5,54,13.217122702066373,13.007142857142856,54,15.442595335535877,16.635187231924473
+1,357,22.41176470588235,12.0,9,94.94953703703703,95.19166666666666,357,0.907563025210084,0.0,9,13.09537037037037,12.933333333333334,9,20.32963471732551,21.140116170708005
+2,132,47.07575757575758,36.0,132,106.08535310747939,100.81159420289856,132,49.79545454545455,49.0,132,12.966712365898966,13.121022727272727,132,29.23500706955881,26.902253129157266

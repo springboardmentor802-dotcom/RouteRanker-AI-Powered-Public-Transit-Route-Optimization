@@ -1,0 +1,11 @@
+dataset,status,error,duplicate_route_ids,duplicate_trip_ids,duplicate_stop_ids,unknown_trip_refs_in_stop_times,unknown_stop_refs_in_stop_times,unknown_route_refs_in_trips,trips_without_stop_times,invalid_stop_sequence_rows,stops_missing_coordinates,trips_with_unlisted_service_id,calendar_file_present,calendar_dates_file_present,missing_arrival_times,invalid_arrival_time_formats,missing_departure_times,invalid_departure_time_formats,duplicate_trip_sequence_pairs
+Ahmedabad gtfs_compat,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+bangalore mtc,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+bus,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+chennai-unified-gtfs,OK,,0,0,0,0,0,0,0,0,0,0,True,True,0,0,0,0,0
+delhi-dtc-20feb19,OK,,0,0,0,0,0,0,7904,0,0,0,True,False,0,0,0,0,0
+KochiTransport,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+mumbai gtfs_compat,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+pune mdb-3137-202610080025,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+Rajkot gtfs_compat,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,OK,,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0

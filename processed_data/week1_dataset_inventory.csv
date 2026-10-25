@@ -1,0 +1,11 @@
+dataset,routes,trips,stops,stop_time_rows,duplicate_route_ids,duplicate_trip_ids,duplicate_stop_ids,unknown_trip_refs_in_stop_times,unknown_stop_refs_in_stop_times,unknown_route_refs_in_trips,trips_without_stop_times,invalid_stop_sequence_rows,stops_missing_coordinates,trips_with_unlisted_service_id,calendar_file_present,calendar_dates_file_present,missing_arrival_times,invalid_arrival_time_formats,missing_departure_times,invalid_departure_time_formats,duplicate_trip_sequence_pairs
+Ahmedabad gtfs_compat,639,14323,3203,646471,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+bangalore mtc,4434,57836,9960,1540686,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+bus,2403,89393,10559,3724320,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+chennai-unified-gtfs,5402,48435,6542,1389081,0,0,0,0,0,0,0,0,0,0,True,True,0,0,0,0,0
+delhi-dtc-20feb19,543,16562,8374,389145,0,0,0,0,0,0,7904,0,0,0,True,False,0,0,0,0,0
+KochiTransport,473,933,3258,46648,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+mumbai gtfs_compat,935,99080,7506,2655026,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+pune mdb-3137-202610080025,315,10128,6745,429302,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+Rajkot gtfs_compat,150,3168,760,94206,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,1031,44892,5028,1132807,0,0,0,0,0,0,0,0,0,0,True,False,0,0,0,0,0

@@ -1,0 +1,11 @@
+dataset,routes,features_used,clusters_created,silhouette_score,status,error
+Ahmedabad_gtfs_compat,639,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.24280526188687662,SUCCESS,
+bangalore_mtc,4434,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.30691045631982794,SUCCESS,
+bus,2403,"total_trips, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.2784815449681611,SUCCESS,
+chennai-unified-gtfs,5402,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.3217209322800908,SUCCESS,
+delhi-dtc-20feb19,543,"total_trips, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.5212054412930223,SUCCESS,
+KochiTransport,473,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_trip_straight_line_distance_km",3,0.5446917526356635,SUCCESS,
+mumbai_gtfs_compat,935,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.48051952311650514,SUCCESS,
+pune_mdb-3137-202610080025,315,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.37858684530431924,SUCCESS,
+Rajkot_gtfs_compat,150,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.3145033877915799,SUCCESS,
+telangana_opendata_gtfs_tgsrtc_08_february_2026,1031,"total_trips, distinct_directions, mean_trip_duration_minutes, distinct_stops_served, mean_departure_hour, mean_trip_straight_line_distance_km",3,0.36826898195901553,SUCCESS,
