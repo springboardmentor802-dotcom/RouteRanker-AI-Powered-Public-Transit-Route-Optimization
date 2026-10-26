@@ -1,0 +1,11 @@
+﻿dataset,feature_file,route_rows,feature_columns,total_trips_sum,trips_over_review_limit_flagged_sum,trips_with_long_stop_gap_sum,trips_with_raw_times_over_review_limit_sum,trips_missing_endpoint_times_sum,trips_excluded_from_duration_average_sum
+Ahmedabad_gtfs_compat,Ahmedabad_gtfs_compat_route_features.csv,639,60,14323.0,77.0,76.0,35.0,,77.0
+bangalore_mtc,bangalore_mtc_route_features.csv,4434,60,57836.0,1.0,249.0,0.0,,143.0
+bus,bus_route_features.csv,2403,60,89393.0,5.0,1342.0,0.0,,5.0
+chennai-unified-gtfs,chennai-unified-gtfs_route_features.csv,5402,60,48435.0,0.0,93.0,0.0,,4.0
+delhi-dtc-20feb19,delhi-dtc-20feb19_route_features.csv,543,60,16562.0,0.0,0.0,0.0,,7904.0
+KochiTransport,KochiTransport_route_features.csv,473,60,933.0,0.0,0.0,0.0,,0.0
+mumbai_gtfs_compat,mumbai_gtfs_compat_route_features.csv,935,60,99080.0,0.0,109.0,0.0,,2124.0
+pune_mdb-3137-202610080025,pune_mdb-3137-202610080025_route_features.csv,315,60,10128.0,0.0,47.0,0.0,,0.0
+Rajkot_gtfs_compat,Rajkot_gtfs_compat_route_features.csv,150,60,3168.0,0.0,0.0,0.0,,0.0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,telangana_opendata_gtfs_tgsrtc_08_february_2026_route_features.csv,1031,60,44892.0,23937.0,20039.0,3691.0,,23937.0
