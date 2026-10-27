@@ -1,0 +1,12 @@
+
+RouteRanker - Milestone 1 Data Summary
+======================================
+
+Route profile rows: 4434
+Routes with scheduled trips: 4416
+Hourly route profile rows: 31799
+Calendar service records: 1
+
+Data source: BMTC GTFS schedule data
+Passenger counts: Not available in the current dataset.
+Note: Scheduled trips and stop events do not represent passenger demand.
