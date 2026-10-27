@@ -1,0 +1,34 @@
+ROUTERANKER ? MILESTONE 1 VALIDATION AUDIT
+Generated: 2026-10-26T14:36:48
+
+Canonical route-feature files found: 10
+Feature columns common to every file: 60
+Distinct feature column names across files: 60
+
+DATASET SUMMARY
+- Ahmedabad_gtfs_compat: 639 route rows; 60 columns; trips=14323.0; >12h review flags=77.0; long-gap flags=76.0
+- bangalore_mtc: 4434 route rows; 60 columns; trips=57836.0; >12h review flags=1.0; long-gap flags=249.0
+- bus: 2403 route rows; 60 columns; trips=89393.0; >12h review flags=5.0; long-gap flags=1342.0
+- chennai-unified-gtfs: 5402 route rows; 60 columns; trips=48435.0; >12h review flags=0.0; long-gap flags=93.0
+- delhi-dtc-20feb19: 543 route rows; 60 columns; trips=16562.0; >12h review flags=0.0; long-gap flags=0.0
+- KochiTransport: 473 route rows; 60 columns; trips=933.0; >12h review flags=0.0; long-gap flags=0.0
+- mumbai_gtfs_compat: 935 route rows; 60 columns; trips=99080.0; >12h review flags=0.0; long-gap flags=109.0
+- pune_mdb-3137-202610080025: 315 route rows; 60 columns; trips=10128.0; >12h review flags=0.0; long-gap flags=47.0
+- Rajkot_gtfs_compat: 150 route rows; 60 columns; trips=3168.0; >12h review flags=0.0; long-gap flags=0.0
+- telangana_opendata_gtfs_tgsrtc_08_february_2026: 1031 route rows; 60 columns; trips=44892.0; >12h review flags=23937.0; long-gap flags=20039.0
+
+FEATURE SCHEMA DIFFERENCES
+- All 10 feature files have matching column names.
+
+KNOWN LIMITATIONS TO RETAIN
+- Delhi: 7,904 of 16,562 trips have no matching stop-time records (47.7%).
+- Telangana: 23,937 trips were flagged above the 12-hour review threshold; this is a review flag, not proof that every trip is invalid.
+- Telangana: 20,039 trips were flagged for long stop gaps by the project's review rule.
+- GTFS schedules alone do not provide actual passenger counts.
+- Existing route-distance estimates should not be described as verified road distances.
+
+INTERPRETATION
+- This audit summarizes existing processed outputs; it does not repair source data.
+- Matching column names do not by themselves prove that feature calculations are correct.
+- The 12-hour and long-gap thresholds are project review rules, not universal GTFS validity rules.
+- Resolve or document the listed limitations before declaring Milestone 1 fully verified.

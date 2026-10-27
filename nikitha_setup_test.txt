@@ -1,0 +1,6 @@
+RouteRanker GitHub Setup
+
+Student: Nikitha Kammadanam
+Branch: student-knikithagoud
+
+Git installation, repository cloning, and individual branch setup completed successfully.
