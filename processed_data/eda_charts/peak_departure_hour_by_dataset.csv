@@ -1,0 +1,11 @@
+dataset,total_scheduled_departures,peak_hour,peak_hour_departures
+Ahmedabad_gtfs_compat,14323,07:00,1072
+bangalore_mtc,57836,08:00,4504
+bus,89393,15:00,5982
+chennai-unified-gtfs,48435,14:00,3071
+delhi-dtc-20feb19,8658,15:00,608
+KochiTransport,933,06:00,933
+mumbai_gtfs_compat,99080,08:00,6485
+pune_mdb-3137-202610080025,10128,08:00,1186
+Rajkot_gtfs_compat,3168,16:00,234
+telangana_opendata_gtfs_tgsrtc_08_february_2026,44892,07:00,3183

@@ -460,10 +460,13 @@ def process_dataset(folder, output_path):
     )
     result = result.merge(visits, on="route_id", how="left")
 
-    te["departure_hour"] = te.first_departure_seconds // 3600
-    te["departure_hour"] = te.departure_hour.where(
-        te.departure_hour.between(0, 23)
-    )
+    te["departure_hour"] = (
+    (te.first_departure_seconds // 3600) % 24
+    ).where(te.first_departure_seconds.notna())
+
+    hours = pd.crosstab(
+        te.route_id, te.departure_hour
+    ).reindex(columns=range(24), fill_value=0)
     hours = pd.crosstab(
         te.route_id, te.departure_hour
     ).reindex(columns=range(24), fill_value=0)
