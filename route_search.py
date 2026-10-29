@@ -7,6 +7,8 @@ import pandas as pd
 BASE_DIR = Path(__file__).resolve().parent
 MAX_DIRECT_DURATION_MINUTES = 24 * 60
 
+
+
 DATASETS = {
     "1": {
         "name": "Telangana (TGSRTC)",
@@ -16,7 +18,41 @@ DATASETS = {
         "name": "Chennai (Unified GTFS)",
         "folder": "chennai-unified-gtfs",
     },
-}
+    "3": {
+        "name": "Ahmedabad",
+        "folder": "Ahmedabad gtfs_compat",
+    },
+    "4": {
+        "name": "Bangalore (MTC)",
+        "folder": "bangalore mtc",
+    },
+    "5": {
+        "name": "Bus Dataset",
+        "folder": "bus",
+    },
+    "6": {
+        "name": "Delhi (DTC)",
+        "folder": "delhi-dtc-20feb19",
+    },
+    "7": {
+        "name": "Kochi Transport",
+        "folder": "KochiTransport",
+    },
+    "8": {
+        "name": "Mumbai",
+        "folder": "mumbai gtfs_compat",
+    },
+    "9": {
+        "name": "Pune",
+        "folder": "pune mdb-3137-202610080025",
+    },
+    "10": {
+        "name": "Rajkot",
+        "folder": "Rajkot gtfs_compat",
+    },
+   }
+
+
 
 
 def load_dataset(folder):
@@ -306,6 +342,7 @@ def choose_stop(stops, label):
     while True:
         query = input(f"\nEnter {label} stop name: ").strip()
 
+
         if not query:
             print("Please enter a stop name.")
             continue
@@ -341,13 +378,14 @@ def choose_stop(stops, label):
 
 def main():
     print("\n=== AI RouteRanker ===")
-    print("1. Telangana (TGSRTC)")
-    print("2. Chennai (Unified GTFS)")
+    print("\nAvailable datasets:")
+    for key, info in DATASETS.items():
+       print(f"{key}. {info['name']}")
 
-    choice = input("Choose dataset (1 or 2): ").strip()
+    choice = input("Choose dataset (1-10): ").strip()
 
     if choice not in DATASETS:
-        print("Invalid selection. Run the program again and choose 1 or 2.")
+        print("Invalid selection. Choose a dataset number from 1 to 10.")
         return
 
     dataset_info = DATASETS[choice]
