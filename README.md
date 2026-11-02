@@ -259,6 +259,8 @@ route-search results.
 -   Clustering results depend on selected features, preprocessing, and
     parameter choices; they require interpretation and validation.
 -   Multi-city support and travel-time validation are ongoing tasks.
+- **Delhi GTFS data:** 7,904 out of 16,562 trips (47.72%) have no corresponding stop-time records. These trips cannot be used for analyses requiring stop-level information.
+- **Passenger data:** Passenger counts are not available in the collected GTFS feeds. Scheduled departures represent service frequency, not actual passenger demand.
 
 ## Next steps
 

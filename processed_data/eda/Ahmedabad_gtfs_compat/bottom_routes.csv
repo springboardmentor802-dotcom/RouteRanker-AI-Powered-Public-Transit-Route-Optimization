@@ -1,0 +1,11 @@
+route_id,total_trips,distinct_stops_served,mean_trip_duration_minutes,mean_trip_straight_line_distance_km
+Kalol To Pathikashram Via Sardhav,0,0,,
+Mansa To Pathikashram,0,0,,
+Pathikashram To Kalol Via Sardhav,0,0,,
+Pathikashram To Mansa,0,0,,
+Pathikashram To Pundhara,0,0,,
+Pundhara To Pathikashram,0,0,,
+109-3,1,24,30.0,10.235533959949489
+109-5,1,56,100.0,64.17650193298097
+116-2,1,17,30.0,5.10732670976527
+117-1,1,21,35.0,6.156831386482042

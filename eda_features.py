@@ -1,638 +1,1032 @@
-from pathlib import Path
 
+from pathlib import Path
+from itertools import combinations
+
+import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
 
-# --------------------------------------------------
+# ============================================================
 # 1. CONFIGURATION
-# --------------------------------------------------
+# ============================================================
 
-DATA_FILE = Path(
-    "processed_data/"
-    "telangana_opendata_gtfs_tgsrtc_08_february_2026_route_features.csv"
-)
+BASE_DIR = Path(".")
+DATASET_DIR = BASE_DIR / "dataset"
+FEATURE_DIR = BASE_DIR / "processed_data"
+OUTPUT_DIR = FEATURE_DIR / "eda"
 
-OUTPUT_DIR = Path("processed_data/eda_charts")
+EXPECTED_DATASETS = 10
+LOW_SERVICE_QUANTILE = 0.25
+OVERLAP_THRESHOLD = 0.30
+MIN_SHARED_STOPS = 3
+CHART_DPI = 150
+
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-# --------------------------------------------------
-# 2. LOAD DATASET
-# --------------------------------------------------
+# The extra Telangana feature file is not one of the
+# 10 canonical dataset feature files.
+EXCLUDED_FEATURE_FILES = {
+    "telangana_route_features.csv"
+}
 
-def main():
-    if not DATA_FILE.exists():
-        raise FileNotFoundError(
-            f"Feature dataset not found: {DATA_FILE}\n"
-            "Check the filename and processed_data folder."
-        )
+HOURLY_COLUMNS = [
+    f"departures_hour_{hour:02d}"
+    for hour in range(24)
+]
 
-    df = pd.read_csv(DATA_FILE)
 
-    print("=" * 60)
-    print("ROUTE RANKER - EXPLORATORY DATA ANALYSIS")
-    print("=" * 60)
+# ============================================================
+# 2. GENERAL HELPERS
+# ============================================================
 
-    print(f"\nDataset shape: {df.shape}")
-    print(f"Number of routes: {df['route_id'].nunique()}")
+def save_chart(filename):
+    """Save the current Matplotlib chart."""
+    plt.tight_layout()
+    plt.savefig(filename, dpi=CHART_DPI, bbox_inches="tight")
+    plt.close()
 
-    # Check the columns needed by this script.
-    required_columns = [
-        "route_id",
-        "total_trips",
-        "distinct_stops_served",
-        "mean_trip_duration_minutes",
-        "mean_trip_straight_line_distance_km",
-    ]
 
-    missing_columns = [
+def read_csv_required(path, required_columns):
+    """Read a CSV and check its required columns."""
+    if not path.exists():
+        raise FileNotFoundError(f"File not found: {path}")
+
+    df = pd.read_csv(path)
+
+    missing = [
         column for column in required_columns
         if column not in df.columns
     ]
 
-    if missing_columns:
+    if missing:
         raise ValueError(
-            f"Required columns missing from CSV: {missing_columns}"
+            f"{path.name} is missing columns: {missing}"
         )
 
-    # --------------------------------------------------
-    # 3. NUMERICAL SUMMARY
-    # --------------------------------------------------
+    return df
 
-    print("\n1. NUMERICAL SUMMARY")
 
-    numeric = df.select_dtypes(include="number")
-    print(numeric.describe().round(2).to_string())
+def safe_number(value):
+    """Convert a value to a number or return NaN."""
+    return pd.to_numeric(value, errors="coerce")
 
-    # --------------------------------------------------
-    # 4. MISSING VALUES
-    # --------------------------------------------------
 
-    print("\n2. MISSING VALUES")
+def parse_gtfs_time(value):
+    """
+    Convert GTFS HH:MM:SS into seconds.
 
-    missing = df.isnull().sum()
-    missing = missing[missing > 0]
+    GTFS permits hours greater than 24, so do not use
+    datetime.time or reject values such as 25:10:00.
+    """
+    if pd.isna(value):
+        return np.nan
 
-    if missing.empty:
-        print("No missing values.")
-    else:
-        print(missing.to_string())
+    try:
+        parts = str(value).strip().split(":")
 
-    # --------------------------------------------------
-    # 5. ROUTES WITH MOST SCHEDULED TRIPS
-    # --------------------------------------------------
+        if len(parts) != 3:
+            return np.nan
 
-    route_columns = [
-        "route_id",
-        "total_trips",
-        "distinct_stops_served",
-        "mean_trip_duration_minutes",
-        "mean_trip_straight_line_distance_km",
-    ]
+        hours, minutes, seconds = map(int, parts)
 
-    print("\n3. ROUTES WITH MOST SCHEDULED TRIPS")
+        if hours < 0 or not (0 <= minutes < 60):
+            return np.nan
 
-    print(
-        df.nlargest(10, "total_trips")[route_columns]
-        .to_string(index=False)
+        if not (0 <= seconds < 60):
+            return np.nan
+
+        return hours * 3600 + minutes * 60 + seconds
+
+    except (TypeError, ValueError):
+        return np.nan
+
+
+def get_feature_files():
+    """Find the 10 intended route-feature CSV files."""
+    files = sorted(
+        path
+        for path in FEATURE_DIR.glob("*_route_features.csv")
+        if path.name not in EXCLUDED_FEATURE_FILES
+        and "_train_features" not in path.name
+        and "_validation_features" not in path.name
     )
 
-    # --------------------------------------------------
-    # 6. ROUTES WITH FEWEST SCHEDULED TRIPS
-    # --------------------------------------------------
-
-    print("\n4. ROUTES WITH FEWEST SCHEDULED TRIPS")
-
-    print(
-        df.nsmallest(10, "total_trips")[route_columns]
-        .to_string(index=False)
-    )
-
-    # --------------------------------------------------
-    # 7. CHART 1 - TRIP COUNT DISTRIBUTION
-    # --------------------------------------------------
-
-    plt.figure(figsize=(9, 5))
-
-    plt.hist(
-        df["total_trips"].dropna(),
-        bins=40
-    )
-
-    plt.title("Distribution of Scheduled Trips per Route")
-    plt.xlabel("Scheduled trips per route")
-    plt.ylabel("Number of routes")
-    plt.tight_layout()
-
-    plt.savefig(
-        OUTPUT_DIR / "trip_distribution.png",
-        dpi=150
-    )
-    plt.close()
-
-    # --------------------------------------------------
-    # 8. CHART 2 - DISTANCE DISTRIBUTION
-    # --------------------------------------------------
-
-    distance = df[
-        "mean_trip_straight_line_distance_km"
-    ].dropna()
-
-    plt.figure(figsize=(9, 5))
-
-    plt.hist(distance, bins=40)
-
-    plt.title("Distribution of Mean Estimated Trip Distance")
-    plt.xlabel("Straight-line distance (km)")
-    plt.ylabel("Number of routes")
-    plt.tight_layout()
-
-    plt.savefig(
-        OUTPUT_DIR / "distance_distribution.png",
-        dpi=150
-    )
-    plt.close()
-
-    # --------------------------------------------------
-    # 9. CHART 3 - TRIP DURATION DISTRIBUTION
-    # --------------------------------------------------
-
-    duration = df[
-        "mean_trip_duration_minutes"
-    ].dropna()
-
-    plt.figure(figsize=(9, 5))
-
-    plt.hist(duration, bins=40)
-
-    plt.title("Distribution of Mean Scheduled Trip Duration")
-    plt.xlabel("Duration (minutes)")
-    plt.ylabel("Number of routes")
-    plt.tight_layout()
-
-    plt.savefig(
-        OUTPUT_DIR / "duration_distribution.png",
-        dpi=150
-    )
-    plt.close()
-
-    # --------------------------------------------------
-    # 10. CHART 4 - TRIPS VS DISTANCE
-    # --------------------------------------------------
-
-    plot_data = df.dropna(
-        subset=[
-            "total_trips",
-            "mean_trip_straight_line_distance_km",
-        ]
-    )
-
-    plt.figure(figsize=(9, 5))
-
-    plt.scatter(
-        plot_data["mean_trip_straight_line_distance_km"],
-        plot_data["total_trips"],
-        alpha=0.6,
-    )
-
-    plt.title("Scheduled Trips vs Estimated Distance")
-    plt.xlabel("Mean straight-line distance (km)")
-    plt.ylabel("Scheduled trips per route")
-    plt.tight_layout()
-
-    plt.savefig(
-        OUTPUT_DIR / "trips_vs_distance.png",
-        dpi=150
-    )
-    plt.close()
-
-    # --------------------------------------------------
-    # 11. CHART 5 - TOP 15 ROUTES
-    # --------------------------------------------------
-
-    top_routes = (
-        df.nlargest(15, "total_trips")
-        .sort_values("total_trips")
-    )
-
-    plt.figure(figsize=(10, 7))
-
-    plt.barh(
-        top_routes["route_id"].astype(str),
-        top_routes["total_trips"],
-    )
-
-    plt.title("15 Routes with the Most Scheduled Trips")
-    plt.xlabel("Scheduled trips")
-    plt.ylabel("Route ID")
-    plt.tight_layout()
-
-    plt.savefig(
-        OUTPUT_DIR / "top_routes.png",
-        dpi=150
-    )
-    plt.close()
-
-    # --------------------------------------------------
-    # 12. POTENTIAL ANOMALIES FOR REVIEW
-    # --------------------------------------------------
-
-    flags = df[
-        (
-            df["mean_trip_straight_line_distance_km"] > 100
-        )
-        | (
-            df["mean_trip_duration_minutes"] > 600
-        )
-        | (
-            df["mean_trip_duration_minutes"] <= 0
-        )
-        | (
-            df["mean_trip_duration_minutes"].isna()
-        )
-    ].copy()
-
-    flags.to_csv(
-        OUTPUT_DIR / "routes_to_review.csv",
-        index=False
-    )
-
-    print("\n5. POTENTIAL ANOMALIES")
-    print(f"Routes flagged for review: {len(flags)}")
-    print(
-        "Saved details to: "
-        f"{OUTPUT_DIR / 'routes_to_review.csv'}"
-    )
-
-    # --------------------------------------------------
-    # 13. HOURLY SCHEDULED DEPARTURES
-    # --------------------------------------------------
-
-    hourly_columns = [
-        f"departures_hour_{hour:02d}"
-        for hour in range(24)
-    ]
-
-    available_hourly_columns = [
-        column for column in hourly_columns
-        if column in df.columns
-    ]
-
-    if available_hourly_columns:
-        hourly_totals = (
-            df[available_hourly_columns]
-            .sum()
+    if len(files) != EXPECTED_DATASETS:
+        raise ValueError(
+            f"Expected {EXPECTED_DATASETS} route-feature files, "
+            f"but found {len(files)}.\n"
+            "Check processed_data and the excluded filenames."
         )
 
-        plt.figure(figsize=(10, 5))
-
-        plt.bar(
-            range(len(hourly_totals)),
-            hourly_totals.values,
-        )
-
-        plt.title("Telangana â€” Scheduled Departures by Hour")
-        plt.xlabel("Hour of day")
-        plt.ylabel("Scheduled departures")
-        plt.xticks(range(24))
-        plt.tight_layout()
-
-        plt.savefig(
-            OUTPUT_DIR / "hourly_scheduled_departures.png",
-            dpi=150
-        )
-        plt.close()
-
-        print(
-            "\nHourly scheduled departures chart created."
-        )
-    else:
-        print(
-            "\nHourly chart skipped: hourly columns not found."
-        )
-
-    # --------------------------------------------------
-    # 14. CROSS-DATASET HOURLY DEPARTURE COMPARISON
-    # --------------------------------------------------
-
-    feature_files = [
-        path for path in sorted(
-            Path("processed_data").glob("*_route_features.csv")
-        )
-        if path.name != "telangana_route_features.csv"
-    ]
-
-    plt.figure(figsize=(14, 7))
-    datasets_plotted = 0
-
-    for file_path in feature_files:
-        dataset_df = pd.read_csv(file_path)
-
-        hour_cols = [
-            f"departures_hour_{hour:02d}"
-            for hour in range(24)
-        ]
-
-        if not all(col in dataset_df.columns for col in hour_cols):
-            continue
-
-        hourly_counts = dataset_df[hour_cols].sum()
-        total_departures = hourly_counts.sum()
-
-        if total_departures <= 0:
-            continue
-
-        hourly_percentages = (
-            hourly_counts / total_departures * 100
-        )
-
-        dataset_name = file_path.stem.replace(
-            "_route_features", ""
-        )
-
-        plt.plot(
-            range(24),
-            hourly_percentages.values,
-            marker="o",
-            markersize=3,
-            linewidth=1.5,
-            label=dataset_name,
-        )
-
-        datasets_plotted += 1
-
-    if datasets_plotted > 0:
-        plt.title("Hourly Scheduled Departure Profile Across Datasets")
-        plt.xlabel("Hour of day")
-        plt.ylabel("Share of scheduled departures (%)")
-        plt.xticks(range(24))
-        plt.grid(axis="y", alpha=0.3)
-        plt.legend(
-            loc="upper left",
-            bbox_to_anchor=(1.02, 1),
-            fontsize=8,
-        )
-        plt.tight_layout()
-
-        plt.savefig(
-            OUTPUT_DIR / "hourly_departure_profile_by_dataset.png",
-            dpi=150,
-            bbox_inches="tight",
-        )
-        plt.close()
-
-        print(
-            f"\nCross-dataset chart created for "
-            f"{datasets_plotted} datasets."
-        )
-    else:
-        plt.close()
-        print("\nCross-dataset chart skipped: no valid datasets found.")
+    return files
 
 
-    # --------------------------------------------------
-    # 15. WEEK 3 - STOP DENSITY AND ROUTE OVERLAP
-    # --------------------------------------------------
+def get_gtfs_folders():
+    """Find GTFS folders containing the four required files."""
+    folders = []
 
-    dataset_root = Path("dataset")
-    heatmap_dir = OUTPUT_DIR / "stop_density"
-    heatmap_dir.mkdir(parents=True, exist_ok=True)
-
-    overlap_results = []
-    low_service_results = []
-
-    for dataset_dir in sorted(dataset_root.iterdir()):
-        if not dataset_dir.is_dir():
-            continue
-
-        stops_file = dataset_dir / "stops.txt"
-        routes_file = dataset_dir / "routes.txt"
-        trips_file = dataset_dir / "trips.txt"
-        stop_times_file = dataset_dir / "stop_times.txt"
-
-        if not all(p.exists() for p in [
-            stops_file, routes_file, trips_file, stop_times_file
-        ]):
-            print(f"Skipping incomplete GTFS folder: {dataset_dir.name}")
-            continue
-
-        print(f"\nWeek 3 analysis: {dataset_dir.name}")
-
-        # A. Geographic stop-density heatmap
-        stops = pd.read_csv(stops_file)
-        required_stop_cols = {"stop_lat", "stop_lon"}
-
-        if required_stop_cols.issubset(stops.columns):
-            coords = stops[["stop_lat", "stop_lon"]].dropna()
-
-            if not coords.empty:
-                plt.figure(figsize=(9, 6))
-                plt.hist2d(
-                    coords["stop_lon"],
-                    coords["stop_lat"],
-                    bins=40,
-                    cmap="hot"
-                )
-                plt.colorbar(label="Stops per geographic grid cell")
-                plt.title(f"Stop Density - {dataset_dir.name}")
-                plt.xlabel("Longitude")
-                plt.ylabel("Latitude")
-                plt.tight_layout()
-
-                safe_name = "".join(
-                    c if c.isalnum() or c in "-_" else "_"
-                    for c in dataset_dir.name
-                )
-                plt.savefig(
-                    heatmap_dir / f"stop_density_{safe_name}.png",
-                    dpi=150
-                )
-                plt.close()
-
-        # B. Routes with relatively few scheduled trips
-        routes = pd.read_csv(routes_file)
-        trips = pd.read_csv(trips_file)
-
-        trip_counts = trips.groupby("route_id").size()
-        low_threshold = trip_counts.quantile(0.25)
-
-        for route_id, count in trip_counts.items():
-            if count <= low_threshold:
-                low_service_results.append({
-                    "dataset": dataset_dir.name,
-                    "route_id": route_id,
-                    "scheduled_trips": int(count),
-                    "review_reason": "In lowest quartile of scheduled trip counts"
-                })
-
-        # C. Candidate route overlaps based on shared stops
-        stop_times = pd.read_csv(
-            stop_times_file,
-            usecols=["trip_id", "stop_id"]
-        )
-
-        trip_routes = trips[["trip_id", "route_id"]].drop_duplicates()
-        trip_stops = stop_times.merge(
-            trip_routes, on="trip_id", how="inner"
-        )
-
-        # Build the set of stops served by each route.
-        route_stops = (
-            trip_stops.groupby("route_id")["stop_id"]
-            .agg(lambda values: set(values.dropna()))
-            .to_dict()
-        )
-
-        route_ids = list(route_stops.keys())
-
-        for i in range(len(route_ids)):
-            for j in range(i + 1, len(route_ids)):
-                route_a = route_ids[i]
-                route_b = route_ids[j]
-
-                stops_a = route_stops[route_a]
-                stops_b = route_stops[route_b]
-
-                shared = stops_a & stops_b
-                if len(shared) < 3:
-                    continue
-
-                union = stops_a | stops_b
-                jaccard = len(shared) / len(union) if union else 0
-
-                if jaccard >= 0.30:
-                    overlap_results.append({
-                        "dataset": dataset_dir.name,
-                        "route_id_a": route_a,
-                        "route_id_b": route_b,
-                        "shared_stop_count": len(shared),
-                        "route_a_stop_count": len(stops_a),
-                        "route_b_stop_count": len(stops_b),
-                        "shared_stop_ratio": round(jaccard, 3)
-                    })
-
-    pd.DataFrame(overlap_results).to_csv(
-        OUTPUT_DIR / "route_overlap_candidates.csv", index=False
-    )
-
-    pd.DataFrame(low_service_results).to_csv(
-        OUTPUT_DIR / "low_service_route_candidates.csv", index=False
-    )
-
-    print(f"\nStop-density heatmaps saved in: {heatmap_dir}")
-    print(f"Overlap candidates found: {len(overlap_results)}")
-    print(f"Low-service candidates flagged: {len(low_service_results)}")
-
-
-    # Refined overlap analysis: compare ordered stop sequences
-
-    from itertools import combinations
-
-    dataset_root = Path("dataset")
-    refined_output = Path("processed_data/eda_charts")
-    refined_output.mkdir(parents=True, exist_ok=True)
-
-    ordered_matches = []
-
-    for folder in sorted(dataset_root.iterdir()):
+    for folder in sorted(DATASET_DIR.iterdir()):
         if not folder.is_dir():
             continue
 
-        required = ["routes.txt", "trips.txt", "stop_times.txt"]
-        if not all((folder / name).exists() for name in required):
+        required = [
+            "stops.txt",
+            "routes.txt",
+            "trips.txt",
+            "stop_times.txt"
+        ]
+
+        if all((folder / name).exists() for name in required):
+            folders.append(folder)
+
+    return folders
+
+
+# ============================================================
+# 3. STATISTICAL EDA FOR EACH FEATURE DATASET
+# ============================================================
+
+def analyze_feature_dataset(feature_file):
+    dataset_name = feature_file.name.replace(
+        "_route_features.csv", ""
+    )
+
+    output_folder = OUTPUT_DIR / dataset_name
+    output_folder.mkdir(parents=True, exist_ok=True)
+
+    df = pd.read_csv(feature_file)
+
+    required_columns = [
+        "route_id",
+        "total_trips",
+        "mean_trip_duration_minutes",
+        "mean_trip_straight_line_distance_km"
+    ]
+
+    missing_columns = [
+        col for col in required_columns
+        if col not in df.columns
+    ]
+
+    if missing_columns:
+        raise ValueError(
+            f"{feature_file.name}: missing columns "
+            f"{missing_columns}"
+        )
+
+    if df.empty:
+        raise ValueError(f"{feature_file.name} is empty.")
+
+    df["total_trips"] = safe_number(df["total_trips"])
+    df["mean_trip_duration_minutes"] = safe_number(
+        df["mean_trip_duration_minutes"]
+    )
+    df["mean_trip_straight_line_distance_km"] = safe_number(
+        df["mean_trip_straight_line_distance_km"]
+    )
+
+    print("\n" + "=" * 70)
+    print(f"EDA: {dataset_name}")
+    print("=" * 70)
+
+    print(f"Dataset shape: {df.shape}")
+    print(f"Number of routes: {df['route_id'].nunique()}")
+
+    # Numerical summary
+    numeric = df.select_dtypes(include="number")
+    numerical_summary = numeric.describe().round(2)
+
+    numerical_summary.to_csv(
+        output_folder / "numerical_summary.csv"
+    )
+
+    print("\nNUMERICAL SUMMARY")
+    #print(numerical_summary.to_string())
+    print("Numerical summary saved to CSV.")
+
+    # Missing values
+    missing = df.isna().sum()
+    missing_report = missing[missing > 0]
+
+    missing.to_csv(
+        output_folder / "missing_values.csv",
+        header=["missing_count"]
+    )
+
+    print("\nMISSING VALUES")
+
+    if missing_report.empty:
+        print("No missing values.")
+    else:
+        #print(missing_report.to_string())
+        print("Missing-value report saved to CSV.")
+
+    # Route table columns
+    route_columns = [
+        col for col in [
+            "route_id",
+            "route_long_name",
+            "total_trips",
+            "distinct_stops_served",
+            "unique_stops",
+            "mean_trip_duration_minutes",
+            "mean_trip_straight_line_distance_km"
+        ]
+        if col in df.columns
+    ]
+
+    # Top routes
+    top_routes = df.nlargest(10, "total_trips")
+
+    top_routes[route_columns].to_csv(
+        output_folder / "top_routes.csv",
+        index=False
+    )
+
+    #print("\nTOP 10 ROUTES BY SCHEDULED TRIPS")
+    #print(top_routes[route_columns].to_string(index=False))
+    print("\nTOP 10 ROUTES BY SCHEDULED TRIPS")
+    print("Top 10 routes saved to CSV.")
+
+    # Bottom routes
+    bottom_routes = df.nsmallest(10, "total_trips")
+
+    bottom_routes[route_columns].to_csv(
+    output_folder / "bottom_routes.csv",
+    index=False
+
+    )
+
+    print("\nBOTTOM 10 ROUTES BY SCHEDULED TRIPS")
+    #print(bottom_routes[route_columns].to_string(index=False))
+    print("Bottom 10 routes saved to CSV.")
+
+    # Chart 1: Scheduled trip distribution
+    values = df["total_trips"].dropna()
+
+    if not values.empty:
+        plt.figure(figsize=(9, 5))
+        plt.hist(values, bins=40)
+        plt.title(f"Scheduled Trip Distribution - {dataset_name}")
+        plt.xlabel("Scheduled trips per route")
+        plt.ylabel("Number of routes")
+
+        save_chart(
+            output_folder / "trip_distribution.png"
+        )
+
+    # Chart 2: Distance distribution
+    values = df[
+        "mean_trip_straight_line_distance_km"
+    ].dropna()
+
+    if not values.empty:
+        plt.figure(figsize=(9, 5))
+        plt.hist(values, bins=40)
+        plt.title(f"Mean Trip Distance - {dataset_name}")
+        plt.xlabel("Estimated straight-line distance (km)")
+        plt.ylabel("Number of routes")
+
+        save_chart(
+            output_folder / "distance_distribution.png"
+        )
+
+    # Chart 3: Duration distribution
+    values = df[
+        "mean_trip_duration_minutes"
+    ].dropna()
+
+    if not values.empty:
+        plt.figure(figsize=(9, 5))
+        plt.hist(values, bins=40)
+        plt.title(f"Mean Trip Duration - {dataset_name}")
+        plt.xlabel("Scheduled duration (minutes)")
+        plt.ylabel("Number of routes")
+
+        save_chart(
+            output_folder / "duration_distribution.png"
+        )
+
+    # Chart 4: Scheduled trips vs estimated distance
+    plot_data = df.dropna(
+        subset=[
+            "total_trips",
+            "mean_trip_straight_line_distance_km"
+        ]
+    )
+
+    if not plot_data.empty:
+        plt.figure(figsize=(9, 5))
+        plt.scatter(
+            plot_data["mean_trip_straight_line_distance_km"],
+            plot_data["total_trips"],
+            alpha=0.6
+        )
+        plt.title(f"Trips vs Distance - {dataset_name}")
+        plt.xlabel("Mean straight-line distance (km)")
+        plt.ylabel("Scheduled trips")
+
+        save_chart(
+            output_folder / "trips_vs_distance.png"
+        )
+
+    # Chart 5: Top 15 routes
+    top_15 = df.nlargest(15, "total_trips").copy()
+    top_15 = top_15.sort_values("total_trips")
+
+    if not top_15.empty:
+        plt.figure(figsize=(10, 7))
+        plt.barh(
+            top_15["route_id"].astype(str),
+            top_15["total_trips"]
+        )
+        plt.title(f"Top 15 Scheduled Routes - {dataset_name}")
+        plt.xlabel("Scheduled trips")
+        plt.ylabel("Route ID")
+
+        save_chart(
+            output_folder / "top_15_routes.png"
+        )
+
+    # Potential anomaly flags
+    flags = df[
+        (df["mean_trip_straight_line_distance_km"] > 100)
+        | (df["mean_trip_duration_minutes"] > 600)
+        | (df["mean_trip_duration_minutes"] <= 0)
+        | (df["mean_trip_duration_minutes"].isna())
+        | (df["mean_trip_straight_line_distance_km"].isna())
+    ].copy()
+
+    flags.to_csv(
+        output_folder / "routes_to_review.csv",
+        index=False
+    )
+
+    print(f"\nPotential routes to review: {len(flags)}")
+
+    return {
+        "dataset": dataset_name,
+        "feature_file": feature_file.name,
+        "routes": int(df["route_id"].nunique()),
+        "rows": int(len(df)),
+        "missing_cells": int(df.isna().sum().sum()),
+        "routes_flagged": int(len(flags))
+    }
+
+
+# ============================================================
+# 4. GTFS DATASET ANALYSIS
+# ============================================================
+
+def analyze_gtfs_dataset(folder):
+    dataset_name = folder.name
+
+    output_folder = OUTPUT_DIR / dataset_name
+    output_folder.mkdir(parents=True, exist_ok=True)
+
+    print("\n" + "=" * 70)
+    print(f"GTFS ANALYSIS: {dataset_name}")
+    print("=" * 70)
+
+    stops = read_csv_required(
+        folder / "stops.txt",
+        ["stop_id", "stop_lat", "stop_lon"]
+    )
+
+    routes = read_csv_required(
+        folder / "routes.txt",
+        ["route_id"]
+    )
+
+    trips = read_csv_required(
+        folder / "trips.txt",
+        ["route_id", "trip_id"]
+    )
+
+    stop_times = read_csv_required(
+        folder / "stop_times.txt",
+        [
+            "trip_id",
+            "stop_id",
+            "stop_sequence",
+            "departure_time"
+        ]
+    )
+
+    # Normalize identifiers
+    stops["stop_id"] = stops["stop_id"].astype(str)
+    trips["trip_id"] = trips["trip_id"].astype(str)
+    trips["route_id"] = trips["route_id"].astype(str)
+    stop_times["trip_id"] = stop_times["trip_id"].astype(str)
+    stop_times["stop_id"] = stop_times["stop_id"].astype(str)
+
+    trips["route_id"] = trips["route_id"].astype(str)
+
+    stop_times["stop_sequence"] = safe_number(
+        stop_times["stop_sequence"]
+    )
+
+    # Dataset summary
+    summary = {
+        "dataset": dataset_name,
+        "routes_in_routes_txt": int(routes["route_id"].nunique()),
+        "routes_with_trips": int(trips["route_id"].nunique()),
+        "trips": int(trips["trip_id"].nunique()),
+        "stops": int(stops["stop_id"].nunique()),
+        "stop_time_rows": int(len(stop_times))
+    }
+
+    # --------------------------------------------------------
+    # 4A. HOURLY SCHEDULED DEPARTURES
+    # --------------------------------------------------------
+
+    first_stops = (
+        stop_times
+        .sort_values(["trip_id", "stop_sequence"])
+        .drop_duplicates("trip_id", keep="first")
+        .copy()
+    )
+
+    first_stops["departure_seconds"] = (
+        first_stops["departure_time"].map(parse_gtfs_time)
+    )
+
+    first_stops = first_stops.dropna(
+        subset=["departure_seconds"]
+    )
+
+      # Convert GTFS time into clock hour (0–23).
+    # Example: 24:30 -> 00:30, 25:30 -> 01:30.
+    first_stops["gtfs_hour"] = (
+        first_stops["departure_seconds"] // 3600
+    ).astype(int)
+
+    first_stops["hour"] = (
+        first_stops["gtfs_hour"] % 24
+    )
+
+    hourly = (
+        first_stops.groupby("hour")
+        .size()
+        .reindex(range(24), fill_value=0)
+    )
+
+    # Retain a diagnostic count of departures beyond hour 23.
+    after_23 = int(
+        (first_stops["gtfs_hour"] >= 24).sum()
+    )
+
+    hourly_report = pd.DataFrame({
+    "dataset": dataset_name,
+    "hour": range(24),
+    "scheduled_departures": hourly.values
+})
+
+    hourly_report.to_csv(
+        output_folder / "hourly_scheduled_departures.csv",
+        index=False
+    )
+
+    plt.figure(figsize=(11, 5))
+    plt.plot(
+        hourly_report["hour"],
+        hourly_report["scheduled_departures"],
+        marker="o"
+    )
+    plt.title(f"Hourly Scheduled Departures - {dataset_name}")
+    plt.xlabel("Hour of day")
+    plt.ylabel("Scheduled departures")
+    plt.xticks(range(24))
+    save_chart(
+        output_folder / "hourly_scheduled_departures.png"
+    )
+
+    summary["departures_after_hour_23"] = after_23
+
+    # --------------------------------------------------------
+    # 4B. STOP DENSITY HEATMAP
+    # --------------------------------------------------------
+
+    stops["stop_lat"] = safe_number(stops["stop_lat"])
+    stops["stop_lon"] = safe_number(stops["stop_lon"])
+
+    valid_stops = stops.dropna(
+        subset=["stop_lat", "stop_lon"]
+    )
+
+    if not valid_stops.empty:
+        plt.figure(figsize=(9, 7))
+
+        plt.hist2d(
+            valid_stops["stop_lon"],
+            valid_stops["stop_lat"],
+            bins=40
+        )
+
+        plt.colorbar(label="Number of stops")
+        plt.title(f"Stop Density Heatmap - {dataset_name}")
+        plt.xlabel("Longitude")
+        plt.ylabel("Latitude")
+
+        save_chart(
+            output_folder / "stop_density_heatmap.png"
+        )
+
+    summary["valid_stop_coordinates"] = int(len(valid_stops))
+        # --------------------------------------------------------
+    # 4B. ROUTE DENSITY HEATMAP
+    # --------------------------------------------------------
+
+    route_points = (
+        stop_times[["trip_id", "stop_id"]]
+        .merge(
+            trips[["trip_id", "route_id"]],
+            on="trip_id",
+            how="inner"
+        )
+        .merge(
+            stops[["stop_id", "stop_lat", "stop_lon"]],
+            on="stop_id",
+            how="inner"
+        )
+    )
+
+    route_points["stop_lat"] = safe_number(
+        route_points["stop_lat"]
+    )
+    route_points["stop_lon"] = safe_number(
+        route_points["stop_lon"]
+    )
+
+    route_points = route_points.dropna(
+        subset=["stop_lat", "stop_lon"]
+    )
+
+    if not route_points.empty:
+        plt.figure(figsize=(9, 7))
+
+        plt.hist2d(
+            route_points["stop_lon"],
+            route_points["stop_lat"],
+            bins=40
+        )
+
+        plt.colorbar(label="Scheduled trip stop visits")
+        plt.title(f"Route Activity Density Heatmap - {dataset_name}")
+        plt.xlabel("Longitude")
+        plt.ylabel("Latitude")
+
+        save_chart(
+            output_folder / "route_density_heatmap.png"
+        )
+
+    summary["valid_route_stop_visits"] = int(len(route_points))
+
+    # --------------------------------------------------------
+    # 4C. ROUTE SERVICE SUMMARY
+    # --------------------------------------------------------
+
+    route_trip_counts = (
+        trips.groupby("route_id")["trip_id"]
+        .nunique()
+        .rename("scheduled_trip_count")
+        .reset_index()
+    )
+
+    route_stop_counts = (
+        trips[["route_id", "trip_id"]]
+        .drop_duplicates()
+        .merge(
+            stop_times[["trip_id", "stop_id"]].drop_duplicates(),
+            on="trip_id",
+            how="left"
+        )
+        .groupby("route_id")["stop_id"]
+        .nunique()
+        .rename("distinct_stops_served")
+        .reset_index()
+    )
+
+    route_summary = route_trip_counts.merge(
+        route_stop_counts,
+        on="route_id",
+        how="left"
+    )
+
+    route_summary.insert(0, "dataset", dataset_name)
+
+    route_summary.to_csv(
+        output_folder / "route_service_summary.csv",
+        index=False
+    )
+
+    # Low-service candidates: bottom quartile of scheduled trips.
+    cutoff = route_summary[
+        "scheduled_trip_count"
+    ].quantile(LOW_SERVICE_QUANTILE)
+
+    low_service = route_summary[
+        route_summary["scheduled_trip_count"] <= cutoff
+    ].copy()
+
+    low_service["review_reason"] = (
+        "Bottom quartile of scheduled trip counts"
+    )
+
+    low_service.to_csv(
+        output_folder / "low_service_route_candidates.csv",
+        index=False
+    )
+
+    # --------------------------------------------------------
+    # 4D. SHARED-STOP OVERLAP CANDIDATES
+    # --------------------------------------------------------
+
+    trip_route = trips[
+        ["trip_id", "route_id"]
+    ].drop_duplicates("trip_id")
+
+    stop_route = (
+        stop_times[["trip_id", "stop_id"]]
+        .drop_duplicates()
+        .merge(trip_route, on="trip_id", how="inner")
+    )
+
+    route_stops = (
+        stop_route.groupby("route_id")["stop_id"]
+        .apply(set)
+        .to_dict()
+    )
+
+    # Inverted index avoids comparing every route with every
+    # other route when they share no stops.
+    stop_to_routes = {}
+
+    for route_id, stop_set in route_stops.items():
+        for stop_id in stop_set:
+            stop_to_routes.setdefault(stop_id, set()).add(route_id)
+
+    candidate_pairs = set()
+
+    for route_ids in stop_to_routes.values():
+        if len(route_ids) > 1:
+            candidate_pairs.update(combinations(sorted(route_ids), 2))
+
+    overlap_rows = []
+
+    for route_a, route_b in candidate_pairs:
+        stops_a = route_stops[route_a]
+        stops_b = route_stops[route_b]
+
+        shared = stops_a & stops_b
+
+        if len(shared) < MIN_SHARED_STOPS:
             continue
 
+        union = stops_a | stops_b
+
+        jaccard = len(shared) / len(union) if union else 0
+
+        if jaccard >= OVERLAP_THRESHOLD:
+            overlap_rows.append({
+                "dataset": dataset_name,
+                "route_a": route_a,
+                "route_b": route_b,
+                "shared_stop_count": len(shared),
+                "route_a_stop_count": len(stops_a),
+                "route_b_stop_count": len(stops_b),
+                "jaccard_similarity": round(jaccard, 4),
+                "review_reason": "Shared-stop overlap candidate"
+            })
+
+    overlap_df = pd.DataFrame(overlap_rows)
+
+    overlap_df.to_csv(
+        output_folder / "shared_stop_overlap_candidates.csv",
+        index=False
+    )
+
+    # --------------------------------------------------------
+    # 4E. EXACT ORDERED STOP-SEQUENCE MATCHES
+    # --------------------------------------------------------
+
+    # Sort by trip and stop sequence, then build one ordered
+    # stop pattern per trip.
+    ordered = stop_times.dropna(
+        subset=["stop_sequence"]
+    ).sort_values(
+        ["trip_id", "stop_sequence"]
+    )
+
+    trip_patterns = (
+        ordered.groupby("trip_id")["stop_id"]
+        .agg(tuple)
+        .reset_index(name="stop_pattern")
+    )
+
+    trip_patterns = trip_patterns.merge(
+        trip_route,
+        on="trip_id",
+        how="inner"
+    )
+
+    # Remove duplicate patterns for the same route.
+    route_patterns = (
+        trip_patterns[["route_id", "stop_pattern"]]
+        .drop_duplicates()
+    )
+
+    pattern_to_routes = (
+        route_patterns.groupby("stop_pattern")["route_id"]
+        .apply(lambda values: sorted(set(values)))
+    )
+
+    sequence_rows = []
+
+    for pattern, route_ids in pattern_to_routes.items():
+        if len(route_ids) < 2:
+            continue
+
+        for route_a, route_b in combinations(route_ids, 2):
+            sequence_rows.append({
+                "dataset": dataset_name,
+                "route_a": route_a,
+                "route_b": route_b,
+                "number_of_stops": len(pattern),
+                "ordered_stop_sequence": " -> ".join(pattern),
+                "review_reason": "Exact ordered sequence match"
+            })
+
+    sequence_df = pd.DataFrame(sequence_rows)
+
+    sequence_df.to_csv(
+        output_folder / "ordered_route_sequence_matches.csv",
+        index=False
+    )
+
+    summary["low_service_candidates"] = int(len(low_service))
+    summary["shared_stop_overlap_candidates"] = int(len(overlap_df))
+    summary["ordered_sequence_matches"] = int(len(sequence_df))
+
+    print(f"Routes: {summary['routes_with_trips']}")
+    print(f"Trips: {summary['trips']}")
+    print(f"Stops: {summary['stops']}")
+    print(f"Stop-time rows: {summary['stop_time_rows']}")
+    print(f"Low-service candidates: {len(low_service)}")
+    print(f"Shared-stop candidates: {len(overlap_df)}")
+    print(f"Ordered sequence matches: {len(sequence_df)}")
+
+    return summary, route_summary, hourly_report, low_service, overlap_df, sequence_df
+
+
+# ============================================================
+# 5. COMBINED CROSS-DATASET REPORTS
+# ============================================================
+
+def save_combined_reports(
+    feature_summaries,
+    gtfs_summaries,
+    route_reports,
+    hourly_reports,
+    low_service_reports,
+    overlap_reports,
+    sequence_reports
+):
+    pd.DataFrame(feature_summaries).to_csv(
+        OUTPUT_DIR / "feature_dataset_summary.csv",
+        index=False
+    )
+
+    pd.DataFrame(gtfs_summaries).to_csv(
+        OUTPUT_DIR / "gtfs_dataset_summary.csv",
+        index=False
+    )
+
+    if route_reports:
+        pd.concat(
+            route_reports,
+            ignore_index=True
+        ).to_csv(
+            OUTPUT_DIR / "route_service_summary_all_datasets.csv",
+            index=False
+        )
+
+    if hourly_reports:
+        hourly_all = pd.concat(
+            hourly_reports,
+            ignore_index=True
+        )
+
+        hourly_all.to_csv(
+            OUTPUT_DIR / "hourly_departures_all_datasets.csv",
+            index=False
+        )
+
+        # Compare each dataset as a percentage of its own
+        # daily scheduled departures.
+        pivot = hourly_all.pivot_table(
+            index="hour",
+            columns="dataset",
+            values="scheduled_departures",
+            aggfunc="sum",
+            fill_value=0
+        )
+
+        totals = pivot.sum(axis=0).replace(0, np.nan)
+        percentage = pivot.divide(totals, axis=1) * 100
+
+        percentage.to_csv(
+            OUTPUT_DIR / "hourly_departures_percentage.csv"
+        )
+
+        plt.figure(figsize=(12, 6))
+
+        for column in percentage.columns:
+            plt.plot(
+                percentage.index,
+                percentage[column],
+                marker="o",
+                label=column
+            )
+
+        plt.title("Hourly Scheduled Departure Profile")
+        plt.xlabel("Hour of day")
+        plt.ylabel("Share of daily scheduled departures (%)")
+        plt.xticks(range(24))
+        plt.legend(fontsize=7, ncol=2)
+
+        save_chart(
+            OUTPUT_DIR / "hourly_departures_comparison.png"
+        )
+
+    combined_reports = [
+        (
+            low_service_reports,
+            "low_service_route_candidates_all_datasets.csv"
+        ),
+        (
+            overlap_reports,
+            "shared_stop_overlap_candidates_all_datasets.csv"
+        ),
+        (
+            sequence_reports,
+            "ordered_route_sequence_matches_all_datasets.csv"
+        )
+    ]
+
+    for report_list, filename in combined_reports:
+        if report_list:
+            pd.concat(
+                report_list,
+                ignore_index=True
+            ).to_csv(
+                OUTPUT_DIR / filename,
+                index=False
+            )
+
+
+# ============================================================
+# 6. MAIN EXECUTION
+# ============================================================
+
+def main():
+    print("\n" + "=" * 70)
+    print("ROUTERANKER - MULTI-DATASET EXPLORATORY DATA ANALYSIS")
+    print("=" * 70)
+
+    if not FEATURE_DIR.exists():
+        raise FileNotFoundError(
+            f"Feature directory not found: {FEATURE_DIR}"
+        )
+
+    if not DATASET_DIR.exists():
+        raise FileNotFoundError(
+            f"Dataset directory not found: {DATASET_DIR}"
+        )
+
+    feature_files = get_feature_files()
+    gtfs_folders = get_gtfs_folders()
+
+    print(f"\nFeature datasets found: {len(feature_files)}")
+    print(f"GTFS folders found: {len(gtfs_folders)}")
+
+    if len(gtfs_folders) != EXPECTED_DATASETS:
+        raise ValueError(
+            f"Expected {EXPECTED_DATASETS} complete GTFS folders, "
+            f"but found {len(gtfs_folders)}."
+        )
+
+    feature_summaries = []
+    gtfs_summaries = []
+
+    route_reports = []
+    hourly_reports = []
+    low_service_reports = []
+    overlap_reports = []
+    sequence_reports = []
+
+    errors = []
+
+    # Feature-level statistical EDA
+    for feature_file in feature_files:
         try:
-            routes = pd.read_csv(folder / "routes.txt", low_memory=False)
-            trips = pd.read_csv(folder / "trips.txt", low_memory=False)
-            stop_times = pd.read_csv(folder / "stop_times.txt", low_memory=False)
+            result = analyze_feature_dataset(feature_file)
+            feature_summaries.append(result)
 
-            needed_routes = {"route_id"}
-            needed_trips = {"route_id", "trip_id"}
-            needed_times = {"trip_id", "stop_id", "stop_sequence"}
+        except Exception as error:
+            errors.append({
+                "stage": "feature_eda",
+                "dataset": feature_file.name,
+                "error": str(error)
+            })
 
-            if not needed_routes.issubset(routes.columns):
-                continue
-            if not needed_trips.issubset(trips.columns):
-                continue
-            if not needed_times.issubset(stop_times.columns):
-                continue
-
-            # Build each trip's ordered sequence of stops.
-            stop_times["stop_sequence"] = pd.to_numeric(
-                stop_times["stop_sequence"], errors="coerce"
-            )
-            stop_times = stop_times.dropna(
-                subset=["trip_id", "stop_id", "stop_sequence"]
-            ).sort_values(["trip_id", "stop_sequence"])
-
-            trip_sequences = (
-                stop_times.groupby("trip_id")["stop_id"]
-                .agg(tuple)
-                .reset_index(name="stop_sequence_pattern")
+            print(
+                f"\nFAILED feature EDA: {feature_file.name}"
+                f"\nReason: {error}"
             )
 
-            trip_patterns = trips[["route_id", "trip_id"]].merge(
-                trip_sequences, on="trip_id", how="inner"
+    # GTFS-level analysis
+    for folder in gtfs_folders:
+        try:
+            (
+                summary,
+                route_summary,
+                hourly,
+                low_service,
+                overlap,
+                sequences
+            ) = analyze_gtfs_dataset(folder)
+
+            gtfs_summaries.append(summary)
+            route_reports.append(route_summary)
+            hourly_reports.append(hourly)
+            low_service_reports.append(low_service)
+            overlap_reports.append(overlap)
+            sequence_reports.append(sequences)
+
+        except Exception as error:
+            errors.append({
+                "stage": "gtfs_eda",
+                "dataset": folder.name,
+                "error": str(error)
+            })
+
+            print(
+                f"\nFAILED GTFS analysis: {folder.name}"
+                f"\nReason: {error}"
             )
 
-            # Ignore very short patterns to reduce trivial matches.
-            trip_patterns = trip_patterns[
-                trip_patterns["stop_sequence_pattern"].map(len) >= 3
-            ]
+    # Save reports even if one dataset fails, so failures
+    # and partial results remain available for inspection.
+    save_combined_reports(
+        feature_summaries,
+        gtfs_summaries,
+        route_reports,
+        hourly_reports,
+        low_service_reports,
+        overlap_reports,
+        sequence_reports
+    )
 
-            # One route may have many trips with the same pattern.
-            route_patterns = trip_patterns.drop_duplicates(
-                ["route_id", "stop_sequence_pattern"]
-            )
+    error_df = pd.DataFrame(errors)
 
-            route_info_columns = [
-                c for c in
-                ["route_id", "route_short_name", "route_long_name", "route_type"]
-                if c in routes.columns
-            ]
-            route_info = routes[route_info_columns].drop_duplicates("route_id")
+    error_df.to_csv(
+        OUTPUT_DIR / "errors_and_skips.csv",
+        index=False
+    )
 
-            # Find identical ordered patterns assigned to different route IDs.
-            for pattern, group in route_patterns.groupby(
-                "stop_sequence_pattern", sort=False
-            ):
-                route_ids = sorted(group["route_id"].dropna().unique(), key=str)
+    # Final summary
+    print("\n" + "=" * 70)
+    print("FINAL EDA SUMMARY")
+    print("=" * 70)
 
-                if len(route_ids) < 2:
-                    continue
+    print(
+        f"Feature datasets successful: "
+        f"{len(feature_summaries)} / {EXPECTED_DATASETS}"
+    )
 
-                for route_a, route_b in combinations(route_ids, 2):
-                    ordered_matches.append({
-                        "dataset": folder.name,
-                        "route_id_a": route_a,
-                        "route_id_b": route_b,
-                        "ordered_stop_count": len(pattern),
-                        "ordered_stop_sequence": " -> ".join(map(str, pattern)),
-                    })
+    print(
+        f"GTFS datasets successful: "
+        f"{len(gtfs_summaries)} / {EXPECTED_DATASETS}"
+    )
 
-            print(f"Ordered sequence analysis completed: {folder.name}")
+    print(f"Errors: {len(errors)}")
+    print(f"Output directory: {OUTPUT_DIR.resolve()}")
 
-        except Exception as exc:
-            print(f"Skipped {folder.name}: {exc}")
+    if (
+        len(feature_summaries) != EXPECTED_DATASETS
+        or len(gtfs_summaries) != EXPECTED_DATASETS
+        or errors
+    ):
+        raise SystemExit(
+            "\nEDA did not complete successfully for all datasets. "
+            "Check errors_and_skips.csv before submission."
+        )
 
-    ordered_path = refined_output / "ordered_route_sequence_matches.csv"
-    pd.DataFrame(ordered_matches).to_csv(ordered_path, index=False)
-
-    print(f"Exact ordered-sequence matches: {len(ordered_matches)}")
-    print(f"Refined overlap report saved to: {ordered_path}")
-
-
-    # --------------------------------------------------
-    # 16. COMPLETION
-    # --------------------------------------------------
-
-    print("\n" + "=" * 60)
-    print("EDA COMPLETED SUCCESSFULLY")
-    print("=" * 60)
-
-    print(f"Charts and review file saved in:\n{OUTPUT_DIR.resolve()}")
+    print("\nSUCCESS: EDA completed for all 10 datasets.")
+    print("Review the generated CSV reports and charts.")
 
 
 if __name__ == "__main__":

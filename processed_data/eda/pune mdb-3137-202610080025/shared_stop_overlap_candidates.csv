@@ -1,0 +1,568 @@
+dataset,route_a,route_b,shared_stop_count,route_a_stop_count,route_b_stop_count,jaccard_similarity,review_reason
+pune mdb-3137-202610080025,358,370,92,98,122,0.7188,Shared-stop overlap candidate
+pune mdb-3137-202610080025,322,354,65,100,117,0.4276,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,97,45,111,63,0.3488,Shared-stop overlap candidate
+pune mdb-3137-202610080025,180,301A,34,58,59,0.4096,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,66,55,84,119,0.3716,Shared-stop overlap candidate
+pune mdb-3137-202610080025,193,67,77,143,79,0.531,Shared-stop overlap candidate
+pune mdb-3137-202610080025,43,44,95,124,120,0.6376,Shared-stop overlap candidate
+pune mdb-3137-202610080025,47,52A,52,72,140,0.325,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,371,75,114,149,0.3989,Shared-stop overlap candidate
+pune mdb-3137-202610080025,298,348,46,92,83,0.3566,Shared-stop overlap candidate
+pune mdb-3137-202610080025,324,380,46,79,99,0.3485,Shared-stop overlap candidate
+pune mdb-3137-202610080025,87,87A,44,54,87,0.4536,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305B,341,74,122,90,0.5362,Shared-stop overlap candidate
+pune mdb-3137-202610080025,RATRANI 3,RATRANI 4,18,30,30,0.4286,Shared-stop overlap candidate
+pune mdb-3137-202610080025,108,94,46,56,78,0.5227,Shared-stop overlap candidate
+pune mdb-3137-202610080025,216,2A,25,40,32,0.5319,Shared-stop overlap candidate
+pune mdb-3137-202610080025,115,333,64,106,112,0.4156,Shared-stop overlap candidate
+pune mdb-3137-202610080025,332,341,41,60,90,0.3761,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,233B,109,131,164,0.586,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,86,78,157,110,0.4127,Shared-stop overlap candidate
+pune mdb-3137-202610080025,281,METRO SHUTTLE 2,36,111,37,0.3214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,303A,367,47,71,98,0.3852,Shared-stop overlap candidate
+pune mdb-3137-202610080025,METRO SHUTTLE 17,RATRANI 3,18,39,30,0.3529,Shared-stop overlap candidate
+pune mdb-3137-202610080025,348,35,35,83,54,0.3431,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,70,108,131,184,0.5217,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,233A,105,131,183,0.5024,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140A,172,42,60,69,0.4828,Shared-stop overlap candidate
+pune mdb-3137-202610080025,199,203,33,87,48,0.3235,Shared-stop overlap candidate
+pune mdb-3137-202610080025,15,51,45,97,78,0.3462,Shared-stop overlap candidate
+pune mdb-3137-202610080025,184,67,37,56,79,0.3776,Shared-stop overlap candidate
+pune mdb-3137-202610080025,24A,RATRANI 2,40,97,43,0.4,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,279,106,131,167,0.5521,Shared-stop overlap candidate
+pune mdb-3137-202610080025,108,81,37,56,67,0.4302,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11C,2A,28,89,32,0.3011,Shared-stop overlap candidate
+pune mdb-3137-202610080025,345,380,43,74,99,0.3308,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119,219,64,84,118,0.4638,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,233B,135,212,164,0.5602,Shared-stop overlap candidate
+pune mdb-3137-202610080025,47,52,52,72,101,0.4298,Shared-stop overlap candidate
+pune mdb-3137-202610080025,301A,RATRANI 3,30,59,30,0.5085,Shared-stop overlap candidate
+pune mdb-3137-202610080025,86,94,50,110,78,0.3623,Shared-stop overlap candidate
+pune mdb-3137-202610080025,236,24,42,91,74,0.3415,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,83,56,84,145,0.3237,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,235,32,48,85,0.3168,Shared-stop overlap candidate
+pune mdb-3137-202610080025,209,209A,71,95,107,0.542,Shared-stop overlap candidate
+pune mdb-3137-202610080025,85,METRO SHUTTLE 2,36,85,37,0.4186,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,279,104,212,167,0.3782,Shared-stop overlap candidate
+pune mdb-3137-202610080025,92,95,30,74,44,0.3409,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331,331A,63,68,111,0.5431,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,323,37,58,93,0.3246,Shared-stop overlap candidate
+pune mdb-3137-202610080025,131,24A,57,100,97,0.4071,Shared-stop overlap candidate
+pune mdb-3137-202610080025,163,234,41,64,64,0.4713,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119A,151,41,85,70,0.3596,Shared-stop overlap candidate
+pune mdb-3137-202610080025,K7,METRO SHUTTLE 2,31,49,37,0.5636,Shared-stop overlap candidate
+pune mdb-3137-202610080025,199,64M,46,87,77,0.3898,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207,301A,42,106,59,0.3415,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,85,48,83,85,0.4,Shared-stop overlap candidate
+pune mdb-3137-202610080025,303A,367M,47,71,96,0.3917,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305B,342,42,122,60,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,72,46,83,97,0.3433,Shared-stop overlap candidate
+pune mdb-3137-202610080025,316,74,71,121,122,0.4128,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,METRO SHUTTLE 2,35,97,37,0.3535,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2A,RATRANI 1,29,32,44,0.617,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,203,44,120,48,0.3548,Shared-stop overlap candidate
+pune mdb-3137-202610080025,332,342,49,60,60,0.6901,Shared-stop overlap candidate
+pune mdb-3137-202610080025,107,91,38,111,43,0.3276,Shared-stop overlap candidate
+pune mdb-3137-202610080025,302,331B,35,48,103,0.3017,Shared-stop overlap candidate
+pune mdb-3137-202610080025,314,369,48,98,84,0.3582,Shared-stop overlap candidate
+pune mdb-3137-202610080025,216,38,27,40,38,0.5294,Shared-stop overlap candidate
+pune mdb-3137-202610080025,158,24A,42,61,97,0.3621,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,85,59,97,85,0.4797,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,305B,109,114,122,0.8583,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,84A,55,84,102,0.4198,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,279,105,155,167,0.4839,Shared-stop overlap candidate
+pune mdb-3137-202610080025,131,158A,46,100,68,0.377,Shared-stop overlap candidate
+pune mdb-3137-202610080025,17,47,37,71,72,0.3491,Shared-stop overlap candidate
+pune mdb-3137-202610080025,148,148A,77,100,117,0.55,Shared-stop overlap candidate
+pune mdb-3137-202610080025,H11,H3,17,37,28,0.3542,Shared-stop overlap candidate
+pune mdb-3137-202610080025,149,200,90,166,129,0.439,Shared-stop overlap candidate
+pune mdb-3137-202610080025,317,366,41,97,79,0.3037,Shared-stop overlap candidate
+pune mdb-3137-202610080025,85,97,38,85,63,0.3455,Shared-stop overlap candidate
+pune mdb-3137-202610080025,65A,67A,74,193,109,0.3246,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,133A,43,48,59,0.6719,Shared-stop overlap candidate
+pune mdb-3137-202610080025,234,235,42,64,85,0.3925,Shared-stop overlap candidate
+pune mdb-3137-202610080025,95,99,31,44,72,0.3647,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,RATRANI 7,56,111,95,0.3733,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,69,107,131,126,0.7133,Shared-stop overlap candidate
+pune mdb-3137-202610080025,301,67A,40,62,109,0.3053,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331A,344,65,111,139,0.3514,Shared-stop overlap candidate
+pune mdb-3137-202610080025,15,301A,38,97,59,0.322,Shared-stop overlap candidate
+pune mdb-3137-202610080025,301,RATRANI 3,29,62,30,0.4603,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,72,65,119,97,0.4305,Shared-stop overlap candidate
+pune mdb-3137-202610080025,204,298,50,102,92,0.3472,Shared-stop overlap candidate
+pune mdb-3137-202610080025,158,158A,47,61,68,0.5732,Shared-stop overlap candidate
+pune mdb-3137-202610080025,368,371,105,177,149,0.4751,Shared-stop overlap candidate
+pune mdb-3137-202610080025,151,153,39,70,92,0.3171,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,305A,70,87,114,0.5344,Shared-stop overlap candidate
+pune mdb-3137-202610080025,130,290,19,37,38,0.3393,Shared-stop overlap candidate
+pune mdb-3137-202610080025,5,RATRANI 2,25,27,43,0.5556,Shared-stop overlap candidate
+pune mdb-3137-202610080025,228,44,77,173,120,0.3565,Shared-stop overlap candidate
+pune mdb-3137-202610080025,141,39,28,40,49,0.459,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,RATRANI 7,58,119,95,0.3718,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,17,32,61,71,0.32,Shared-stop overlap candidate
+pune mdb-3137-202610080025,352,359A,58,90,119,0.3841,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,231,106,131,212,0.4473,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,227A,125,131,155,0.7764,Shared-stop overlap candidate
+pune mdb-3137-202610080025,157,165,24,61,43,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,297,2A,29,38,32,0.7073,Shared-stop overlap candidate
+pune mdb-3137-202610080025,24,24A,48,74,97,0.3902,Shared-stop overlap candidate
+pune mdb-3137-202610080025,262,329,58,123,78,0.4056,Shared-stop overlap candidate
+pune mdb-3137-202610080025,374,374A,33,39,41,0.7021,Shared-stop overlap candidate
+pune mdb-3137-202610080025,216,297,26,40,38,0.5,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,70,130,157,184,0.6161,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,233A,120,157,183,0.5455,Shared-stop overlap candidate
+pune mdb-3137-202610080025,281,337,58,111,134,0.3102,Shared-stop overlap candidate
+pune mdb-3137-202610080025,203,205,41,48,110,0.3504,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,368,75,114,177,0.3472,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84,85,58,135,85,0.358,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331B,362,48,103,64,0.4034,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,232,96,155,157,0.4444,Shared-stop overlap candidate
+pune mdb-3137-202610080025,120,370,52,81,122,0.3444,Shared-stop overlap candidate
+pune mdb-3137-202610080025,52,52A,101,101,140,0.7214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,216,RATRANI 1,30,40,44,0.5556,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,2A,17,18,32,0.5152,Shared-stop overlap candidate
+pune mdb-3137-202610080025,355M,N16,26,70,37,0.321,Shared-stop overlap candidate
+pune mdb-3137-202610080025,210,212,126,136,188,0.6364,Shared-stop overlap candidate
+pune mdb-3137-202610080025,199,64,47,87,111,0.3113,Shared-stop overlap candidate
+pune mdb-3137-202610080025,203,301,34,48,62,0.4474,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,281,46,66,111,0.3511,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305B,371,75,122,149,0.3827,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,323,40,66,93,0.3361,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,332,38,87,60,0.3486,Shared-stop overlap candidate
+pune mdb-3137-202610080025,100,333,88,95,112,0.7395,Shared-stop overlap candidate
+pune mdb-3137-202610080025,292,61,42,70,104,0.3182,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11C,RATRANI 1,43,89,44,0.4778,Shared-stop overlap candidate
+pune mdb-3137-202610080025,358A,359A,55,109,119,0.3179,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,38,23,45,38,0.3833,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84A,METRO SHUTTLE 2,36,102,37,0.3495,Shared-stop overlap candidate
+pune mdb-3137-202610080025,344,380,57,139,99,0.3149,Shared-stop overlap candidate
+pune mdb-3137-202610080025,235,24A,47,85,97,0.3481,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,METRO SHUTTLE 2,31,84,37,0.3444,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,139,59,68,120,0.4574,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,341,70,87,90,0.6542,Shared-stop overlap candidate
+pune mdb-3137-202610080025,204,METRO SHUTTLE 17,38,102,39,0.3689,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,317,41,66,97,0.3361,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,72,46,77,97,0.3594,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84A,85,61,102,85,0.4841,Shared-stop overlap candidate
+pune mdb-3137-202610080025,147,162,69,131,161,0.3094,Shared-stop overlap candidate
+pune mdb-3137-202610080025,341,342,44,90,60,0.4151,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,85,56,84,85,0.4956,Shared-stop overlap candidate
+pune mdb-3137-202610080025,113,21,36,50,68,0.439,Shared-stop overlap candidate
+pune mdb-3137-202610080025,306,372M,50,53,86,0.5618,Shared-stop overlap candidate
+pune mdb-3137-202610080025,85,K7,33,85,49,0.3267,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233B,69,108,164,126,0.5934,Shared-stop overlap candidate
+pune mdb-3137-202610080025,120,358,52,81,98,0.4094,Shared-stop overlap candidate
+pune mdb-3137-202610080025,193,73,96,143,136,0.5246,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,337,52,68,134,0.3467,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,262,63,120,123,0.35,Shared-stop overlap candidate
+pune mdb-3137-202610080025,302,331,36,48,68,0.45,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,279,106,139,167,0.53,Shared-stop overlap candidate
+pune mdb-3137-202610080025,281,282,81,111,99,0.6279,Shared-stop overlap candidate
+pune mdb-3137-202610080025,355A,355M,68,94,70,0.7083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,145,87A,43,64,87,0.3981,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118A,55,23,36,46,0.3898,Shared-stop overlap candidate
+pune mdb-3137-202610080025,299,42,74,93,105,0.5968,Shared-stop overlap candidate
+pune mdb-3137-202610080025,12,13,28,53,45,0.4,Shared-stop overlap candidate
+pune mdb-3137-202610080025,200,315,50,129,81,0.3125,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140,39,30,55,49,0.4054,Shared-stop overlap candidate
+pune mdb-3137-202610080025,100,115,53,95,106,0.3581,Shared-stop overlap candidate
+pune mdb-3137-202610080025,358,359A,97,98,119,0.8083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,262,281,64,123,111,0.3765,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,323A,39,68,76,0.3714,Shared-stop overlap candidate
+pune mdb-3137-202610080025,12,METRO SHUTTLE 13,22,53,23,0.4074,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,69,95,157,126,0.5053,Shared-stop overlap candidate
+pune mdb-3137-202610080025,326,334,23,49,35,0.377,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,66,61,111,119,0.3609,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,234,33,48,64,0.4177,Shared-stop overlap candidate
+pune mdb-3137-202610080025,296A,61,74,158,104,0.3936,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,64,46,83,111,0.3108,Shared-stop overlap candidate
+pune mdb-3137-202610080025,301A,64,40,59,111,0.3077,Shared-stop overlap candidate
+pune mdb-3137-202610080025,293,61,82,135,104,0.5223,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,297,20,45,38,0.3175,Shared-stop overlap candidate
+pune mdb-3137-202610080025,323,323A,59,93,76,0.5364,Shared-stop overlap candidate
+pune mdb-3137-202610080025,296,61,72,188,104,0.3273,Shared-stop overlap candidate
+pune mdb-3137-202610080025,313,320,37,85,72,0.3083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,204,208,61,102,148,0.3228,Shared-stop overlap candidate
+pune mdb-3137-202610080025,113,35,25,50,54,0.3165,Shared-stop overlap candidate
+pune mdb-3137-202610080025,193,65A,112,143,193,0.5,Shared-stop overlap candidate
+pune mdb-3137-202610080025,302A,362,35,83,64,0.3125,Shared-stop overlap candidate
+pune mdb-3137-202610080025,83,84A,61,145,102,0.328,Shared-stop overlap candidate
+pune mdb-3137-202610080025,262,317,59,123,97,0.3665,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133A,234,33,59,64,0.3667,Shared-stop overlap candidate
+pune mdb-3137-202610080025,157,236,40,61,91,0.3571,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,342,40,87,60,0.3738,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,83,57,99,145,0.3048,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,283,47,84,56,0.5054,Shared-stop overlap candidate
+pune mdb-3137-202610080025,236,RATRANI 2,39,91,43,0.4105,Shared-stop overlap candidate
+pune mdb-3137-202610080025,154,155,77,93,90,0.7264,Shared-stop overlap candidate
+pune mdb-3137-202610080025,50,52A,78,106,140,0.4643,Shared-stop overlap candidate
+pune mdb-3137-202610080025,312,366,56,89,79,0.5,Shared-stop overlap candidate
+pune mdb-3137-202610080025,5,6,18,27,32,0.439,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,42,60,120,105,0.3636,Shared-stop overlap candidate
+pune mdb-3137-202610080025,339,357,48,118,61,0.3664,Shared-stop overlap candidate
+pune mdb-3137-202610080025,153,200,77,92,129,0.5347,Shared-stop overlap candidate
+pune mdb-3137-202610080025,69,86,86,126,110,0.5733,Shared-stop overlap candidate
+pune mdb-3137-202610080025,100,345,40,95,74,0.3101,Shared-stop overlap candidate
+pune mdb-3137-202610080025,225,333,73,114,112,0.4771,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,METRO SHUTTLE 2,31,73,37,0.3924,Shared-stop overlap candidate
+pune mdb-3137-202610080025,151,29,61,70,89,0.6224,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,139A,69,120,105,0.4423,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,83,59,97,145,0.3224,Shared-stop overlap candidate
+pune mdb-3137-202610080025,165,234,25,43,64,0.3049,Shared-stop overlap candidate
+pune mdb-3137-202610080025,297,RATRANI 1,28,38,44,0.5185,Shared-stop overlap candidate
+pune mdb-3137-202610080025,111M,64,43,74,111,0.3028,Shared-stop overlap candidate
+pune mdb-3137-202610080025,160,169,35,72,51,0.3977,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140A,39,30,60,49,0.3797,Shared-stop overlap candidate
+pune mdb-3137-202610080025,159,159B,105,124,190,0.5024,Shared-stop overlap candidate
+pune mdb-3137-202610080025,185,H9,27,50,28,0.5294,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,157,30,48,61,0.3797,Shared-stop overlap candidate
+pune mdb-3137-202610080025,367,367M,93,98,96,0.9208,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84,RATRANI 7,59,135,95,0.345,Shared-stop overlap candidate
+pune mdb-3137-202610080025,37,RATRANI 1,21,40,44,0.3333,Shared-stop overlap candidate
+pune mdb-3137-202610080025,51,55,30,78,46,0.3191,Shared-stop overlap candidate
+pune mdb-3137-202610080025,69,94,52,126,78,0.3421,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,RATRANI 1,16,18,44,0.3478,Shared-stop overlap candidate
+pune mdb-3137-202610080025,50,52,78,106,101,0.6047,Shared-stop overlap candidate
+pune mdb-3137-202610080025,152,154,57,82,93,0.4831,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,233,126,157,139,0.7412,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,376,40,68,81,0.367,Shared-stop overlap candidate
+pune mdb-3137-202610080025,199,RATRANI 3,29,87,30,0.3295,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207,212,77,106,188,0.3548,Shared-stop overlap candidate
+pune mdb-3137-202610080025,183,67,47,105,79,0.3431,Shared-stop overlap candidate
+pune mdb-3137-202610080025,159B,162,81,190,161,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305B,368,75,122,177,0.3348,Shared-stop overlap candidate
+pune mdb-3137-202610080025,306,372,49,53,87,0.5385,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,133A,34,42,59,0.5075,Shared-stop overlap candidate
+pune mdb-3137-202610080025,47,50,54,72,106,0.4355,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,97,32,73,63,0.3077,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,60,27,40,39,0.5192,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,78,50,97,87,0.3731,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,262,49,66,123,0.35,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,84A,58,111,102,0.3742,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233B,86,79,164,110,0.4051,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,78,46,111,87,0.3026,Shared-stop overlap candidate
+pune mdb-3137-202610080025,141,172,34,40,69,0.4533,Shared-stop overlap candidate
+pune mdb-3137-202610080025,81,94,39,67,78,0.3679,Shared-stop overlap candidate
+pune mdb-3137-202610080025,152,155,50,82,90,0.4098,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,84,55,97,135,0.3107,Shared-stop overlap candidate
+pune mdb-3137-202610080025,78,85,40,87,85,0.303,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2A,38,27,32,38,0.6279,Shared-stop overlap candidate
+pune mdb-3137-202610080025,67A,73,73,109,136,0.4244,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,84A,71,119,102,0.4733,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,78,48,119,87,0.3038,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,283,46,73,56,0.5542,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,371,84,87,149,0.5526,Shared-stop overlap candidate
+pune mdb-3137-202610080025,302A,361,31,83,33,0.3647,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,357,48,99,61,0.4286,Shared-stop overlap candidate
+pune mdb-3137-202610080025,55,57,37,46,73,0.4512,Shared-stop overlap candidate
+pune mdb-3137-202610080025,83,85,69,145,85,0.4286,Shared-stop overlap candidate
+pune mdb-3137-202610080025,85,91,39,85,43,0.4382,Shared-stop overlap candidate
+pune mdb-3137-202610080025,324,381,41,79,95,0.3083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,64,53,84,111,0.3732,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140,140A,35,55,60,0.4375,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207A,212,77,77,188,0.4096,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,339,61,99,118,0.391,Shared-stop overlap candidate
+pune mdb-3137-202610080025,203,METRO SHUTTLE 17,28,48,39,0.4746,Shared-stop overlap candidate
+pune mdb-3137-202610080025,337,42,65,134,105,0.3736,Shared-stop overlap candidate
+pune mdb-3137-202610080025,43,43A,69,124,108,0.4233,Shared-stop overlap candidate
+pune mdb-3137-202610080025,204,348,51,102,83,0.3806,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,282,49,58,99,0.4537,Shared-stop overlap candidate
+pune mdb-3137-202610080025,355,355M,70,94,70,0.7447,Shared-stop overlap candidate
+pune mdb-3137-202610080025,30,87A,70,127,87,0.4861,Shared-stop overlap candidate
+pune mdb-3137-202610080025,256,258,43,76,67,0.43,Shared-stop overlap candidate
+pune mdb-3137-202610080025,135,137,132,165,171,0.6471,Shared-stop overlap candidate
+pune mdb-3137-202610080025,151,219,44,70,118,0.3056,Shared-stop overlap candidate
+pune mdb-3137-202610080025,65A,67,79,193,79,0.4093,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,68,30,45,71,0.3488,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119A,83,61,85,145,0.3609,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119,119A,71,84,85,0.7245,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,233,106,155,139,0.5638,Shared-stop overlap candidate
+pune mdb-3137-202610080025,K12,K12A,17,23,21,0.6296,Shared-stop overlap candidate
+pune mdb-3137-202610080025,281,317,55,111,97,0.3595,Shared-stop overlap candidate
+pune mdb-3137-202610080025,METRO SHUTTLE 2,RATRANI 7,34,37,95,0.3469,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,42,46,66,105,0.368,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,281,60,120,111,0.3509,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,15,43,61,97,0.3739,Shared-stop overlap candidate
+pune mdb-3137-202610080025,120,359A,52,81,119,0.3514,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,METRO SHUTTLE 2,36,99,37,0.36,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,86,78,212,110,0.3197,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,174,57,84,83,0.5182,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119,151,50,84,70,0.4808,Shared-stop overlap candidate
+pune mdb-3137-202610080025,317,357,37,97,61,0.3058,Shared-stop overlap candidate
+pune mdb-3137-202610080025,149,315,66,166,81,0.3646,Shared-stop overlap candidate
+pune mdb-3137-202610080025,69,70,108,126,184,0.5347,Shared-stop overlap candidate
+pune mdb-3137-202610080025,168,175,35,63,70,0.3571,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,85,44,99,85,0.3143,Shared-stop overlap candidate
+pune mdb-3137-202610080025,142,87A,75,115,87,0.5906,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,376,37,58,81,0.3627,Shared-stop overlap candidate
+pune mdb-3137-202610080025,139,317,61,120,97,0.391,Shared-stop overlap candidate
+pune mdb-3137-202610080025,142,30,71,115,127,0.4152,Shared-stop overlap candidate
+pune mdb-3137-202610080025,91,METRO SHUTTLE 2,27,43,37,0.5094,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119A,29,41,85,89,0.3083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,281,64,68,111,0.5565,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,METRO SHUTTLE 2,36,111,37,0.3214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,111M,180,32,74,58,0.32,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11A,11C,70,92,89,0.6306,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,K7,32,73,49,0.3556,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,232,96,131,157,0.5,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,166,25,48,48,0.3521,Shared-stop overlap candidate
+pune mdb-3137-202610080025,111M,RATRANI 3,27,74,30,0.3506,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,86,76,155,110,0.4021,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,85,58,111,85,0.4203,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,72,67,111,97,0.4752,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,97,38,99,63,0.3065,Shared-stop overlap candidate
+pune mdb-3137-202610080025,323A,376,55,76,81,0.5392,Shared-stop overlap candidate
+pune mdb-3137-202610080025,57,92,34,73,74,0.3009,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,305B,70,87,122,0.5036,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,METRO SHUTTLE 2,36,119,37,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,330,343,50,68,100,0.4237,Shared-stop overlap candidate
+pune mdb-3137-202610080025,26,90,27,36,53,0.4355,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,317,54,68,97,0.4865,Shared-stop overlap candidate
+pune mdb-3137-202610080025,262,42,64,123,105,0.3902,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,84,52,84,135,0.3114,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133A,166,25,59,48,0.3049,Shared-stop overlap candidate
+pune mdb-3137-202610080025,38,RATRANI 1,28,38,44,0.5185,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,234,29,42,64,0.3766,Shared-stop overlap candidate
+pune mdb-3137-202610080025,306,74,43,53,122,0.3258,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,232,120,212,157,0.4819,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,85,60,119,85,0.4167,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233B,70,132,164,184,0.6111,Shared-stop overlap candidate
+pune mdb-3137-202610080025,306,316,48,53,121,0.381,Shared-stop overlap candidate
+pune mdb-3137-202610080025,293,296A,72,135,158,0.3258,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233B,279,107,164,167,0.4777,Shared-stop overlap candidate
+pune mdb-3137-202610080025,91,97,28,43,63,0.359,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,97,45,97,63,0.3913,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331B,344,69,103,139,0.3988,Shared-stop overlap candidate
+pune mdb-3137-202610080025,296,296A,127,188,158,0.5799,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,216,15,18,40,0.3488,Shared-stop overlap candidate
+pune mdb-3137-202610080025,283,81,44,56,67,0.557,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233A,86,78,183,110,0.3628,Shared-stop overlap candidate
+pune mdb-3137-202610080025,148,203,45,100,48,0.4369,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,233B,119,157,164,0.5891,Shared-stop overlap candidate
+pune mdb-3137-202610080025,157,159,48,61,124,0.3504,Shared-stop overlap candidate
+pune mdb-3137-202610080025,159,162,79,124,161,0.3835,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,2,16,45,18,0.3404,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,357,44,58,61,0.5867,Shared-stop overlap candidate
+pune mdb-3137-202610080025,165,166,22,43,48,0.3188,Shared-stop overlap candidate
+pune mdb-3137-202610080025,186,195,27,27,46,0.587,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,91,28,77,43,0.3043,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,174,36,73,83,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,339,49,58,118,0.3858,Shared-stop overlap candidate
+pune mdb-3137-202610080025,232,279,94,157,167,0.4087,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140,141,32,55,40,0.5079,Shared-stop overlap candidate
+pune mdb-3137-202610080025,360,360A,63,150,76,0.3865,Shared-stop overlap candidate
+pune mdb-3137-202610080025,228,43A,69,173,108,0.3255,Shared-stop overlap candidate
+pune mdb-3137-202610080025,372,372M,84,87,86,0.9438,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64,64M,75,111,77,0.6637,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,60,28,61,39,0.3889,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,RATRANI 3,28,77,30,0.3544,Shared-stop overlap candidate
+pune mdb-3137-202610080025,142,145,57,115,64,0.4672,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305,368,84,87,177,0.4667,Shared-stop overlap candidate
+pune mdb-3137-202610080025,83,RATRANI 7,59,145,95,0.326,Shared-stop overlap candidate
+pune mdb-3137-202610080025,235,24,38,85,74,0.314,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,51,34,61,78,0.3238,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119A,219,55,85,118,0.3716,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133,165,30,48,43,0.4918,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84,84A,95,135,102,0.669,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,157,27,42,61,0.3553,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,70,129,212,184,0.4831,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,233A,179,212,183,0.8287,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,METRO SHUTTLE 2,36,77,37,0.4615,Shared-stop overlap candidate
+pune mdb-3137-202610080025,199,301,44,87,62,0.419,Shared-stop overlap candidate
+pune mdb-3137-202610080025,324,345,71,79,74,0.8659,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,118,34,61,40,0.5075,Shared-stop overlap candidate
+pune mdb-3137-202610080025,193,67A,75,143,109,0.4237,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,376,42,66,81,0.4,Shared-stop overlap candidate
+pune mdb-3137-202610080025,339,42,63,118,105,0.3937,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,122,37,58,66,0.4253,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,85,38,77,85,0.3065,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,299,61,99,93,0.4656,Shared-stop overlap candidate
+pune mdb-3137-202610080025,168,169,30,63,51,0.3571,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133A,165,30,59,43,0.4167,Shared-stop overlap candidate
+pune mdb-3137-202610080025,236,24A,48,91,97,0.3429,Shared-stop overlap candidate
+pune mdb-3137-202610080025,202,203,35,89,48,0.3431,Shared-stop overlap candidate
+pune mdb-3137-202610080025,97,METRO SHUTTLE 2,36,63,37,0.5625,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,216,23,45,40,0.371,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,47,34,61,72,0.3434,Shared-stop overlap candidate
+pune mdb-3137-202610080025,153,201,64,92,119,0.4354,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,233B,108,155,164,0.5118,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,86,79,139,110,0.4647,Shared-stop overlap candidate
+pune mdb-3137-202610080025,145,87,37,64,54,0.4568,Shared-stop overlap candidate
+pune mdb-3137-202610080025,43A,44,70,108,120,0.443,Shared-stop overlap candidate
+pune mdb-3137-202610080025,297,38,25,38,38,0.4902,Shared-stop overlap candidate
+pune mdb-3137-202610080025,85,RATRANI 7,59,85,95,0.4876,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,366,39,68,79,0.3611,Shared-stop overlap candidate
+pune mdb-3137-202610080025,336,366,66,108,79,0.5455,Shared-stop overlap candidate
+pune mdb-3137-202610080025,115,225,54,106,114,0.3253,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,70,109,155,184,0.4739,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,233A,104,155,183,0.4444,Shared-stop overlap candidate
+pune mdb-3137-202610080025,26,4,21,36,21,0.5833,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331,METRO SHUTTLE 31,26,68,28,0.3714,Shared-stop overlap candidate
+pune mdb-3137-202610080025,359A,370,91,119,122,0.6067,Shared-stop overlap candidate
+pune mdb-3137-202610080025,361,362,33,33,64,0.5156,Shared-stop overlap candidate
+pune mdb-3137-202610080025,19,19A,29,52,50,0.3973,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,RATRANI 7,80,83,95,0.8163,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140A,141,37,60,40,0.5873,Shared-stop overlap candidate
+pune mdb-3137-202610080025,91,K7,29,43,49,0.4603,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11,RATRANI 1,31,82,44,0.3263,Shared-stop overlap candidate
+pune mdb-3137-202610080025,337,51,55,134,78,0.3503,Shared-stop overlap candidate
+pune mdb-3137-202610080025,290,K11,24,38,24,0.6316,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,97,47,77,63,0.5054,Shared-stop overlap candidate
+pune mdb-3137-202610080025,212,213,96,188,167,0.3707,Shared-stop overlap candidate
+pune mdb-3137-202610080025,153,315,49,92,81,0.3952,Shared-stop overlap candidate
+pune mdb-3137-202610080025,203,RATRANI 4,28,48,30,0.56,Shared-stop overlap candidate
+pune mdb-3137-202610080025,279,86,82,167,110,0.4205,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,38,17,18,38,0.4359,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,RATRANI 7,57,97,95,0.4222,Shared-stop overlap candidate
+pune mdb-3137-202610080025,159B,164,100,190,190,0.3571,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,2A,20,45,32,0.3509,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,262,66,68,123,0.528,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,94,53,139,78,0.3232,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233A,233B,132,183,164,0.614,Shared-stop overlap candidate
+pune mdb-3137-202610080025,202,64M,42,89,77,0.3387,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,91,28,73,43,0.3182,Shared-stop overlap candidate
+pune mdb-3137-202610080025,281,42,73,111,105,0.5105,Shared-stop overlap candidate
+pune mdb-3137-202610080025,65A,73,91,193,136,0.3824,Shared-stop overlap candidate
+pune mdb-3137-202610080025,236,98,44,91,93,0.3143,Shared-stop overlap candidate
+pune mdb-3137-202610080025,306A,313,50,67,85,0.4902,Shared-stop overlap candidate
+pune mdb-3137-202610080025,107,METRO SHUTTLE 2,36,111,37,0.3214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,118A,28,40,36,0.5833,Shared-stop overlap candidate
+pune mdb-3137-202610080025,114,256,43,82,76,0.3739,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233A,70,128,183,184,0.5356,Shared-stop overlap candidate
+pune mdb-3137-202610080025,58,59,27,31,34,0.7105,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,92,30,40,74,0.3571,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233A,279,103,183,167,0.417,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,357,30,66,61,0.3093,Shared-stop overlap candidate
+pune mdb-3137-202610080025,107,85,48,111,85,0.3243,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,METRO SHUTTLE 13,22,45,23,0.4783,Shared-stop overlap candidate
+pune mdb-3137-202610080025,21,41,44,68,99,0.3577,Shared-stop overlap candidate
+pune mdb-3137-202610080025,68,METRO SHUTTLE 13,22,71,23,0.3056,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,69,105,212,126,0.4506,Shared-stop overlap candidate
+pune mdb-3137-202610080025,358,358A,56,98,109,0.3709,Shared-stop overlap candidate
+pune mdb-3137-202610080025,180,RATRANI 3,22,58,30,0.3333,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331A,362,44,111,64,0.3359,Shared-stop overlap candidate
+pune mdb-3137-202610080025,70,86,80,184,110,0.3738,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118A,47,25,36,72,0.3012,Shared-stop overlap candidate
+pune mdb-3137-202610080025,157,98,36,61,93,0.3051,Shared-stop overlap candidate
+pune mdb-3137-202610080025,324,373,45,79,85,0.3782,Shared-stop overlap candidate
+pune mdb-3137-202610080025,17,50,49,71,106,0.3828,Shared-stop overlap candidate
+pune mdb-3137-202610080025,111M,301A,39,74,59,0.4149,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11,11C,72,82,89,0.7273,Shared-stop overlap candidate
+pune mdb-3137-202610080025,341,371,73,90,149,0.4398,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,297,15,18,38,0.3659,Shared-stop overlap candidate
+pune mdb-3137-202610080025,91,98,34,43,93,0.3333,Shared-stop overlap candidate
+pune mdb-3137-202610080025,316,372M,58,121,86,0.3893,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,332,41,114,60,0.3083,Shared-stop overlap candidate
+pune mdb-3137-202610080025,149,153,60,166,92,0.303,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207,207A,77,106,77,0.7264,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,42,64,68,105,0.5872,Shared-stop overlap candidate
+pune mdb-3137-202610080025,51,57,39,78,73,0.3482,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,69,106,155,126,0.6057,Shared-stop overlap candidate
+pune mdb-3137-202610080025,METRO SHUTTLE 17,RATRANI 4,28,39,30,0.6829,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,341,74,114,90,0.5692,Shared-stop overlap candidate
+pune mdb-3137-202610080025,147,159,69,131,124,0.371,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,133,34,42,48,0.6071,Shared-stop overlap candidate
+pune mdb-3137-202610080025,301,301A,46,62,59,0.6133,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,57,27,40,73,0.314,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,123,38,58,68,0.4318,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,81,37,84,67,0.3246,Shared-stop overlap candidate
+pune mdb-3137-202610080025,345,373,39,74,85,0.325,Shared-stop overlap candidate
+pune mdb-3137-202610080025,228,43,71,173,124,0.3142,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,166,24,42,48,0.3636,Shared-stop overlap candidate
+pune mdb-3137-202610080025,108,68,31,56,71,0.3229,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,139A,41,68,105,0.3106,Shared-stop overlap candidate
+pune mdb-3137-202610080025,172,39,28,69,49,0.3111,Shared-stop overlap candidate
+pune mdb-3137-202610080025,133A,157,30,59,61,0.3333,Shared-stop overlap candidate
+pune mdb-3137-202610080025,114,258,43,82,67,0.4057,Shared-stop overlap candidate
+pune mdb-3137-202610080025,124,208,64,99,148,0.3497,Shared-stop overlap candidate
+pune mdb-3137-202610080025,115,306,44,106,53,0.3826,Shared-stop overlap candidate
+pune mdb-3137-202610080025,317,42,55,97,105,0.3741,Shared-stop overlap candidate
+pune mdb-3137-202610080025,298,35,36,92,54,0.3273,Shared-stop overlap candidate
+pune mdb-3137-202610080025,327,351,87,155,127,0.4462,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,299,49,58,93,0.4804,Shared-stop overlap candidate
+pune mdb-3137-202610080025,26,38,18,36,38,0.3214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,233,107,131,139,0.6564,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,233B,131,139,164,0.7616,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331,331B,63,68,103,0.5833,Shared-stop overlap candidate
+pune mdb-3137-202610080025,200,201,72,129,119,0.4091,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227A,231,105,155,212,0.4008,Shared-stop overlap candidate
+pune mdb-3137-202610080025,64M,K7,32,77,49,0.3404,Shared-stop overlap candidate
+pune mdb-3137-202610080025,155,346,56,90,113,0.381,Shared-stop overlap candidate
+pune mdb-3137-202610080025,121,323A,37,58,76,0.3814,Shared-stop overlap candidate
+pune mdb-3137-202610080025,151,201,48,70,119,0.3404,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,72,54,84,97,0.4252,Shared-stop overlap candidate
+pune mdb-3137-202610080025,355,355A,86,94,94,0.8431,Shared-stop overlap candidate
+pune mdb-3137-202610080025,2,37,15,18,40,0.3488,Shared-stop overlap candidate
+pune mdb-3137-202610080025,24,RATRANI 2,33,74,43,0.3929,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,70,137,139,184,0.7366,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,233A,130,139,183,0.6771,Shared-stop overlap candidate
+pune mdb-3137-202610080025,201,315,63,119,81,0.4599,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233A,69,105,183,126,0.5147,Shared-stop overlap candidate
+pune mdb-3137-202610080025,235,236,63,85,91,0.5575,Shared-stop overlap candidate
+pune mdb-3137-202610080025,84A,RATRANI 7,58,102,95,0.4173,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,66,48,83,119,0.3117,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,RATRANI 7,69,84,95,0.6273,Shared-stop overlap candidate
+pune mdb-3137-202610080025,231,233,131,212,139,0.5955,Shared-stop overlap candidate
+pune mdb-3137-202610080025,204,35,40,102,54,0.3448,Shared-stop overlap candidate
+pune mdb-3137-202610080025,219,83,69,118,145,0.3557,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144,144A,53,84,73,0.5096,Shared-stop overlap candidate
+pune mdb-3137-202610080025,97,K7,32,63,49,0.4,Shared-stop overlap candidate
+pune mdb-3137-202610080025,158A,24A,41,68,97,0.3306,Shared-stop overlap candidate
+pune mdb-3137-202610080025,175,METRO SHUTTLE 17,29,70,39,0.3625,Shared-stop overlap candidate
+pune mdb-3137-202610080025,372M,74,48,86,122,0.3,Shared-stop overlap candidate
+pune mdb-3137-202610080025,282,91,34,99,43,0.3148,Shared-stop overlap candidate
+pune mdb-3137-202610080025,360A,361,28,76,33,0.3457,Shared-stop overlap candidate
+pune mdb-3137-202610080025,205,21,50,110,68,0.3906,Shared-stop overlap candidate
+pune mdb-3137-202610080025,279,70,107,167,184,0.4385,Shared-stop overlap candidate
+pune mdb-3137-202610080025,66,84,67,119,135,0.3583,Shared-stop overlap candidate
+pune mdb-3137-202610080025,154,346,57,93,113,0.3826,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,47,34,40,72,0.4359,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,86,76,131,110,0.4606,Shared-stop overlap candidate
+pune mdb-3137-202610080025,94,95,34,78,44,0.3864,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119,83,71,84,145,0.4494,Shared-stop overlap candidate
+pune mdb-3137-202610080025,305A,342,42,114,60,0.3182,Shared-stop overlap candidate
+pune mdb-3137-202610080025,67,67A,74,79,109,0.6491,Shared-stop overlap candidate
+pune mdb-3137-202610080025,235,RATRANI 2,43,85,43,0.5059,Shared-stop overlap candidate
+pune mdb-3137-202610080025,100,225,63,95,114,0.4315,Shared-stop overlap candidate
+pune mdb-3137-202610080025,210,213,101,136,167,0.5,Shared-stop overlap candidate
+pune mdb-3137-202610080025,13,RATRANI 1,23,45,44,0.3485,Shared-stop overlap candidate
+pune mdb-3137-202610080025,67,73,75,79,136,0.5357,Shared-stop overlap candidate
+pune mdb-3137-202610080025,201,29,58,119,89,0.3867,Shared-stop overlap candidate
+pune mdb-3137-202610080025,159,164,119,124,190,0.6103,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207,210,77,106,136,0.4667,Shared-stop overlap candidate
+pune mdb-3137-202610080025,132,165,29,42,43,0.5179,Shared-stop overlap candidate
+pune mdb-3137-202610080025,276,322A,64,91,139,0.3855,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,81,36,73,67,0.3462,Shared-stop overlap candidate
+pune mdb-3137-202610080025,227,94,53,131,78,0.3397,Shared-stop overlap candidate
+pune mdb-3137-202610080025,24,5,27,74,27,0.3649,Shared-stop overlap candidate
+pune mdb-3137-202610080025,119,29,49,84,89,0.3952,Shared-stop overlap candidate
+pune mdb-3137-202610080025,372,74,50,87,122,0.3145,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331A,331B,91,111,103,0.7398,Shared-stop overlap candidate
+pune mdb-3137-202610080025,316,372,57,121,87,0.3775,Shared-stop overlap candidate
+pune mdb-3137-202610080025,155,158A,39,90,68,0.3277,Shared-stop overlap candidate
+pune mdb-3137-202610080025,358A,370,56,109,122,0.32,Shared-stop overlap candidate
+pune mdb-3137-202610080025,352,358,52,90,98,0.3824,Shared-stop overlap candidate
+pune mdb-3137-202610080025,233,69,107,139,126,0.6772,Shared-stop overlap candidate
+pune mdb-3137-202610080025,299,357,48,93,61,0.4528,Shared-stop overlap candidate
+pune mdb-3137-202610080025,140,172,32,55,69,0.3478,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,123,48,66,68,0.5581,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,118A,25,61,36,0.3472,Shared-stop overlap candidate
+pune mdb-3137-202610080025,123,323,39,68,93,0.3197,Shared-stop overlap candidate
+pune mdb-3137-202610080025,118,17,32,40,71,0.4051,Shared-stop overlap candidate
+pune mdb-3137-202610080025,299,339,81,93,118,0.6231,Shared-stop overlap candidate
+pune mdb-3137-202610080025,120,358A,52,81,109,0.3768,Shared-stop overlap candidate
+pune mdb-3137-202610080025,144A,RATRANI 7,45,73,95,0.3659,Shared-stop overlap candidate
+pune mdb-3137-202610080025,174,84A,47,83,102,0.3406,Shared-stop overlap candidate
+pune mdb-3137-202610080025,152,346,46,82,113,0.3087,Shared-stop overlap candidate
+pune mdb-3137-202610080025,341,368,73,90,177,0.3763,Shared-stop overlap candidate
+pune mdb-3137-202610080025,207A,210,77,77,136,0.5662,Shared-stop overlap candidate
+pune mdb-3137-202610080025,219,99,45,118,72,0.3103,Shared-stop overlap candidate
+pune mdb-3137-202610080025,331,380,39,68,99,0.3047,Shared-stop overlap candidate
+pune mdb-3137-202610080025,11,11A,79,82,92,0.8316,Shared-stop overlap candidate
+pune mdb-3137-202610080025,279,69,115,167,126,0.6461,Shared-stop overlap candidate
+pune mdb-3137-202610080025,122,323A,40,66,76,0.3922,Shared-stop overlap candidate
+pune mdb-3137-202610080025,117,52,38,61,101,0.3065,Shared-stop overlap candidate
+pune mdb-3137-202610080025,131,158,48,100,61,0.4248,Shared-stop overlap candidate
+pune mdb-3137-202610080025,72,84A,59,97,102,0.4214,Shared-stop overlap candidate
+pune mdb-3137-202610080025,323,376,55,93,81,0.4622,Shared-stop overlap candidate

@@ -1,0 +1,11 @@
+dataset,feature_file,routes,rows,missing_cells,routes_flagged
+Ahmedabad_gtfs_compat,Ahmedabad_gtfs_compat_route_features.csv,639,639,48,15
+bangalore_mtc,bangalore_mtc_route_features.csv,4434,4434,144,58
+bus,bus_route_features.csv,2403,2403,2,12
+chennai-unified-gtfs,chennai-unified-gtfs_route_features.csv,5402,5402,5432,707
+delhi-dtc-20feb19,delhi-dtc-20feb19_route_features.csv,543,543,1740,348
+KochiTransport,KochiTransport_route_features.csv,473,473,0,0
+mumbai_gtfs_compat,mumbai_gtfs_compat_route_features.csv,935,935,2600,332
+pune_mdb-3137-202610080025,pune_mdb-3137-202610080025_route_features.csv,315,315,0,0
+Rajkot_gtfs_compat,Rajkot_gtfs_compat_route_features.csv,150,150,0,0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,telangana_opendata_gtfs_tgsrtc_08_february_2026_route_features.csv,1031,1031,740,440

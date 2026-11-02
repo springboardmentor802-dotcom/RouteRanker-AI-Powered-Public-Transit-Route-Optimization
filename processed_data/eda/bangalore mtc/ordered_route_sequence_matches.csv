@@ -1,0 +1,447 @@
+dataset,route_a,route_b,number_of_stops,ordered_stop_sequence,review_reason
+bangalore mtc,1026,1508,1,20623_PF7,Exact ordered sequence match
+bangalore mtc,1024,2261,38,20707 -> 21177 -> 20568 -> 20749 -> 20598 -> 20851 -> 20889 -> 21092 -> 20638 -> 20771 -> 20754 -> 21059 -> 20895 -> 21032 -> 22670 -> 22668 -> 21038 -> 20960 -> 20956 -> 20640 -> 20596 -> 20722 -> 20958 -> 20802 -> 21153 -> 38798 -> 20849 -> 20949 -> 23656 -> 21161 -> 20670 -> 21079 -> 20866 -> 20801 -> 20680 -> 20836 -> 20901 -> 20902,Exact ordered sequence match
+bangalore mtc,1066,7988,1,20823,Exact ordered sequence match
+bangalore mtc,2698,7986,8,20823 -> 20919 -> 22593 -> 20998 -> 20884 -> 20815 -> 21522 -> 39174,Exact ordered sequence match
+bangalore mtc,2252,2499,19,20862 -> 21772 -> 22387 -> 21999 -> 33036 -> 22360 -> 22072 -> 21896 -> 21918 -> 21881 -> 22289 -> 22509 -> 22502 -> 21799 -> 22616 -> 20952 -> 20947 -> 20973 -> 35943,Exact ordered sequence match
+bangalore mtc,1023,1699,1,20902,Exact ordered sequence match
+bangalore mtc,1023,2261,1,20902,Exact ordered sequence match
+bangalore mtc,1699,2261,1,20902,Exact ordered sequence match
+bangalore mtc,1014,1019,44,20902 -> 20900 -> 20837 -> 20681 -> 20800 -> 20865 -> 21078 -> 36251 -> 21160 -> 21277 -> 20948 -> 20848 -> 38799 -> 21152 -> 20803 -> 20957 -> 20721 -> 20595 -> 20641 -> 20955 -> 20959 -> 21037 -> 22662 -> 22261 -> 22628 -> 22002 -> 22022 -> 39490 -> 22004 -> 22194 -> 22485 -> 22337 -> 22179 -> 21923_PF1 -> 21913 -> 21865 -> 22288 -> 31011 -> 20970 -> 21126 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1024,2261,37,20902 -> 20900 -> 20837 -> 20681 -> 20800 -> 20865 -> 21078 -> 36251 -> 21160 -> 21277 -> 20948 -> 20848 -> 38799 -> 21152 -> 20803 -> 20957 -> 20721 -> 20595 -> 20641 -> 20955 -> 20959 -> 21037 -> 35409 -> 21031 -> 20894 -> 21058 -> 20753 -> 20770 -> 20639 -> 21091 -> 20888 -> 20850 -> 20597 -> 20748 -> 20569 -> 21176 -> 20707,Exact ordered sequence match
+bangalore mtc,1023,992,37,20902 -> 20900 -> 22038 -> 38050 -> 22314 -> 22441 -> 22620 -> 21783 -> 21941 -> 22829 -> 22413 -> 22488 -> 22558 -> 20959 -> 21037 -> 22662 -> 22261 -> 22628 -> 22002 -> 22022 -> 39490 -> 22004 -> 22194 -> 22485 -> 22337 -> 22179 -> 21923_PF1 -> 21913 -> 21865 -> 22288 -> 31011 -> 20970 -> 21126 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1023,1164,1,20921,Exact ordered sequence match
+bangalore mtc,1023,1174,1,20921,Exact ordered sequence match
+bangalore mtc,1023,1176,1,20921,Exact ordered sequence match
+bangalore mtc,1023,1553,1,20921,Exact ordered sequence match
+bangalore mtc,1023,1709,1,20921,Exact ordered sequence match
+bangalore mtc,1023,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1023,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1023,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1023,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1023,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1023,995,1,20921,Exact ordered sequence match
+bangalore mtc,1164,1174,1,20921,Exact ordered sequence match
+bangalore mtc,1164,1176,1,20921,Exact ordered sequence match
+bangalore mtc,1164,1553,1,20921,Exact ordered sequence match
+bangalore mtc,1164,1709,1,20921,Exact ordered sequence match
+bangalore mtc,1164,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1164,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1164,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1164,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1164,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1164,995,1,20921,Exact ordered sequence match
+bangalore mtc,1174,1176,1,20921,Exact ordered sequence match
+bangalore mtc,1174,1553,1,20921,Exact ordered sequence match
+bangalore mtc,1174,1709,1,20921,Exact ordered sequence match
+bangalore mtc,1174,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1174,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1174,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1174,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1174,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1174,995,1,20921,Exact ordered sequence match
+bangalore mtc,1176,1553,1,20921,Exact ordered sequence match
+bangalore mtc,1176,1709,1,20921,Exact ordered sequence match
+bangalore mtc,1176,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1176,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1176,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1176,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1176,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1176,995,1,20921,Exact ordered sequence match
+bangalore mtc,1553,1709,1,20921,Exact ordered sequence match
+bangalore mtc,1553,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1553,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1553,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1553,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1553,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1553,995,1,20921,Exact ordered sequence match
+bangalore mtc,1709,1751,1,20921,Exact ordered sequence match
+bangalore mtc,1709,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1709,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1709,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1709,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1709,995,1,20921,Exact ordered sequence match
+bangalore mtc,1751,2534,1,20921,Exact ordered sequence match
+bangalore mtc,1751,2584,1,20921,Exact ordered sequence match
+bangalore mtc,1751,2725,1,20921,Exact ordered sequence match
+bangalore mtc,1751,3732,1,20921,Exact ordered sequence match
+bangalore mtc,1751,995,1,20921,Exact ordered sequence match
+bangalore mtc,2534,2584,1,20921,Exact ordered sequence match
+bangalore mtc,2534,2725,1,20921,Exact ordered sequence match
+bangalore mtc,2534,3732,1,20921,Exact ordered sequence match
+bangalore mtc,2534,995,1,20921,Exact ordered sequence match
+bangalore mtc,2584,2725,1,20921,Exact ordered sequence match
+bangalore mtc,2584,3732,1,20921,Exact ordered sequence match
+bangalore mtc,2584,995,1,20921,Exact ordered sequence match
+bangalore mtc,2725,3732,1,20921,Exact ordered sequence match
+bangalore mtc,2725,995,1,20921,Exact ordered sequence match
+bangalore mtc,3732,995,1,20921,Exact ordered sequence match
+bangalore mtc,7894,7907,40,20921 -> 20603 -> 20702 -> 20988 -> 20590 -> 20561 -> 20570 -> 20574 -> 21213 -> 21288 -> 20791 -> 21131 -> 21016 -> 20790 -> 20723 -> 21189 -> 21082 -> 20867 -> 21211 -> 35570 -> 24818 -> 23313 -> 28839 -> 24566 -> 26340 -> 23084 -> 28598 -> 26844 -> 33724 -> 33748 -> 29439 -> 38537 -> 24788 -> 24942 -> 29571 -> 35552 -> 34909 -> 26760 -> 34868 -> 24875,Exact ordered sequence match
+bangalore mtc,1299,6012,26,20921 -> 20938 -> 21175 -> 21130 -> 21076 -> 21019 -> 20698 -> 21254 -> 20695 -> 20820 -> 33931 -> 23528 -> 35107 -> 25432 -> 26250 -> 29481 -> 22844 -> 22356 -> 22481 -> 22475 -> 21834 -> 22646 -> 22299 -> 22819 -> 34579 -> 22925,Exact ordered sequence match
+bangalore mtc,7483,8181,35,20921 -> 20938 -> 21175 -> 21130 -> 21076 -> 21019 -> 20698 -> 21254 -> 20695 -> 20820 -> 33931 -> 23528 -> 35107 -> 25432 -> 26250 -> 39009 -> 27854 -> 22643 -> 31172 -> 33453 -> 31579 -> 34203 -> 29626 -> 33030 -> 29992 -> 33001 -> 34626 -> 31981 -> 34886 -> 31582 -> 31417 -> 29470 -> 34940 -> 31189 -> 33912,Exact ordered sequence match
+bangalore mtc,1127,5801,26,20921 -> 20981 -> 20939 -> 20726 -> 21193 -> 21125 -> 21194 -> 22278 -> 39974 -> 22226 -> 22006 -> 22005 -> 22222 -> 21921 -> 33037 -> 22390 -> 21855 -> 22548 -> 26978 -> 21945 -> 21743 -> 23544 -> 23541 -> 23542 -> 33867 -> 28703,Exact ordered sequence match
+bangalore mtc,2405,2408,48,20921 -> 20981 -> 20939 -> 21195 -> 20726 -> 21193 -> 21125 -> 21194 -> 22278 -> 39974 -> 21235 -> 21093 -> 20805 -> 20741 -> 20672 -> 22527 -> 21060 -> 20634 -> 20656 -> 21229 -> 21112 -> 21696 -> 22237 -> 22492 -> 21953 -> 21781 -> 22035 -> 22410 -> 37982 -> 20670 -> 21079 -> 20866 -> 20801 -> 20680 -> 22037 -> 22320 -> 21821 -> 22553 -> 22448 -> 21759 -> 21905 -> 25023 -> 21650 -> 22368 -> 22282 -> 22274 -> 21662 -> 21660,Exact ordered sequence match
+bangalore mtc,1014,1019,47,20921 -> 20981 -> 20939 -> 21195 -> 20726 -> 21193 -> 21125 -> 21194 -> 22279 -> 22058 -> 22287 -> 21864 -> 21923_PF1 -> 21917 -> 22178 -> 22336 -> 22316 -> 22193 -> 22003 -> 39489 -> 22021 -> 22001 -> 22627 -> 22260 -> 22668 -> 21038 -> 20960 -> 20956 -> 20640 -> 20596 -> 20722 -> 20958 -> 20802 -> 21153 -> 38798 -> 20849 -> 20949 -> 23656 -> 21161 -> 20670 -> 21079 -> 20866 -> 20801 -> 20680 -> 37509 -> 20901 -> 20902,Exact ordered sequence match
+bangalore mtc,1023,992,40,20921 -> 20981 -> 20939 -> 21195 -> 20726 -> 21193 -> 21125 -> 21194 -> 22279 -> 22058 -> 22287 -> 21864 -> 21923_PF1 -> 21917 -> 22178 -> 22336 -> 22316 -> 22193 -> 22003 -> 39489 -> 22021 -> 22001 -> 22627 -> 22260 -> 22668 -> 21038 -> 22215 -> 22557 -> 22487 -> 22412 -> 22577 -> 21942 -> 21784 -> 22621 -> 22442 -> 22315 -> 38049 -> 20836 -> 20901 -> 20902,Exact ordered sequence match
+bangalore mtc,1072,2943,20,20921 -> 20981 -> 20939 -> 21195 -> 20727 -> 21232 -> 20944_PFMain_Jn. -> 22243 -> 21812 -> 21746 -> 21118 -> 20808 -> 21197 -> 21066 -> 22512 -> 21716 -> 22472 -> 22044 -> 22345 -> 22675,Exact ordered sequence match
+bangalore mtc,1098,995,47,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 21196 -> 20927 -> 21166_PF8 -> 21280 -> 20560 -> 20965 -> 21064 -> 20643 -> 21033 -> 20880 -> 21191 -> 21275 -> 20952 -> 20947 -> 20973 -> 21138 -> 20674 -> 39873 -> 20783 -> 20950 -> 39871 -> 21181 -> 20840 -> 39868 -> 22380 -> 22192 -> 21933 -> 22594 -> 22063 -> 39202 -> 22017 -> 21775 -> 21786 -> 22023 -> 21817 -> 22007 -> 22560 -> 22354 -> 21986 -> 21992 -> 22625 -> 21670,Exact ordered sequence match
+bangalore mtc,1013,2153,44,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 21196 -> 20927 -> 21166_PF8 -> 21280 -> 20560 -> 20965 -> 21064 -> 20643 -> 21033 -> 20880 -> 21191 -> 21275 -> 20952 -> 23893 -> 23894 -> 23895 -> 35769 -> 20851 -> 23896 -> 23897 -> 23898 -> 23390 -> 35104 -> 23900 -> 23901 -> 34475 -> 35072 -> 35124 -> 35131 -> 39632 -> 35149 -> 23906 -> 22546 -> 21813 -> 22629 -> 21866 -> 22497 -> 22391 -> 23907,Exact ordered sequence match
+bangalore mtc,4394,8295,41,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 21196 -> 20927 -> 21166_PF8 -> 21280 -> 20560 -> 20965 -> 21064 -> 35108 -> 22744 -> 35767 -> 22745 -> 23575 -> 35076 -> 23577 -> 23578 -> 35120 -> 23145 -> 35109 -> 22749 -> 23584 -> 35161 -> 23586 -> 23587 -> 23588 -> 35130 -> 22752 -> 35093 -> 23738 -> 35110 -> 23740 -> 35115 -> 39923 -> 23742 -> 23743 -> 24150 -> 24151,Exact ordered sequence match
+bangalore mtc,1771,2262,21,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 22676 -> 23675 -> 22224 -> 22433 -> 21458 -> 21593 -> 21447 -> 21544_PF2 -> 35099 -> 35199 -> 23694 -> 20769 -> 21022 -> 20689 -> 20572 -> 35932,Exact ordered sequence match
+bangalore mtc,1771,4441,21,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 22676 -> 23675 -> 22224 -> 22433 -> 21458 -> 21593 -> 21447 -> 21544_PF2 -> 35099 -> 35199 -> 23694 -> 20769 -> 21022 -> 20689 -> 20572 -> 35932,Exact ordered sequence match
+bangalore mtc,2262,4441,21,20921 -> 20981 -> 20939 -> 21195 -> 20728 -> 22676 -> 23675 -> 22224 -> 22433 -> 21458 -> 21593 -> 21447 -> 21544_PF2 -> 35099 -> 35199 -> 23694 -> 20769 -> 21022 -> 20689 -> 20572 -> 35932,Exact ordered sequence match
+bangalore mtc,2725,6545,17,20921 -> 20981 -> 21259 -> 26121 -> 21869 -> 22585 -> 21805 -> 21704 -> 21859 -> 36720 -> 21862 -> 22297 -> 21929 -> 22082 -> 22089 -> 22272 -> 37713,Exact ordered sequence match
+bangalore mtc,8500,9495,8,20921 -> 21019 -> 20820 -> 22356 -> 34338 -> 35748 -> 29713 -> 25068,Exact ordered sequence match
+bangalore mtc,1460,1465,26,20921_PF19A -> 20729 -> 23761 -> 21043 -> 21057 -> 21042 -> 20664 -> 23370 -> 21052 -> 20690 -> 35389 -> 20647 -> 20650 -> 24363 -> 35428 -> 20655 -> 35382 -> 21105 -> 20601 -> 21260 -> 20993 -> 21240 -> 27107 -> 21242 -> 21239 -> 21238,Exact ordered sequence match
+bangalore mtc,1138,5993,10,20921_PF5 -> 20729 -> 21123 -> 21272 -> 23479 -> 35403 -> 21043 -> 21057 -> 21042 -> 20739,Exact ordered sequence match
+bangalore mtc,1258,2849,27,20940 -> 21231 -> 20725 -> 24128 -> 22197 -> 21259 -> 26121 -> 21869 -> 22585 -> 21805 -> 21704 -> 21859 -> 36720 -> 21862 -> 22297 -> 21929 -> 22082 -> 22089 -> 22272 -> 27947 -> 22423 -> 30396 -> 22148 -> 22146 -> 22663 -> 22108 -> 37895,Exact ordered sequence match
+bangalore mtc,2703,5174,36,20944_PF3A -> 20987 -> 35139 -> 23666 -> 23825 -> 23661 -> 20965 -> 21064 -> 20643 -> 21033 -> 20880 -> 21191 -> 21275 -> 20952 -> 20947 -> 20973 -> 21138 -> 20674 -> 39873 -> 20783 -> 20950 -> 39871 -> 21181 -> 20840 -> 39868 -> 22380 -> 22192 -> 21933 -> 22594 -> 23499 -> 26491 -> 32544 -> 24866 -> 34730 -> 24530 -> 33014,Exact ordered sequence match
+bangalore mtc,1610,2787,12,21080 -> 20566 -> 20684 -> 21068 -> 21136 -> 27085 -> 34264 -> 28442 -> 28964 -> 34226 -> 35519 -> 28443,Exact ordered sequence match
+bangalore mtc,1006,9215,6,21166_PF2 -> 20928 -> 23999 -> 21100 -> 21232 -> 20945,Exact ordered sequence match
+bangalore mtc,6079,7044,41,21172 -> 22068 -> 21869 -> 22585 -> 24018 -> 24019 -> 40515 -> 24020 -> 33919 -> 32382 -> 21213 -> 21288_PF1 -> 20791 -> 21131 -> 21016 -> 20790 -> 20723 -> 21189 -> 21082 -> 20867 -> 21211 -> 20593 -> 21278 -> 20620 -> 20678 -> 21154 -> 21156 -> 20872 -> 21108 -> 20718 -> 39482 -> 32575 -> 21187 -> 21614 -> 21221 -> 33416 -> 21223 -> 20847 -> 21222 -> 20832 -> 20833,Exact ordered sequence match
+bangalore mtc,2696,5638,18,21172_PF9 -> 22068 -> 21869 -> 22585 -> 21805 -> 21704 -> 21859 -> 36715 -> 21854 -> 21929 -> 21890 -> 21826 -> 22229 -> 22227 -> 22123 -> 22129 -> 35918 -> 36441,Exact ordered sequence match
+bangalore mtc,1460,1465,29,21238 -> 21239 -> 27108 -> 21241 -> 20994 -> 21261 -> 20602 -> 21105 -> 21036 -> 24302 -> 20646 -> 20652 -> 20651 -> 20649 -> 21140 -> 20691 -> 21053 -> 21580 -> 20661 -> 20626 -> 21056 -> 21044 -> 35393 -> 35396 -> 20943 -> 21231 -> 20725 -> 35383 -> 20921_PF19A,Exact ordered sequence match
+bangalore mtc,8665,8817,20,21238 -> 21239 -> 27108 -> 21241 -> 20994 -> 21261 -> 20602 -> 21105 -> 21036 -> 24302 -> 20646 -> 20652 -> 20651 -> 20649 -> 21140 -> 20691 -> 21053 -> 21580 -> 20661 -> 20739,Exact ordered sequence match
+bangalore mtc,5027,5060,7,21288 -> 20796 -> 20859 -> 24188 -> 24189 -> 24190 -> 32667,Exact ordered sequence match
+bangalore mtc,7987,8717,2,21500 -> 28843,Exact ordered sequence match
+bangalore mtc,2405,2408,47,21658 -> 21663 -> 22275 -> 22283 -> 22369 -> 21651 -> 21908 -> 21906 -> 21760 -> 22449 -> 22554 -> 21822 -> 22321 -> 20837 -> 20681 -> 20800 -> 20865 -> 21078 -> 21768 -> 37983 -> 22411 -> 35198 -> 38419 -> 33145 -> 21782 -> 21954 -> 22493 -> 22238 -> 21697 -> 21113 -> 21228 -> 20657 -> 20635 -> 21061 -> 20862 -> 20671 -> 20742 -> 20806 -> 20807 -> 20969 -> 20846 -> 20970 -> 21126 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1495,6540,17,21673 -> 22626 -> 21993 -> 21987 -> 22355 -> 22561 -> 22008 -> 21818 -> 22024 -> 21787 -> 21776 -> 22018 -> 39203 -> 23499 -> 26491 -> 25107 -> 24866,Exact ordered sequence match
+bangalore mtc,1499,6659,36,21673 -> 22626 -> 21993 -> 21987 -> 22355 -> 22561 -> 22008 -> 21818 -> 22024 -> 21787 -> 21776 -> 22018 -> 39869 -> 39203 -> 22064 -> 22595 -> 21934 -> 20935 -> 21090 -> 39867 -> 20841 -> 21182 -> 39870 -> 20951 -> 20784 -> 39872 -> 20675 -> 21143 -> 20974 -> 35646 -> 21192 -> 23817 -> 24071 -> 24072 -> 24073 -> 35267,Exact ordered sequence match
+bangalore mtc,1000,2136,1,21818,Exact ordered sequence match
+bangalore mtc,1000,5177,37,21818 -> 22024 -> 21787 -> 21776 -> 22018 -> 39869 -> 39203 -> 22064 -> 22595 -> 21934 -> 20935 -> 21090 -> 39867 -> 20841 -> 21182 -> 39870 -> 20951 -> 20784 -> 39872 -> 20675 -> 21143 -> 20974 -> 35646 -> 21192 -> 20881 -> 21034 -> 20642 -> 21065 -> 20966 -> 20563 -> 21281 -> 21166_PF2 -> 20928 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1709,9494,39,22046 -> 22049 -> 25997 -> 36152 -> 22051 -> 22057 -> 22055 -> 22157 -> 22455 -> 21790 -> 21714 -> 21830 -> 21680 -> 21850 -> 28932 -> 22495 -> 21755 -> 22535 -> 22202 -> 22206 -> 22204 -> 20864 -> 21228 -> 20657 -> 20635 -> 21061 -> 20862 -> 20671 -> 20742 -> 20806 -> 20807 -> 20969 -> 20846 -> 20970 -> 21126 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,2610,9148,31,22199 -> 21231 -> 20725 -> 35383 -> 20922 -> 20603 -> 35303 -> 20702 -> 20988 -> 20590 -> 20561 -> 20570 -> 20574 -> 21213 -> 36187 -> 22564 -> 21691 -> 21900 -> 22307 -> 22277 -> 21968 -> 20636 -> 22519 -> 31947 -> 22034 -> 21947 -> 22164 -> 22093 -> 22468 -> 22305 -> 35044,Exact ordered sequence match
+bangalore mtc,2321,9666,56,22199 -> 21231 -> 20725 -> 35383 -> 35931 -> 23426 -> 20988 -> 20590 -> 20561 -> 20570 -> 20574 -> 21213 -> 21288 -> 20791 -> 21131 -> 21016 -> 20790 -> 20723 -> 21189 -> 21082 -> 20867 -> 21211 -> 20593 -> 21278 -> 20620 -> 20678 -> 21154 -> 21156 -> 20872 -> 21108 -> 20718 -> 39482 -> 32575 -> 21187 -> 21614 -> 21221 -> 33416 -> 21223 -> 20847 -> 21222 -> 20832 -> 20833 -> 21626 -> 21271 -> 20735 -> 20804 -> 21226 -> 29959 -> 20719 -> 25123 -> 20931 -> 20972 -> 33530 -> 29531 -> 20720 -> 30739,Exact ordered sequence match
+bangalore mtc,1649,9497,46,22353 -> 21647 -> 22534 -> 22618 -> 22367 -> 21774 -> 22613 -> 21664 -> 21889 -> 21873 -> 38538 -> 21639 -> 22241 -> 22232 -> 22537 -> 33151 -> 35597 -> 35590 -> 35588 -> 35586 -> 33150 -> 29412 -> 29413 -> 35577 -> 35569 -> 34159 -> 29424 -> 34154 -> 29375 -> 29378 -> 29379 -> 27463 -> 34274 -> 29380 -> 29382 -> 34157 -> 29384 -> 29387 -> 29389 -> 32591 -> 20934 -> 20732 -> 20858 -> 20662 -> 21282 -> 20772,Exact ordered sequence match
+bangalore mtc,4153,5725,8,22353 -> 21647 -> 22534 -> 22618 -> 22367 -> 21774 -> 22613 -> 31946,Exact ordered sequence match
+bangalore mtc,1684,3412,30,22395 -> 21661 -> 22569 -> 22398 -> 22159 -> 22623 -> 22588 -> 23767 -> 24352 -> 22081 -> 23641 -> 22212 -> 22214 -> 21875 -> 20896 -> 23642 -> 35188 -> 23644 -> 22478 -> 22293 -> 22528 -> 21722 -> 22348 -> 22240 -> 20986 -> 20944_PFMain_Jn. -> 21231 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1013,7064,1,22462,Exact ordered sequence match
+bangalore mtc,1013,2153,42,22462 -> 22392 -> 22500 -> 21867 -> 22630 -> 21814 -> 22547 -> 23909 -> 35237 -> 39633 -> 35243 -> 35238 -> 35239 -> 28169 -> 23058 -> 23914 -> 35240 -> 23392 -> 23916 -> 23917 -> 23918 -> 35771 -> 24000 -> 23920 -> 22892 -> 23921 -> 23333 -> 23383 -> 35369 -> 20881 -> 21034 -> 20642 -> 21065 -> 20966 -> 20563 -> 21281 -> 21166_PF2 -> 20928 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1512,3576,50,22645_PF1 -> 22645_PF1 -> 22356 -> 22481 -> 22475 -> 21834 -> 22646 -> 22299 -> 33952 -> 21675 -> 22551 -> 21749 -> 21832 -> 22096 -> 36327 -> 33957 -> 22467 -> 22092 -> 22163 -> 21946 -> 21940 -> 22144 -> 22065 -> 22483 -> 21688 -> 39856 -> 21211 -> 35570 -> 24818 -> 23313 -> 28839 -> 24566 -> 26340 -> 23084 -> 28598 -> 26844 -> 33724 -> 33748 -> 29439 -> 38537 -> 24788 -> 24942 -> 29571 -> 27343 -> 30108 -> 27520 -> 27377 -> 26838 -> 29533 -> 27411,Exact ordered sequence match
+bangalore mtc,1072,2943,19,22675 -> 22345 -> 22045 -> 22471 -> 22335 -> 21009 -> 21198 -> 20778 -> 20809 -> 20933 -> 21119 -> 20644 -> 20709 -> 20986 -> 20944_PFMain_Jn. -> 21231 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1299,6012,28,22925 -> 26411 -> 27342 -> 22301 -> 22821 -> 21835 -> 22476 -> 22482 -> 22357 -> 22845 -> 35608 -> 35376 -> 35685 -> 35273 -> 35129 -> 28995 -> 37944 -> 25816 -> 20694 -> 21253 -> 20699 -> 21018 -> 21075 -> 21129 -> 21174 -> 35303 -> 20703 -> 20922,Exact ordered sequence match
+bangalore mtc,3000,5129,27,23094 -> 23973 -> 23974 -> 35247 -> 23976 -> 23977 -> 35248 -> 23216 -> 23979 -> 31564 -> 23980 -> 35249 -> 35250 -> 23983 -> 23984 -> 26775 -> 23985 -> 21818 -> 22024 -> 21787 -> 21776 -> 22018 -> 39203 -> 23499 -> 26491 -> 32544 -> 24866,Exact ordered sequence match
+bangalore mtc,1101,1698,1,23485,Exact ordered sequence match
+bangalore mtc,1101,1699,1,23485,Exact ordered sequence match
+bangalore mtc,1101,1703,1,23485,Exact ordered sequence match
+bangalore mtc,1101,2124,1,23485,Exact ordered sequence match
+bangalore mtc,1101,2164,1,23485,Exact ordered sequence match
+bangalore mtc,1101,2193,1,23485,Exact ordered sequence match
+bangalore mtc,1101,2200,1,23485,Exact ordered sequence match
+bangalore mtc,1101,2223,1,23485,Exact ordered sequence match
+bangalore mtc,1101,6463,1,23485,Exact ordered sequence match
+bangalore mtc,1101,6464,1,23485,Exact ordered sequence match
+bangalore mtc,1101,8325,1,23485,Exact ordered sequence match
+bangalore mtc,1101,8712,1,23485,Exact ordered sequence match
+bangalore mtc,1698,1699,1,23485,Exact ordered sequence match
+bangalore mtc,1698,1703,1,23485,Exact ordered sequence match
+bangalore mtc,1698,2124,1,23485,Exact ordered sequence match
+bangalore mtc,1698,2164,1,23485,Exact ordered sequence match
+bangalore mtc,1698,2193,1,23485,Exact ordered sequence match
+bangalore mtc,1698,2200,1,23485,Exact ordered sequence match
+bangalore mtc,1698,2223,1,23485,Exact ordered sequence match
+bangalore mtc,1698,6463,1,23485,Exact ordered sequence match
+bangalore mtc,1698,6464,1,23485,Exact ordered sequence match
+bangalore mtc,1698,8325,1,23485,Exact ordered sequence match
+bangalore mtc,1698,8712,1,23485,Exact ordered sequence match
+bangalore mtc,1699,1703,1,23485,Exact ordered sequence match
+bangalore mtc,1699,2124,1,23485,Exact ordered sequence match
+bangalore mtc,1699,2164,1,23485,Exact ordered sequence match
+bangalore mtc,1699,2193,1,23485,Exact ordered sequence match
+bangalore mtc,1699,2200,1,23485,Exact ordered sequence match
+bangalore mtc,1699,2223,1,23485,Exact ordered sequence match
+bangalore mtc,1699,6463,1,23485,Exact ordered sequence match
+bangalore mtc,1699,6464,1,23485,Exact ordered sequence match
+bangalore mtc,1699,8325,1,23485,Exact ordered sequence match
+bangalore mtc,1699,8712,1,23485,Exact ordered sequence match
+bangalore mtc,1703,2124,1,23485,Exact ordered sequence match
+bangalore mtc,1703,2164,1,23485,Exact ordered sequence match
+bangalore mtc,1703,2193,1,23485,Exact ordered sequence match
+bangalore mtc,1703,2200,1,23485,Exact ordered sequence match
+bangalore mtc,1703,2223,1,23485,Exact ordered sequence match
+bangalore mtc,1703,6463,1,23485,Exact ordered sequence match
+bangalore mtc,1703,6464,1,23485,Exact ordered sequence match
+bangalore mtc,1703,8325,1,23485,Exact ordered sequence match
+bangalore mtc,1703,8712,1,23485,Exact ordered sequence match
+bangalore mtc,2124,2164,1,23485,Exact ordered sequence match
+bangalore mtc,2124,2193,1,23485,Exact ordered sequence match
+bangalore mtc,2124,2200,1,23485,Exact ordered sequence match
+bangalore mtc,2124,2223,1,23485,Exact ordered sequence match
+bangalore mtc,2124,6463,1,23485,Exact ordered sequence match
+bangalore mtc,2124,6464,1,23485,Exact ordered sequence match
+bangalore mtc,2124,8325,1,23485,Exact ordered sequence match
+bangalore mtc,2124,8712,1,23485,Exact ordered sequence match
+bangalore mtc,2164,2193,1,23485,Exact ordered sequence match
+bangalore mtc,2164,2200,1,23485,Exact ordered sequence match
+bangalore mtc,2164,2223,1,23485,Exact ordered sequence match
+bangalore mtc,2164,6463,1,23485,Exact ordered sequence match
+bangalore mtc,2164,6464,1,23485,Exact ordered sequence match
+bangalore mtc,2164,8325,1,23485,Exact ordered sequence match
+bangalore mtc,2164,8712,1,23485,Exact ordered sequence match
+bangalore mtc,2193,2200,1,23485,Exact ordered sequence match
+bangalore mtc,2193,2223,1,23485,Exact ordered sequence match
+bangalore mtc,2193,6463,1,23485,Exact ordered sequence match
+bangalore mtc,2193,6464,1,23485,Exact ordered sequence match
+bangalore mtc,2193,8325,1,23485,Exact ordered sequence match
+bangalore mtc,2193,8712,1,23485,Exact ordered sequence match
+bangalore mtc,2200,2223,1,23485,Exact ordered sequence match
+bangalore mtc,2200,6463,1,23485,Exact ordered sequence match
+bangalore mtc,2200,6464,1,23485,Exact ordered sequence match
+bangalore mtc,2200,8325,1,23485,Exact ordered sequence match
+bangalore mtc,2200,8712,1,23485,Exact ordered sequence match
+bangalore mtc,2223,6463,1,23485,Exact ordered sequence match
+bangalore mtc,2223,6464,1,23485,Exact ordered sequence match
+bangalore mtc,2223,8325,1,23485,Exact ordered sequence match
+bangalore mtc,2223,8712,1,23485,Exact ordered sequence match
+bangalore mtc,6463,6464,1,23485,Exact ordered sequence match
+bangalore mtc,6463,8325,1,23485,Exact ordered sequence match
+bangalore mtc,6463,8712,1,23485,Exact ordered sequence match
+bangalore mtc,6464,8325,1,23485,Exact ordered sequence match
+bangalore mtc,6464,8712,1,23485,Exact ordered sequence match
+bangalore mtc,8325,8712,1,23485,Exact ordered sequence match
+bangalore mtc,1170,3587,22,23924 -> 20951 -> 20784 -> 39872 -> 20675 -> 21143 -> 20974 -> 35646 -> 21192 -> 20881 -> 21034 -> 20642 -> 21065 -> 20966 -> 20563 -> 21281 -> 21166_PF2 -> 20928 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,6146,6608,46,24016 -> 22564 -> 21691 -> 21900 -> 22307 -> 22277 -> 21969 -> 20637 -> 20961 -> 20757 -> 20660 -> 20823 -> 20919 -> 22593 -> 20998 -> 20884 -> 20815 -> 21522 -> 20903 -> 20618 -> 20838 -> 21263 -> 20614 -> 20914 -> 21229 -> 21112 -> 20615 -> 20977 -> 20774 -> 20762 -> 20912 -> 23194 -> 21031 -> 20894 -> 21058 -> 20753 -> 20770 -> 20639 -> 21091 -> 20888 -> 20850 -> 20597 -> 20748 -> 20569 -> 21176 -> 20707,Exact ordered sequence match
+bangalore mtc,5017,991,12,24379 -> 33635 -> 21165 -> 21028 -> 21051 -> 21008 -> 20811 -> 20752 -> 20991 -> 20971 -> 20703 -> 20921_PF5,Exact ordered sequence match
+bangalore mtc,8500,9495,8,25068 -> 31885 -> 35749 -> 34337 -> 22357 -> 25816 -> 21018 -> 20922,Exact ordered sequence match
+bangalore mtc,2787,3916,13,28443 -> 29476 -> 34225 -> 33916 -> 33651 -> 27712 -> 21237 -> 21137 -> 21069 -> 20685 -> 20567 -> 21114 -> 21080,Exact ordered sequence match
+bangalore mtc,7987,8717,2,28843 -> 21500,Exact ordered sequence match
+bangalore mtc,5424,5426,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5424,5427,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5424,5489,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5424,5862,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5426,5427,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5426,5489,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5426,5862,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5427,5489,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5427,5862,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,5489,5862,2,29629 -> 36643,Exact ordered sequence match
+bangalore mtc,2437,3029,46,29657 -> 32846 -> 28938 -> 28145 -> 32391 -> 32959 -> 21908 -> 21906 -> 21760 -> 22449 -> 22554 -> 21822 -> 22321 -> 20837 -> 20681 -> 20800 -> 20865 -> 21078 -> 21768 -> 37983 -> 22411 -> 35198 -> 38419 -> 33145 -> 21782 -> 21954 -> 22493 -> 22238 -> 21697 -> 21113 -> 21228 -> 20657 -> 20635 -> 21061 -> 20862 -> 20671 -> 20742 -> 20806 -> 20807 -> 20969 -> 20846 -> 20970 -> 21126 -> 20727 -> 21232 -> 22199,Exact ordered sequence match
+bangalore mtc,1665,1746,13,35100 -> 23946 -> 23947 -> 23948 -> 34400 -> 22351 -> 22349 -> 23672 -> 35219 -> 22486 -> 22518 -> 22278 -> 21173,Exact ordered sequence match
+bangalore mtc,2895,6845,2,35708 -> 33301,Exact ordered sequence match
+bangalore mtc,1276,3969,2,35721 -> 24833,Exact ordered sequence match
+bangalore mtc,5149,5495,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5149,5537,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5149,5684,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5495,5537,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5495,5684,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5537,5684,2,35737 -> 35739,Exact ordered sequence match
+bangalore mtc,5149,5495,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,5149,5537,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,5149,5684,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,5495,5537,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,5495,5684,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,5537,5684,2,35739 -> 35737,Exact ordered sequence match
+bangalore mtc,3943,4052,1,35746,Exact ordered sequence match
+bangalore mtc,3943,4239,1,35746,Exact ordered sequence match
+bangalore mtc,3943,4755,1,35746,Exact ordered sequence match
+bangalore mtc,3943,4823,1,35746,Exact ordered sequence match
+bangalore mtc,3943,5532,1,35746,Exact ordered sequence match
+bangalore mtc,4052,4239,1,35746,Exact ordered sequence match
+bangalore mtc,4052,4755,1,35746,Exact ordered sequence match
+bangalore mtc,4052,4823,1,35746,Exact ordered sequence match
+bangalore mtc,4052,5532,1,35746,Exact ordered sequence match
+bangalore mtc,4239,4755,1,35746,Exact ordered sequence match
+bangalore mtc,4239,4823,1,35746,Exact ordered sequence match
+bangalore mtc,4239,5532,1,35746,Exact ordered sequence match
+bangalore mtc,4755,4823,1,35746,Exact ordered sequence match
+bangalore mtc,4755,5532,1,35746,Exact ordered sequence match
+bangalore mtc,4823,5532,1,35746,Exact ordered sequence match
+bangalore mtc,4924,9099,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,4924,9100,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,4924,9518,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,4924,9519,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9099,9100,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9099,9518,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9099,9519,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9100,9518,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9100,9519,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,9518,9519,2,35746 -> 36368,Exact ordered sequence match
+bangalore mtc,2262,4441,22,35932 -> 20571 -> 20688 -> 21021 -> 35204 -> 23653 -> 35147 -> 35205 -> 23702 -> 21544_PF2 -> 21446 -> 21563 -> 21592 -> 23759 -> 22434 -> 38814 -> 22225 -> 22291 -> 22565 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1741,9125,23,35944 -> 20974 -> 22235 -> 35359 -> 22617 -> 21731 -> 21800 -> 22503 -> 22510 -> 22290 -> 24821 -> 21916 -> 35940 -> 22073 -> 22361 -> 26131 -> 22000 -> 22390 -> 35942 -> 22548 -> 31156 -> 27670 -> 26321,Exact ordered sequence match
+bangalore mtc,1823,6446,26,35964 -> 30131 -> 23469 -> 23470 -> 23471 -> 23472 -> 23473 -> 23474 -> 27792 -> 35349 -> 27559 -> 35347 -> 24042 -> 35074 -> 22920 -> 21444 -> 21542 -> 21544_PF1 -> 21446 -> 21563 -> 22505 -> 22294 -> 22445 -> 21718 -> 20986 -> 20945,Exact ordered sequence match
+bangalore mtc,5518,5520,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,5518,5522,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,5518,6039,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,5520,5522,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,5520,6039,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,5522,6039,2,36231 -> 36670,Exact ordered sequence match
+bangalore mtc,2952,5681,2,36248 -> 36275,Exact ordered sequence match
+bangalore mtc,2952,5958,2,36248 -> 36275,Exact ordered sequence match
+bangalore mtc,5681,5958,2,36248 -> 36275,Exact ordered sequence match
+bangalore mtc,2952,5681,2,36275 -> 36248,Exact ordered sequence match
+bangalore mtc,2952,5958,2,36275 -> 36248,Exact ordered sequence match
+bangalore mtc,5681,5958,2,36275 -> 36248,Exact ordered sequence match
+bangalore mtc,8509,9285,2,36283 -> 36579,Exact ordered sequence match
+bangalore mtc,7645,9282,2,36283 -> 38900,Exact ordered sequence match
+bangalore mtc,4924,9099,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,4924,9100,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,4924,9518,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,4924,9519,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9099,9100,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9099,9518,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9099,9519,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9100,9518,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9100,9519,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,9518,9519,2,36368 -> 35746,Exact ordered sequence match
+bangalore mtc,3952,5711,2,36396 -> 36398,Exact ordered sequence match
+bangalore mtc,3952,5711,2,36398 -> 36396,Exact ordered sequence match
+bangalore mtc,3943,3946,2,36401 -> 35746,Exact ordered sequence match
+bangalore mtc,4048,4244,2,36410 -> 36433,Exact ordered sequence match
+bangalore mtc,7347,9047,2,36410 -> 38900,Exact ordered sequence match
+bangalore mtc,4048,4053,2,36433 -> 36410,Exact ordered sequence match
+bangalore mtc,4048,4244,2,36433 -> 36410,Exact ordered sequence match
+bangalore mtc,4053,4244,2,36433 -> 36410,Exact ordered sequence match
+bangalore mtc,7238,7248,2,36456 -> 38856,Exact ordered sequence match
+bangalore mtc,7258,7260,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7258,7262,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7258,7263,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7258,7268,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7258,7270,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7260,7262,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7260,7263,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7260,7268,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7260,7270,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7262,7263,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7262,7268,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7262,7270,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7263,7268,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7263,7270,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,7268,7270,2,36456 -> 38865,Exact ordered sequence match
+bangalore mtc,4662,8347,2,36489 -> 36586,Exact ordered sequence match
+bangalore mtc,4287,6426,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,4287,7765,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,4287,8660,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,6426,7765,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,6426,8660,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,7765,8660,2,36493 -> 36494,Exact ordered sequence match
+bangalore mtc,4287,6426,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,4287,7765,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,4287,8660,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,6426,7765,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,6426,8660,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,7765,8660,2,36494 -> 36493,Exact ordered sequence match
+bangalore mtc,4435,6603,2,36526 -> 36527,Exact ordered sequence match
+bangalore mtc,4435,6603,2,36527 -> 36526,Exact ordered sequence match
+bangalore mtc,4751,8935,2,36541 -> 36617,Exact ordered sequence match
+bangalore mtc,9293,9295,2,36557 -> 36577,Exact ordered sequence match
+bangalore mtc,9293,9295,2,36577 -> 36557,Exact ordered sequence match
+bangalore mtc,8509,9285,2,36579 -> 36283,Exact ordered sequence match
+bangalore mtc,4662,8347,2,36586 -> 36489,Exact ordered sequence match
+bangalore mtc,7384,9458,2,36608 -> 35794,Exact ordered sequence match
+bangalore mtc,4751,8935,2,36617 -> 36541,Exact ordered sequence match
+bangalore mtc,4945,5424,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,4945,5426,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,4945,5427,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,4945,5862,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5424,5426,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5424,5427,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5424,5862,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5426,5427,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5426,5862,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,5427,5862,2,36643 -> 29629,Exact ordered sequence match
+bangalore mtc,4965,5457,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,4965,6524,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,4965,6531,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,4965,6534,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,4965,6535,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,5457,6524,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,5457,6531,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,5457,6534,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,5457,6535,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6524,6531,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6524,6534,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6524,6535,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6531,6534,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6531,6535,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,6534,6535,2,36649 -> 36650,Exact ordered sequence match
+bangalore mtc,4965,5457,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,4965,6524,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,4965,6531,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,4965,6534,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,4965,6535,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,5457,6524,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,5457,6531,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,5457,6534,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,5457,6535,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6524,6531,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6524,6534,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6524,6535,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6531,6534,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6531,6535,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,6534,6535,2,36650 -> 36649,Exact ordered sequence match
+bangalore mtc,5518,5520,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5518,5522,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5518,6039,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5520,5522,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5520,6039,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5522,6039,2,36670 -> 36231,Exact ordered sequence match
+bangalore mtc,5440,5578,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,5440,5838,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,5440,6430,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,5578,5838,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,5578,6430,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,5838,6430,2,36739 -> 36740,Exact ordered sequence match
+bangalore mtc,3315,5794,34,37149 -> 35260 -> 21997 -> 22612 -> 34913 -> 22580 -> 22582 -> 22829 -> 22413 -> 22488 -> 22558 -> 20959 -> 21037 -> 22662 -> 22261 -> 22628 -> 22002 -> 22022 -> 39490 -> 22004 -> 22194 -> 22485 -> 22337 -> 22179 -> 21923_PF1 -> 21913 -> 21865 -> 22288 -> 31011 -> 20970 -> 21126 -> 20727 -> 21232 -> 22199,Exact ordered sequence match
+bangalore mtc,5780,5795,35,37149 -> 35260 -> 21997 -> 22612 -> 34913 -> 22580 -> 22582 -> 22829 -> 22413 -> 22488 -> 22558 -> 20959 -> 21037 -> 22662 -> 22261 -> 22628 -> 22002 -> 22022 -> 39490 -> 22004 -> 22194 -> 22485 -> 22337 -> 22179 -> 21923_PF1 -> 21913 -> 21865 -> 22288 -> 31011 -> 20970 -> 21126 -> 22667 -> 20725 -> 35383 -> 20922,Exact ordered sequence match
+bangalore mtc,1734,5796,31,37149 -> 35260 -> 24872 -> 22019 -> 21980 -> 22562 -> 35149 -> 23906 -> 22546 -> 21813 -> 22629 -> 21866 -> 22497 -> 22391 -> 22462 -> 23570 -> 22110 -> 21950 -> 21779 -> 21770 -> 21937 -> 35183 -> 22435 -> 21758 -> 22515 -> 21765 -> 21645 -> 40422 -> 22074 -> 22105 -> 21671,Exact ordered sequence match
+bangalore mtc,5907,5928,16,37589 -> 40025 -> 33520 -> 40028 -> 40029 -> 38420 -> 22410 -> 37982 -> 20670 -> 21079 -> 38121 -> 20801 -> 37197 -> 37509 -> 20901 -> 20902,Exact ordered sequence match
+bangalore mtc,2725,6545,14,37713 -> 22273 -> 22090 -> 22083 -> 22298 -> 21863 -> 21857 -> 21706 -> 21868 -> 35138 -> 21258 -> 20983 -> 20697 -> 20922,Exact ordered sequence match
+bangalore mtc,7238,7248,2,38856 -> 36456,Exact ordered sequence match
+bangalore mtc,7258,7260,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7258,7262,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7258,7263,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7258,7268,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7258,7270,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7260,7262,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7260,7263,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7260,7268,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7260,7270,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7262,7263,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7262,7268,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7262,7270,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7263,7268,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7263,7270,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,7268,7270,2,38865 -> 36456,Exact ordered sequence match
+bangalore mtc,9171,9389,3,38888 -> 40041 -> 40073,Exact ordered sequence match
+bangalore mtc,9173,9365,9,38888 -> 40251 -> 40253 -> 40264 -> 40066 -> 40069 -> 40080 -> 40169 -> 40086,Exact ordered sequence match
+bangalore mtc,7347,9047,2,38900 -> 36410,Exact ordered sequence match
+bangalore mtc,7606,9088,2,38961 -> 38859,Exact ordered sequence match
+bangalore mtc,7644,9281,2,38998 -> 36283,Exact ordered sequence match
+bangalore mtc,8494,8496,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,8497,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,8799,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,9403,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,9407,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,8497,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,8799,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,9403,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,9407,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8496,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8497,8799,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8497,9403,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8497,9407,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8497,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8497,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8799,9403,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8799,9407,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8799,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8799,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9403,9407,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9403,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9403,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9407,9409,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9407,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,9409,9411,2,39646 -> 39655,Exact ordered sequence match
+bangalore mtc,8494,8799,2,39655 -> 39646,Exact ordered sequence match
+bangalore mtc,8494,9403,2,39655 -> 39646,Exact ordered sequence match
+bangalore mtc,8799,9403,2,39655 -> 39646,Exact ordered sequence match
+bangalore mtc,8835,8836,2,39853 -> 39646,Exact ordered sequence match
+bangalore mtc,9171,9389,3,40073 -> 40042 -> 38880,Exact ordered sequence match
+bangalore mtc,9173,9365,9,40086 -> 40082 -> 40080 -> 40069 -> 40066 -> 40059 -> 40254 -> 40252 -> 38880,Exact ordered sequence match
+bangalore mtc,9406,9408,2,40476 -> 39646,Exact ordered sequence match
+bangalore mtc,9406,9410,2,40476 -> 39646,Exact ordered sequence match
+bangalore mtc,9408,9410,2,40476 -> 39646,Exact ordered sequence match
+bangalore mtc,9584,9625,2,40590 -> 36747,Exact ordered sequence match

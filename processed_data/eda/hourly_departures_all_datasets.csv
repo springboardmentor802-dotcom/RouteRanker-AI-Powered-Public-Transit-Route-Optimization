@@ -1,0 +1,241 @@
+dataset,hour,scheduled_departures
+Ahmedabad gtfs_compat,0,0
+Ahmedabad gtfs_compat,1,0
+Ahmedabad gtfs_compat,2,0
+Ahmedabad gtfs_compat,3,0
+Ahmedabad gtfs_compat,4,0
+Ahmedabad gtfs_compat,5,210
+Ahmedabad gtfs_compat,6,827
+Ahmedabad gtfs_compat,7,1072
+Ahmedabad gtfs_compat,8,1055
+Ahmedabad gtfs_compat,9,925
+Ahmedabad gtfs_compat,10,888
+Ahmedabad gtfs_compat,11,835
+Ahmedabad gtfs_compat,12,779
+Ahmedabad gtfs_compat,13,739
+Ahmedabad gtfs_compat,14,810
+Ahmedabad gtfs_compat,15,934
+Ahmedabad gtfs_compat,16,945
+Ahmedabad gtfs_compat,17,880
+Ahmedabad gtfs_compat,18,868
+Ahmedabad gtfs_compat,19,832
+Ahmedabad gtfs_compat,20,743
+Ahmedabad gtfs_compat,21,556
+Ahmedabad gtfs_compat,22,374
+Ahmedabad gtfs_compat,23,51
+bangalore mtc,0,43
+bangalore mtc,1,44
+bangalore mtc,2,31
+bangalore mtc,3,72
+bangalore mtc,4,583
+bangalore mtc,5,1998
+bangalore mtc,6,3448
+bangalore mtc,7,4115
+bangalore mtc,8,4504
+bangalore mtc,9,3379
+bangalore mtc,10,3362
+bangalore mtc,11,3632
+bangalore mtc,12,3378
+bangalore mtc,13,3320
+bangalore mtc,14,3983
+bangalore mtc,15,4029
+bangalore mtc,16,3481
+bangalore mtc,17,3696
+bangalore mtc,18,3406
+bangalore mtc,19,2809
+bangalore mtc,20,2241
+bangalore mtc,21,1704
+bangalore mtc,22,444
+bangalore mtc,23,134
+bus,0,285
+bus,1,184
+bus,2,162
+bus,3,162
+bus,4,665
+bus,5,3175
+bus,6,4786
+bus,7,5977
+bus,8,5785
+bus,9,5192
+bus,10,4813
+bus,11,4957
+bus,12,4744
+bus,13,5468
+bus,14,5589
+bus,15,5982
+bus,16,5752
+bus,17,5191
+bus,18,4908
+bus,19,4958
+bus,20,4473
+bus,21,3343
+bus,22,1950
+bus,23,892
+chennai-unified-gtfs,0,105
+chennai-unified-gtfs,1,105
+chennai-unified-gtfs,2,103
+chennai-unified-gtfs,3,203
+chennai-unified-gtfs,4,870
+chennai-unified-gtfs,5,2168
+chennai-unified-gtfs,6,3012
+chennai-unified-gtfs,7,2807
+chennai-unified-gtfs,8,2855
+chennai-unified-gtfs,9,2682
+chennai-unified-gtfs,10,2712
+chennai-unified-gtfs,11,2767
+chennai-unified-gtfs,12,2716
+chennai-unified-gtfs,13,2932
+chennai-unified-gtfs,14,3071
+chennai-unified-gtfs,15,3045
+chennai-unified-gtfs,16,2953
+chennai-unified-gtfs,17,2858
+chennai-unified-gtfs,18,2754
+chennai-unified-gtfs,19,2616
+chennai-unified-gtfs,20,2360
+chennai-unified-gtfs,21,1790
+chennai-unified-gtfs,22,749
+chennai-unified-gtfs,23,202
+delhi-dtc-20feb19,0,0
+delhi-dtc-20feb19,1,0
+delhi-dtc-20feb19,2,0
+delhi-dtc-20feb19,3,0
+delhi-dtc-20feb19,4,24
+delhi-dtc-20feb19,5,210
+delhi-dtc-20feb19,6,397
+delhi-dtc-20feb19,7,596
+delhi-dtc-20feb19,8,589
+delhi-dtc-20feb19,9,587
+delhi-dtc-20feb19,10,527
+delhi-dtc-20feb19,11,538
+delhi-dtc-20feb19,12,520
+delhi-dtc-20feb19,13,559
+delhi-dtc-20feb19,14,507
+delhi-dtc-20feb19,15,608
+delhi-dtc-20feb19,16,558
+delhi-dtc-20feb19,17,593
+delhi-dtc-20feb19,18,514
+delhi-dtc-20feb19,19,526
+delhi-dtc-20feb19,20,423
+delhi-dtc-20feb19,21,290
+delhi-dtc-20feb19,22,78
+delhi-dtc-20feb19,23,14
+KochiTransport,0,0
+KochiTransport,1,0
+KochiTransport,2,0
+KochiTransport,3,0
+KochiTransport,4,0
+KochiTransport,5,0
+KochiTransport,6,933
+KochiTransport,7,0
+KochiTransport,8,0
+KochiTransport,9,0
+KochiTransport,10,0
+KochiTransport,11,0
+KochiTransport,12,0
+KochiTransport,13,0
+KochiTransport,14,0
+KochiTransport,15,0
+KochiTransport,16,0
+KochiTransport,17,0
+KochiTransport,18,0
+KochiTransport,19,0
+KochiTransport,20,0
+KochiTransport,21,0
+KochiTransport,22,0
+KochiTransport,23,0
+mumbai gtfs_compat,0,1133
+mumbai gtfs_compat,1,507
+mumbai gtfs_compat,2,121
+mumbai gtfs_compat,3,110
+mumbai gtfs_compat,4,609
+mumbai gtfs_compat,5,2166
+mumbai gtfs_compat,6,5208
+mumbai gtfs_compat,7,6384
+mumbai gtfs_compat,8,6485
+mumbai gtfs_compat,9,6221
+mumbai gtfs_compat,10,5903
+mumbai gtfs_compat,11,5676
+mumbai gtfs_compat,12,5116
+mumbai gtfs_compat,13,4889
+mumbai gtfs_compat,14,4770
+mumbai gtfs_compat,15,5026
+mumbai gtfs_compat,16,5646
+mumbai gtfs_compat,17,5668
+mumbai gtfs_compat,18,5563
+mumbai gtfs_compat,19,5506
+mumbai gtfs_compat,20,5221
+mumbai gtfs_compat,21,4864
+mumbai gtfs_compat,22,3879
+mumbai gtfs_compat,23,2409
+pune mdb-3137-202610080025,0,7
+pune mdb-3137-202610080025,1,9
+pune mdb-3137-202610080025,2,7
+pune mdb-3137-202610080025,3,8
+pune mdb-3137-202610080025,4,46
+pune mdb-3137-202610080025,5,418
+pune mdb-3137-202610080025,6,921
+pune mdb-3137-202610080025,7,1118
+pune mdb-3137-202610080025,8,1186
+pune mdb-3137-202610080025,9,1160
+pune mdb-3137-202610080025,10,1081
+pune mdb-3137-202610080025,11,1033
+pune mdb-3137-202610080025,12,994
+pune mdb-3137-202610080025,13,856
+pune mdb-3137-202610080025,14,594
+pune mdb-3137-202610080025,15,290
+pune mdb-3137-202610080025,16,136
+pune mdb-3137-202610080025,17,84
+pune mdb-3137-202610080025,18,72
+pune mdb-3137-202610080025,19,39
+pune mdb-3137-202610080025,20,20
+pune mdb-3137-202610080025,21,17
+pune mdb-3137-202610080025,22,26
+pune mdb-3137-202610080025,23,6
+Rajkot gtfs_compat,0,81
+Rajkot gtfs_compat,1,0
+Rajkot gtfs_compat,2,2
+Rajkot gtfs_compat,3,2
+Rajkot gtfs_compat,4,2
+Rajkot gtfs_compat,5,31
+Rajkot gtfs_compat,6,204
+Rajkot gtfs_compat,7,213
+Rajkot gtfs_compat,8,217
+Rajkot gtfs_compat,9,214
+Rajkot gtfs_compat,10,225
+Rajkot gtfs_compat,11,213
+Rajkot gtfs_compat,12,199
+Rajkot gtfs_compat,13,172
+Rajkot gtfs_compat,14,180
+Rajkot gtfs_compat,15,219
+Rajkot gtfs_compat,16,234
+Rajkot gtfs_compat,17,204
+Rajkot gtfs_compat,18,212
+Rajkot gtfs_compat,19,190
+Rajkot gtfs_compat,20,120
+Rajkot gtfs_compat,21,30
+Rajkot gtfs_compat,22,4
+Rajkot gtfs_compat,23,0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,0,22
+telangana_opendata_gtfs_tgsrtc_08_february_2026,1,14
+telangana_opendata_gtfs_tgsrtc_08_february_2026,2,15
+telangana_opendata_gtfs_tgsrtc_08_february_2026,3,74
+telangana_opendata_gtfs_tgsrtc_08_february_2026,4,552
+telangana_opendata_gtfs_tgsrtc_08_february_2026,5,1634
+telangana_opendata_gtfs_tgsrtc_08_february_2026,6,2937
+telangana_opendata_gtfs_tgsrtc_08_february_2026,7,3183
+telangana_opendata_gtfs_tgsrtc_08_february_2026,8,2927
+telangana_opendata_gtfs_tgsrtc_08_february_2026,9,2750
+telangana_opendata_gtfs_tgsrtc_08_february_2026,10,2610
+telangana_opendata_gtfs_tgsrtc_08_february_2026,11,2394
+telangana_opendata_gtfs_tgsrtc_08_february_2026,12,2417
+telangana_opendata_gtfs_tgsrtc_08_february_2026,13,2589
+telangana_opendata_gtfs_tgsrtc_08_february_2026,14,2963
+telangana_opendata_gtfs_tgsrtc_08_february_2026,15,2969
+telangana_opendata_gtfs_tgsrtc_08_february_2026,16,2831
+telangana_opendata_gtfs_tgsrtc_08_february_2026,17,2838
+telangana_opendata_gtfs_tgsrtc_08_february_2026,18,2835
+telangana_opendata_gtfs_tgsrtc_08_february_2026,19,2627
+telangana_opendata_gtfs_tgsrtc_08_february_2026,20,2101
+telangana_opendata_gtfs_tgsrtc_08_february_2026,21,1164
+telangana_opendata_gtfs_tgsrtc_08_february_2026,22,377
+telangana_opendata_gtfs_tgsrtc_08_february_2026,23,69
