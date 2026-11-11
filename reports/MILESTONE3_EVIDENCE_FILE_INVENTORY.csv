@@ -1,0 +1,20 @@
+evidence,file,rows,columns,status
+KMeans evaluation,processed_data\kmeans_evaluation\kmeans_evaluation_summary.csv,20,8,Found
+KMeans vs DBSCAN fair comparison,processed_data\clustering_results\kmeans_dbscan_fair_comparison_all_datasets.csv,20,10,Found
+XGBoost and Random Forest comparison,processed_data\classification_evaluation\xgboost_random_forest_comparison.csv,18,10,Found
+Saved-model validation summary,processed_data\classification_evaluation\all_datasets_saved_model_validation_summary.csv,10,10,Found
+Saved-model inference smoke test,processed_data\classification_evaluation\saved_model_inference_smoke_test.csv,3173,7,Found
+Inefficient-route screening,processed_data\optimization\inefficient_route_candidates_all_datasets.csv,1802,77,Found
+Frequency review,processed_data\optimization\frequency_adjustment_review_all_datasets.csv,15301,65,Found
+Completed merge schedule validation,processed_data\optimization\route_merge_schedule_validation_completed_all_datasets.csv,20597,27,Found
+Merge recommendations,processed_data\optimization\route_merge_recommendations_all_datasets.csv,21,19,Found
+Original split review candidates,processed_data\optimization\route_split_review_candidates_all_datasets.csv,4112,10,Found
+Corrected direction-aware split review,processed_data\optimization\route_split_corrected_direction_aware_review.csv,56,20,Found
+Current versus proposed comparison,processed_data\optimization\current_vs_proposed_comparison_all_datasets.csv,10,50,Found
+Travel-time validation summary,processed_data\validation\travel_time_validation_summary.csv,10,17,Found
+Frequency patterns - all datasets,processed_data\optimization\frequency_patterns\frequency_patterns_all_datasets.csv,54790,16,Found
+Frequency pattern dataset summary,processed_data\optimization\frequency_patterns\frequency_pattern_dataset_summary.csv,10,8,Found
+Frequency scenario candidates,processed_data\optimization\frequency_patterns\frequency_scenario_candidates_all_datasets.csv,2609,16,Found
+Frequency adjustment scenario results,processed_data\optimization\frequency_patterns\frequency_adjustment_scenario_results.csv,5218,22,Found
+Frequency adjustment scenario summary,processed_data\optimization\frequency_patterns\frequency_adjustment_scenario_summary.csv,18,9,Found
+Baseline vs simulated frequency comparison,processed_data\optimization\frequency_patterns\baseline_vs_simulated_frequency_comparison_all_datasets.csv,20,12,Found

@@ -1,0 +1,11 @@
+dataset,trips,stop_time_rows,invalid_sequences,invalid_arrivals,invalid_departures,trips_with_time_order_issues,missing_durations,negative_durations,trips_over_12h,trips_over_48h,trips_with_gaps_over_60m,segments_over_60m,segments_over_120m,segments_over_360m,trips_with_repeated_blocks,max_repeated_block_length
+Ahmedabad gtfs_compat,14323,646471,0,0,0,0,0,0,77,35,76,90,90,90,0,0
+bangalore mtc,57836,1540686,0,0,0,0,0,0,1,0,249,261,16,0,0,0
+bus,89393,3724320,0,0,0,0,0,0,5,0,1342,3052,310,0,0,0
+chennai-unified-gtfs,48435,1389081,0,0,0,0,0,0,0,0,93,94,0,0,0,0
+delhi-dtc-20feb19,16562,389145,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+KochiTransport,933,46648,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+mumbai gtfs_compat,99080,2655026,0,0,0,0,0,0,0,0,109,224,78,0,0,0
+pune mdb-3137-202610080025,10128,429302,0,0,0,0,0,0,0,0,47,47,47,0,0,0
+Rajkot gtfs_compat,3168,94206,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+telangana_opendata_gtfs_tgsrtc_08_february_2026,44892,1132807,0,0,0,0,0,0,23937,829,20039,196511,6319,52,2,16

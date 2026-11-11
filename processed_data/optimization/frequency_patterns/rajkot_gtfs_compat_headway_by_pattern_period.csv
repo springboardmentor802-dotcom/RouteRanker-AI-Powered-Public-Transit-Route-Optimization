@@ -1,0 +1,695 @@
+dataset,route_id,service_id,active_days,direction_id,pattern_id,stop_count,time_period,service_day_offset,trip_records,unique_departures,duplicate_departure_records,median_headway_min,p90_headway_min,max_headway_min,candidate_flag
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,1,606e0290fb9a,36,Morning peak,0,4,4,0,30.0,110.0,130.0,False
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,1,606e0290fb9a,36,Midday,0,2,2,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,1,606e0290fb9a,36,Evening peak,0,2,2,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,0,6214b2539646,27,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,0,6214b2539646,27,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,0,6214b2539646,27,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,0,6214b2539646,27,Midday,0,6,6,0,50.0,98.0,130.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,1,6a31be18a212,27,Morning peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,1,6a31be18a212,27,Midday,0,6,6,0,50.0,98.0,130.0,False
+Rajkot gtfs_compat,R63,WEEKDAY,MTWTFSS,1,6a31be18a212,27,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R64,WEEKDAY,MTWTFSS,0,61bb3405b7dd,53,Morning peak,0,2,2,0,115.0,115.0,115.0,False
+Rajkot gtfs_compat,R64,WEEKDAY,MTWTFSS,0,61bb3405b7dd,53,Midday,0,2,2,0,130.0,130.0,130.0,False
+Rajkot gtfs_compat,R64,WEEKDAY,MTWTFSS,1,867798e370e9,53,Morning peak,0,2,2,0,120.0,120.0,120.0,False
+Rajkot gtfs_compat,R64,WEEKDAY,MTWTFSS,1,867798e370e9,53,Midday,0,2,2,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,0,be9f0f83f3ab,52,Morning peak,0,3,3,0,75.0,87.0,90.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,0,be9f0f83f3ab,52,Midday,0,3,3,0,150.0,166.0,170.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,0,be9f0f83f3ab,52,Evening peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,1,bb86fea5b484,52,Morning peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,1,bb86fea5b484,52,Midday,0,3,3,0,150.0,198.0,210.0,False
+Rajkot gtfs_compat,R65,WEEKDAY,MTWTFSS,1,bb86fea5b484,52,Evening peak,0,3,3,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,0,6df214b9c94c,24,Morning peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,0,6df214b9c94c,24,Midday,0,7,7,0,40.0,75.0,110.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,0,6df214b9c94c,24,Evening peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,0,6df214b9c94c,24,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,1,5cace09a332e,24,Morning peak,0,5,5,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,1,5cace09a332e,24,Midday,0,7,7,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,1,5cace09a332e,24,Evening peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R66,WEEKDAY,MTWTFSS,1,5cace09a332e,24,Late evening,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,0,a95b3918d1c2,23,Early morning,0,16,1,15,,,,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,0,a95b3918d1c2,23,Midday,0,5,5,0,50.0,141.50000000000003,170.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,0,a95b3918d1c2,23,Evening peak,0,5,5,0,45.0,65.0,65.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,0,a95b3918d1c2,23,Morning peak,0,4,4,0,25.0,65.0,75.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,0,a95b3918d1c2,23,Late evening,0,2,2,0,25.0,25.0,25.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,1,49c9f42ab80c,34,Morning peak,0,10,10,0,22.0,25.0,25.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,1,49c9f42ab80c,34,Midday,0,19,19,0,22.5,25.0,40.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,1,49c9f42ab80c,34,Evening peak,0,11,11,0,25.0,30.0,30.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,1,49c9f42ab80c,34,Late evening,0,4,4,0,15.0,27.0,30.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,1,775b942b4401,23,Morning peak,0,9,9,0,25.0,25.0,25.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,1,775b942b4401,23,Midday,0,10,10,0,25.0,45.000000000000014,125.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,1,775b942b4401,23,Evening peak,0,11,11,0,22.5,25.0,25.0,False
+Rajkot gtfs_compat,R67,WEEKDAY,MTWTFSS,1,775b942b4401,23,Late evening,0,4,4,0,25.0,25.0,25.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,0,1b95b4442902,21,Morning peak,0,3,3,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,0,1b95b4442902,21,Evening peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,0,1b95b4442902,21,Midday,0,5,5,0,60.0,123.00000000000001,150.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,1,9af3bd6f945f,21,Morning peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,1,9af3bd6f945f,21,Evening peak,0,3,3,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R68,WEEKDAY,MTWTFSS,1,9af3bd6f945f,21,Midday,0,5,5,0,60.0,123.00000000000001,150.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,0,6f294478dc28,28,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,0,6f294478dc28,28,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,0,6f294478dc28,28,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,0,6f294478dc28,28,Midday,0,6,6,0,50.0,92.0,120.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,1,3e76a02ecacb,28,Morning peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,1,3e76a02ecacb,28,Midday,0,6,6,0,50.0,92.0,120.0,False
+Rajkot gtfs_compat,R69,WEEKDAY,MTWTFSS,1,3e76a02ecacb,28,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,0,d7e54f3fb543,47,Morning peak,0,3,3,0,72.5,86.5,90.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,0,d7e54f3fb543,47,Midday,0,4,4,0,40.0,108.0,125.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,0,d7e54f3fb543,47,Evening peak,0,2,2,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,0,d7e54f3fb543,47,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,1,9fb5413cdead,47,Morning peak,0,4,4,0,65.0,85.0,90.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,1,9fb5413cdead,47,Evening peak,0,2,2,0,120.0,120.0,120.0,False
+Rajkot gtfs_compat,R6,WEEKDAY,MTWTFSS,1,9fb5413cdead,47,Midday,0,6,6,0,40.0,115.0,125.0,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,0,2c4ec66cf1c3,54,Morning peak,0,2,2,0,105.0,105.0,105.0,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,0,2c4ec66cf1c3,54,Midday,0,2,2,0,205.0,205.0,205.0,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,0,2c4ec66cf1c3,54,Evening peak,0,2,2,0,100.0,100.0,100.0,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,1,76020a382402,58,Morning peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,1,76020a382402,58,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R70,WEEKDAY,MTWTFSS,1,76020a382402,58,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,0,04d3bdccc533,39,Morning peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,0,04d3bdccc533,39,Evening peak,0,3,3,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,0,04d3bdccc533,39,Midday,0,5,5,0,60.0,116.00000000000001,140.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,0,df70132d27b6,41,Morning peak,0,3,3,0,61.5,66.7,68.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,0,df70132d27b6,41,Evening peak,0,4,4,0,13.0,94.60000000000001,115.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,0,df70132d27b6,41,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,0,df70132d27b6,41,Midday,0,5,5,0,62.5,72.0,75.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,1,4fdf8b368b8e,39,Morning peak,0,3,3,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,1,4fdf8b368b8e,39,Evening peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,1,4fdf8b368b8e,39,Midday,0,4,4,0,60.0,172.0,200.0,False
+Rajkot gtfs_compat,R71,WEEKDAY,MTWTFSS,1,4fdf8b368b8e,39,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,0,e0a2d1d71ad3,41,Morning peak,0,4,4,0,70.0,82.0,85.0,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,0,e0a2d1d71ad3,41,Midday,0,8,8,0,25.0,97.00000000000003,130.0,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,0,e0a2d1d71ad3,41,Evening peak,0,5,5,0,42.5,73.0,85.0,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,1,d688ba637596,41,Morning peak,0,2,2,0,10.0,10.0,10.0,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,1,d688ba637596,41,Midday,0,7,6,1,35.0,75.0,75.0,False
+Rajkot gtfs_compat,R72,WEEKDAY,MTWTFSS,1,d688ba637596,41,Evening peak,0,9,6,3,45.0,57.0,65.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,0,697deff7606f,27,Morning peak,0,2,2,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,0,697deff7606f,27,Midday,0,4,4,0,70.0,174.0,200.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,0,697deff7606f,27,Evening peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,1,d9b900f669f4,27,Morning peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,1,d9b900f669f4,27,Midday,0,4,4,0,90.0,162.0,180.0,False
+Rajkot gtfs_compat,R73,WEEKDAY,MTWTFSS,1,d9b900f669f4,27,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,0,4ed17c07c5fc,25,Morning peak,0,3,3,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,0,4ed17c07c5fc,25,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,0,4ed17c07c5fc,25,Midday,0,6,6,0,50.0,104.0,140.0,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,1,0564638870f8,25,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,1,0564638870f8,25,Evening peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R74,WEEKDAY,MTWTFSS,1,0564638870f8,25,Midday,0,6,6,0,50.0,104.0,140.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,0,f9c68649b6eb,33,Morning peak,0,3,3,0,75.0,83.0,85.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,0,f9c68649b6eb,33,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,0,f9c68649b6eb,33,Midday,0,3,3,0,147.5,213.5,230.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,0,f9c68649b6eb,33,Evening peak,0,4,4,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,1,407891773b9c,33,Morning peak,0,3,3,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,1,407891773b9c,33,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,1,407891773b9c,33,Midday,0,3,3,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R75,WEEKDAY,MTWTFSS,1,407891773b9c,33,Evening peak,0,4,4,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,0,656465fe567b,43,Morning peak,0,3,3,0,80.0,88.0,90.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,0,656465fe567b,43,Midday,0,3,3,0,145.0,197.0,210.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,0,656465fe567b,43,Evening peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,1,4d5e82c52484,41,Morning peak,0,3,3,0,67.5,69.5,70.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,1,4d5e82c52484,41,Evening peak,0,4,4,0,10.0,90.0,110.0,False
+Rajkot gtfs_compat,R14,WEEKDAY,MTWTFSS,1,4d5e82c52484,41,Midday,0,7,7,0,45.0,95.0,115.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,1,300a05e77ee1,43,Morning peak,0,3,3,0,80.0,88.0,90.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,1,300a05e77ee1,43,Midday,0,3,3,0,140.0,188.0,200.0,False
+Rajkot gtfs_compat,R76,WEEKDAY,MTWTFSS,1,300a05e77ee1,43,Evening peak,0,2,2,0,80.0,80.0,80.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,0,1b621a9a86f7,15,Morning peak,0,3,3,0,55.0,59.0,60.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,0,1b621a9a86f7,15,Evening peak,0,3,3,0,55.0,59.0,60.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,0,1b621a9a86f7,15,Midday,0,6,6,0,60.0,96.0,120.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,1,910944f9d249,15,Morning peak,0,5,5,0,55.0,60.0,60.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,1,910944f9d249,15,Evening peak,0,2,2,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R77,WEEKDAY,MTWTFSS,1,910944f9d249,15,Midday,0,5,5,0,60.0,102.00000000000001,120.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,0,b994a2767c2e,35,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,0,b994a2767c2e,35,Morning peak,0,3,3,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,0,b994a2767c2e,35,Evening peak,0,3,3,0,50.0,58.0,60.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,0,b994a2767c2e,35,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,0,b994a2767c2e,35,Midday,0,6,6,0,60.0,80.0,80.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,1,9dd5f751aca6,35,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,1,9dd5f751aca6,35,Morning peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,1,9dd5f751aca6,35,Midday,0,6,6,0,60.0,72.0,80.0,False
+Rajkot gtfs_compat,R78,WEEKDAY,MTWTFSS,1,9dd5f751aca6,35,Evening peak,0,3,3,0,70.0,102.0,110.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,0,3e7acaed58a6,34,Morning peak,0,5,5,0,42.5,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,0,3e7acaed58a6,34,Midday,0,9,9,0,42.5,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,0,3e7acaed58a6,34,Evening peak,0,7,7,0,42.5,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,0,3e7acaed58a6,34,Late evening,0,3,3,0,42.5,44.5,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,1,27e05fc937e7,34,Morning peak,0,7,7,0,42.5,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,1,27e05fc937e7,34,Midday,0,9,9,0,42.5,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,1,27e05fc937e7,34,Evening peak,0,6,6,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R79,WEEKDAY,MTWTFSS,1,27e05fc937e7,34,Late evening,0,2,2,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,0,0d81c1868173,24,Morning peak,0,5,5,0,40.0,64.0,70.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,0,0d81c1868173,24,Midday,0,6,6,0,50.0,99.0,125.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,0,0d81c1868173,24,Evening peak,0,5,5,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,0,0d81c1868173,24,Late evening,0,3,3,0,42.5,44.5,45.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,1,3c3ea93f252d,24,Morning peak,0,4,4,0,40.0,52.0,55.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,1,3c3ea93f252d,24,Evening peak,0,6,6,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,1,3c3ea93f252d,24,Late evening,0,2,2,0,80.0,80.0,80.0,False
+Rajkot gtfs_compat,R7,WEEKDAY,MTWTFSS,1,3c3ea93f252d,24,Midday,0,6,6,0,50.0,97.0,125.0,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,0,34ab71d6e5ce,10,Morning peak,0,14,14,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,0,34ab71d6e5ce,10,Midday,0,24,24,0,15.0,15.0,15.0,True
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,0,34ab71d6e5ce,10,Evening peak,0,16,16,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,0,34ab71d6e5ce,10,Late evening,0,6,6,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,0,ff80e527527e,55,Morning peak,0,7,7,0,30.0,57.5,70.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,0,ff80e527527e,55,Midday,0,11,11,0,31.0,45.5,50.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,0,ff80e527527e,55,Evening peak,0,7,7,0,25.0,70.0,80.0,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,1,4bf6b0799ad6,10,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,1,4bf6b0799ad6,10,Morning peak,0,14,14,0,15.0,30.0,30.0,False
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,1,4bf6b0799ad6,10,Midday,0,34,34,0,10.0,15.0,15.0,True
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,1,4bf6b0799ad6,10,Evening peak,0,23,23,0,10.0,15.0,15.0,True
+Rajkot gtfs_compat,R80,WEEKDAY,MTWTFSS,1,4bf6b0799ad6,10,Late evening,0,4,4,0,10.0,10.0,10.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,0,2acf94939d49,43,Morning peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,0,2acf94939d49,43,Midday,0,2,2,0,250.0,250.0,250.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,0,2acf94939d49,43,Evening peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,1,68fca268e591,43,Morning peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,1,68fca268e591,43,Midday,0,2,2,0,250.0,250.0,250.0,False
+Rajkot gtfs_compat,R81,WEEKDAY,MTWTFSS,1,68fca268e591,43,Evening peak,0,3,3,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,0,c38608c8dee6,23,Morning peak,0,3,3,0,65.0,69.0,70.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,0,c38608c8dee6,23,Midday,0,3,3,0,130.0,130.0,130.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,0,c38608c8dee6,23,Evening peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,1,3ce0f7641d7f,23,Morning peak,0,3,3,0,65.0,69.0,70.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,1,3ce0f7641d7f,23,Evening peak,0,3,3,0,65.0,85.0,90.0,False
+Rajkot gtfs_compat,R82,WEEKDAY,MTWTFSS,1,3ce0f7641d7f,23,Midday,0,5,5,0,67.5,84.0,90.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,0,233122de4d94,37,Morning peak,0,3,3,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,0,233122de4d94,37,Evening peak,0,3,3,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,0,233122de4d94,37,Midday,0,5,5,0,65.0,75.5,80.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,1,a60906152851,37,Morning peak,0,5,5,0,50.0,65.0,65.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,1,a60906152851,37,Evening peak,0,4,4,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R85,WEEKDAY,MTWTFSS,1,a60906152851,37,Midday,0,5,5,0,65.0,75.5,80.0,False
+Rajkot gtfs_compat,R86,WEEKDAY,MTWTFSS,1,985f47102d8a,28,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R86,WEEKDAY,MTWTFSS,1,985f47102d8a,28,Morning peak,0,5,5,0,45.0,48.5,50.0,False
+Rajkot gtfs_compat,R86,WEEKDAY,MTWTFSS,1,985f47102d8a,28,Midday,0,8,8,0,50.0,56.00000000000001,65.0,False
+Rajkot gtfs_compat,R86,WEEKDAY,MTWTFSS,1,985f47102d8a,28,Evening peak,0,4,4,0,50.0,62.0,65.0,False
+Rajkot gtfs_compat,R86,WEEKDAY,MTWTFSS,1,985f47102d8a,28,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,0,b91065d1c469,54,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,0,b91065d1c469,54,Midday,0,3,3,0,125.0,129.0,130.0,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,0,b91065d1c469,54,Evening peak,0,2,2,0,100.0,100.0,100.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,1,c7b2e752fa99,55,Morning peak,0,7,7,0,25.0,65.0,80.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,1,c7b2e752fa99,55,Midday,0,11,11,0,37.5,40.0,40.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,1,c7b2e752fa99,55,Evening peak,0,6,6,0,40.0,62.0,70.0,False
+Rajkot gtfs_compat,R15,WEEKDAY,MTWTFSS,1,c7b2e752fa99,55,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,1,625d92685c59,54,Morning peak,0,2,2,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,1,625d92685c59,54,Midday,0,3,3,0,125.0,129.0,130.0,False
+Rajkot gtfs_compat,R88,WEEKDAY,MTWTFSS,1,625d92685c59,54,Evening peak,0,2,2,0,100.0,100.0,100.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,0,ae9dbadb7147,30,Morning peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,0,ae9dbadb7147,30,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,0,ae9dbadb7147,30,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,0,ae9dbadb7147,30,Midday,0,5,5,0,50.0,120.00000000000001,150.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,1,3e7313fec8b2,30,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,1,3e7313fec8b2,30,Evening peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,1,3e7313fec8b2,30,Late evening,0,3,3,0,20.0,20.0,20.0,False
+Rajkot gtfs_compat,R89,WEEKDAY,MTWTFSS,1,3e7313fec8b2,30,Midday,0,5,5,0,50.0,120.00000000000001,150.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,0,6c3c426ea299,31,Morning peak,0,6,6,0,30.0,48.0,60.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,0,6c3c426ea299,31,Midday,0,10,10,0,30.0,49.0,65.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,0,6c3c426ea299,31,Evening peak,0,10,10,0,30.0,31.0,35.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,0,6c3c426ea299,31,Late evening,0,3,3,0,45.0,57.0,60.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,1,b088cdb6d3a1,31,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,1,b088cdb6d3a1,31,Morning peak,0,7,7,0,30.0,45.0,45.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,1,b088cdb6d3a1,31,Midday,0,12,12,0,30.0,50.0,55.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,1,b088cdb6d3a1,31,Evening peak,0,8,8,0,30.0,35.0,35.0,False
+Rajkot gtfs_compat,R8,WEEKDAY,MTWTFSS,1,b088cdb6d3a1,31,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,0,a682856aaa42,46,Morning peak,0,3,3,0,82.5,112.5,120.0,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,0,a682856aaa42,46,Midday,0,2,2,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,0,a682856aaa42,46,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,1,4b4dcdf8b629,46,Morning peak,0,2,2,0,165.0,165.0,165.0,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,1,4b4dcdf8b629,46,Midday,0,2,2,0,255.0,255.0,255.0,False
+Rajkot gtfs_compat,R91,WEEKDAY,MTWTFSS,1,4b4dcdf8b629,46,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,0,953ca278ae3f,19,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,0,953ca278ae3f,19,Evening peak,0,5,5,0,50.0,55.0,55.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,0,953ca278ae3f,19,Late evening,0,2,2,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,0,953ca278ae3f,19,Midday,0,6,6,0,50.0,82.0,100.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,1,5327ce8a3011,19,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,1,5327ce8a3011,19,Midday,0,7,7,0,50.0,77.5,100.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,1,5327ce8a3011,19,Evening peak,0,4,4,0,45.0,53.0,55.0,False
+Rajkot gtfs_compat,R92,WEEKDAY,MTWTFSS,1,5327ce8a3011,19,Late evening,0,2,2,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,0,fedc17196041,47,Midday,0,3,3,0,105.0,129.0,135.0,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,0,fedc17196041,47,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,0,fedc17196041,47,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,1,231eb436fe88,47,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,1,231eb436fe88,47,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,1,231eb436fe88,47,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R96,WEEKDAY,MTWTFSS,1,231eb436fe88,47,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,0,0d8b70df558b,30,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,0,0d8b70df558b,30,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,0,0d8b70df558b,30,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,1,75d543bcd090,30,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,1,75d543bcd090,30,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R97,WEEKDAY,MTWTFSS,1,75d543bcd090,30,Evening peak,0,2,2,0,165.0,165.0,165.0,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,0,e03322f29bfb,25,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,0,e03322f29bfb,25,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,0,e03322f29bfb,25,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,1,6ea00cdfd8ab,25,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,1,6ea00cdfd8ab,25,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R98,WEEKDAY,MTWTFSS,1,6ea00cdfd8ab,25,Evening peak,0,2,2,0,155.0,155.0,155.0,False
+Rajkot gtfs_compat,R99,WEEKDAY,MTWTFSS,0,adb2f1e5ebec,37,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R99,WEEKDAY,MTWTFSS,0,adb2f1e5ebec,37,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R99,WEEKDAY,MTWTFSS,0,adb2f1e5ebec,37,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R99,WEEKDAY,MTWTFSS,1,1eb3dc867d6d,37,Midday,0,2,2,0,180.0,180.0,180.0,False
+Rajkot gtfs_compat,R99,WEEKDAY,MTWTFSS,1,1eb3dc867d6d,37,Evening peak,0,2,2,0,165.0,165.0,165.0,False
+Rajkot gtfs_compat,R9,WEEKDAY,MTWTFSS,0,5b496c65c6eb,50,Morning peak,0,2,2,0,95.0,95.0,95.0,False
+Rajkot gtfs_compat,R9,WEEKDAY,MTWTFSS,0,5b496c65c6eb,50,Midday,0,2,2,0,145.0,145.0,145.0,False
+Rajkot gtfs_compat,R9,WEEKDAY,MTWTFSS,0,5b496c65c6eb,50,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R9,WEEKDAY,MTWTFSS,1,cfab965e2d1c,50,Morning peak,0,2,2,0,75.0,75.0,75.0,False
+Rajkot gtfs_compat,R9,WEEKDAY,MTWTFSS,1,cfab965e2d1c,50,Midday,0,3,3,0,100.0,116.0,120.0,False
+Rajkot gtfs_compat,R13A,WEEKDAY,MTWTFSS,0,7a8eac5439d5,15,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R16,WEEKDAY,MTWTFSS,1,051e4eb5c994,42,Morning peak,0,4,4,0,59.0,66.2,68.0,False
+Rajkot gtfs_compat,R16,WEEKDAY,MTWTFSS,1,051e4eb5c994,42,Midday,0,11,11,0,23.0,69.7,76.0,False
+Rajkot gtfs_compat,R16,WEEKDAY,MTWTFSS,1,051e4eb5c994,42,Evening peak,0,4,4,0,70.0,70.8,71.0,False
+Rajkot gtfs_compat,R16,WEEKDAY,MTWTFSS,1,051e4eb5c994,42,Late evening,0,2,2,0,10.0,10.0,10.0,False
+Rajkot gtfs_compat,R15A,WEEKDAY,MTWTFSS,0,645c62ad5817,34,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R15A,WEEKDAY,MTWTFSS,1,47fc9dd8adb8,34,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R15B,WEEKDAY,MTWTFSS,1,cf493c7ea90d,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R16A,WEEKDAY,MTWTFSS,0,0d5579a47939,18,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R16A,WEEKDAY,MTWTFSS,1,b1427ee7ab97,39,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R16B,WEEKDAY,MTWTFSS,1,cf493c7ea90d,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R18A,WEEKDAY,MTWTFSS,0,f326dfc6450a,41,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R18A,WEEKDAY,MTWTFSS,1,546d5b434b8a,15,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R19A,WEEKDAY,MTWTFSS,0,fb9848378861,11,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R19A,WEEKDAY,MTWTFSS,1,a39ac6e99154,20,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,0,d806fa7a55ea,48,Morning peak,0,5,5,0,17.5,32.0,35.0,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,0,d806fa7a55ea,48,Midday,0,14,14,0,15.0,52.400000000000006,70.0,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,0,d806fa7a55ea,48,Evening peak,0,5,5,0,35.0,42.0,45.0,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,0,d806fa7a55ea,48,Late evening,0,2,2,0,5.0,5.0,5.0,False
+Rajkot gtfs_compat,R1A,WEEKDAY,MTWTFSS,0,5c906ab9f2c5,17,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R1A,WEEKDAY,MTWTFSS,1,53b3dd54dd53,17,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R20A,WEEKDAY,MTWTFSS,0,986179bc1fb4,22,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R22A,WEEKDAY,MTWTFSS,0,986179bc1fb4,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R23A,WEEKDAY,MTWTFSS,0,3865f276615c,29,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R23A,WEEKDAY,MTWTFSS,0,3865f276615c,29,Midday,0,2,2,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R23A,WEEKDAY,MTWTFSS,1,09e605e0856b,29,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R23A,WEEKDAY,MTWTFSS,1,09e605e0856b,29,Late evening,0,2,2,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R23B,WEEKDAY,MTWTFSS,0,1615475a4672,15,Early morning,0,3,1,2,,,,False
+Rajkot gtfs_compat,R24A,WEEKDAY,MTWTFSS,1,b5cdf538e3e2,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R25A,WEEKDAY,MTWTFSS,0,012d22d2660a,24,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,1,a8b9010c93c1,48,Morning peak,0,8,8,0,25.0,51.000000000000014,75.0,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,1,a8b9010c93c1,48,Midday,0,9,9,0,27.5,52.49999999999999,70.0,False
+Rajkot gtfs_compat,R17,WEEKDAY,MTWTFSS,1,a8b9010c93c1,48,Evening peak,0,7,7,0,17.5,55.0,85.0,False
+Rajkot gtfs_compat,R32A,WEEKDAY,MTWTFSS,0,31127250a97d,34,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R32A,WEEKDAY,MTWTFSS,1,ceff27a2fb93,34,Midday,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R32B,WEEKDAY,MTWTFSS,0,c68d353929e0,8,Evening peak,0,2,2,0,95.0,95.0,95.0,False
+Rajkot gtfs_compat,R34A,WEEKDAY,MTWTFSS,0,c03e8d42dc48,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R34A,WEEKDAY,MTWTFSS,1,a47983e73214,15,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R34B,WEEKDAY,MTWTFSS,0,a8c2e09abe2d,15,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R40A,WEEKDAY,MTWTFSS,0,10bd56430b2b,16,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42A,WEEKDAY,MTWTFSS,0,5e51f270c487,10,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42A,WEEKDAY,MTWTFSS,0,5e51f270c487,10,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42A,WEEKDAY,MTWTFSS,1,c0ee6c033e11,24,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,0,678066fe3b53,55,Morning peak,0,2,2,0,112.0,112.0,112.0,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,0,678066fe3b53,55,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,0,678066fe3b53,55,Midday,0,6,6,0,55.0,86.0,90.0,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,0,678066fe3b53,55,Evening peak,0,2,2,0,105.0,105.0,105.0,False
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,0,a7d036d306c3,19,Morning peak,0,77,77,0,4.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,0,a7d036d306c3,19,Midday,0,102,102,0,4.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,0,a7d036d306c3,19,Evening peak,0,68,68,0,4.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,0,a7d036d306c3,19,Late evening,0,19,19,0,4.0,4.0,4.0,False
+Rajkot gtfs_compat,R42B,WEEKDAY,MTWTFSS,0,8a7bae046c61,24,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42B,WEEKDAY,MTWTFSS,1,33f45bc4c12e,10,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R43A,WEEKDAY,MTWTFSS,0,897019a3e502,20,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R43A,WEEKDAY,MTWTFSS,1,7a16da7b6014,14,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R44A,WEEKDAY,MTWTFSS,1,ece52b49f2bb,23,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R45A,WEEKDAY,MTWTFSS,0,415611e4e3c3,38,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R45A,WEEKDAY,MTWTFSS,1,f3d2d76fd0e3,30,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R45B,WEEKDAY,MTWTFSS,0,98579bdcb06c,20,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R45B,WEEKDAY,MTWTFSS,1,ab514533cf8d,38,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,1,26ebc9bf4a68,55,Morning peak,0,3,3,0,52.5,86.5,95.0,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,1,26ebc9bf4a68,55,Midday,0,10,10,0,30.0,65.0,65.0,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,1,26ebc9bf4a68,55,Evening peak,0,6,6,0,30.0,53.0,65.0,False
+Rajkot gtfs_compat,R18,WEEKDAY,MTWTFSS,1,26ebc9bf4a68,55,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R45C,WEEKDAY,MTWTFSS,1,2fb5745c517d,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R47A,WEEKDAY,MTWTFSS,1,9b33ad4afc4e,44,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R51A,WEEKDAY,MTWTFSS,0,93371ab929f5,17,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R54A,WEEKDAY,MTWTFSS,0,c5009feac8b0,25,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R55A,WEEKDAY,MTWTFSS,0,a297462751e2,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R55A,WEEKDAY,MTWTFSS,1,0bf246f1fac8,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R56A,WEEKDAY,MTWTFSS,0,c9f006469e60,21,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R56A,WEEKDAY,MTWTFSS,1,e97f397a924f,21,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R57A,WEEKDAY,MTWTFSS,0,f082b71dcbd1,17,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R57A,WEEKDAY,MTWTFSS,1,3aa3bcc4410b,16,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,0,064c06a317fe,30,Morning peak,0,4,4,0,45.0,53.0,55.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,0,064c06a317fe,30,Midday,0,9,9,0,45.0,58.0,65.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,0,064c06a317fe,30,Evening peak,0,7,7,0,37.5,50.0,50.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,0,064c06a317fe,30,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R5A,WEEKDAY,MTWTFSS,1,c673bf4b1011,29,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64A,WEEKDAY,MTWTFSS,0,b4249e142fec,36,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64A,WEEKDAY,MTWTFSS,0,b4249e142fec,36,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64A,WEEKDAY,MTWTFSS,1,7fdb404afab4,36,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64A,WEEKDAY,MTWTFSS,1,7fdb404afab4,36,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64B,WEEKDAY,MTWTFSS,0,4b29063c24fd,18,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64B,WEEKDAY,MTWTFSS,0,4b29063c24fd,18,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R64B,WEEKDAY,MTWTFSS,1,8ac03ea07c99,18,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R65A,WEEKDAY,MTWTFSS,1,3327d87e8489,31,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R65B,WEEKDAY,MTWTFSS,1,a34b01482dde,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R6A,WEEKDAY,MTWTFSS,0,25b94828264c,33,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R6A,WEEKDAY,MTWTFSS,1,f3329fd1629a,33,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R70A,WEEKDAY,MTWTFSS,0,1482d1b3f058,33,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,1,9366cc03df47,30,Morning peak,0,4,4,0,60.0,68.0,70.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,1,9366cc03df47,30,Midday,0,9,9,0,50.0,62.4,68.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,1,9366cc03df47,30,Evening peak,0,6,6,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R19,WEEKDAY,MTWTFSS,1,9366cc03df47,30,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R70A,WEEKDAY,MTWTFSS,1,437dbdcf70d6,26,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R70A,WEEKDAY,MTWTFSS,1,437dbdcf70d6,26,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R70B,WEEKDAY,MTWTFSS,1,6c593b56ed1a,33,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R72A,WEEKDAY,MTWTFSS,1,e070c6813cc3,29,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R72B,WEEKDAY,MTWTFSS,1,e213aac05fa5,13,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75A,WEEKDAY,MTWTFSS,0,67cd377ee24d,17,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75A,WEEKDAY,MTWTFSS,1,de15d17dcec3,18,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75A,WEEKDAY,MTWTFSS,1,de15d17dcec3,18,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75A,WEEKDAY,MTWTFSS,1,de15d17dcec3,18,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75B,WEEKDAY,MTWTFSS,0,bc04fba5e359,18,Midday,0,2,2,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R75B,WEEKDAY,MTWTFSS,0,bc04fba5e359,18,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R75B,WEEKDAY,MTWTFSS,1,5a5bc305fefc,16,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76A,WEEKDAY,MTWTFSS,0,921305188d4f,20,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76A,WEEKDAY,MTWTFSS,1,624ed77f82a7,24,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76A,WEEKDAY,MTWTFSS,1,624ed77f82a7,24,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,0,7950b8e8351d,19,Morning peak,0,12,12,0,15.0,20.0,20.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,0,7950b8e8351d,19,Midday,0,20,20,0,15.0,20.0,45.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,0,7950b8e8351d,19,Evening peak,0,13,13,0,17.5,20.0,20.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,0,7950b8e8351d,19,Early morning,0,5,1,4,,,,False
+Rajkot gtfs_compat,R76B,WEEKDAY,MTWTFSS,0,c8575beb829d,24,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76B,WEEKDAY,MTWTFSS,0,c8575beb829d,24,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76B,WEEKDAY,MTWTFSS,1,a46145e744be,20,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R76B,WEEKDAY,MTWTFSS,1,a46145e744be,20,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R78A,WEEKDAY,MTWTFSS,1,5e51f270c487,10,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R81A,WEEKDAY,MTWTFSS,0,fff8b922fb99,37,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R81A,WEEKDAY,MTWTFSS,1,c40bd0899b2c,6,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R81B,WEEKDAY,MTWTFSS,1,519c828f6ad2,22,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R81C,WEEKDAY,MTWTFSS,0,a8ba54d2bfb9,7,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R82A,WEEKDAY,MTWTFSS,0,ebddc906949d,16,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R82B,WEEKDAY,MTWTFSS,0,d99c5d7ade3f,8,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,1,312f091c7641,19,Morning peak,0,12,12,0,15.0,20.0,20.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,1,312f091c7641,19,Midday,0,20,20,0,15.0,20.0,45.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,1,312f091c7641,19,Evening peak,0,13,13,0,17.5,20.0,20.0,False
+Rajkot gtfs_compat,R1,WEEKDAY,MTWTFSS,1,312f091c7641,19,Late evening,0,5,5,0,27.5,35.0,35.0,False
+Rajkot gtfs_compat,R85A,WEEKDAY,MTWTFSS,0,3fb5fa70312d,24,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R85A,WEEKDAY,MTWTFSS,1,2c91cfe53160,14,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R85B,WEEKDAY,MTWTFSS,1,3cbcdd697294,24,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R86A,WEEKDAY,MTWTFSS,0,2dae42e745a2,16,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R86A,WEEKDAY,MTWTFSS,1,021c92186ab8,16,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88A,WEEKDAY,MTWTFSS,0,e8bd58567033,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88A,WEEKDAY,MTWTFSS,1,4108458799fa,17,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88B,WEEKDAY,MTWTFSS,0,b91065d1c469,54,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R88B,WEEKDAY,MTWTFSS,1,f9b6da27111b,33,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R8A,WEEKDAY,MTWTFSS,0,bc1c1c25e0db,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,0,3ad2f1e1989d,44,Morning peak,0,2,2,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,0,3ad2f1e1989d,44,Midday,0,2,2,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,0,3ad2f1e1989d,44,Evening peak,0,2,2,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,0,3ad2f1e1989d,44,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R8A,WEEKDAY,MTWTFSS,1,5e51f270c487,10,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R8B,WEEKDAY,MTWTFSS,0,33f45bc4c12e,10,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R8B,WEEKDAY,MTWTFSS,1,43bb2cf73ab6,22,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R91A,WEEKDAY,MTWTFSS,0,b94673b2f691,31,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R91A,WEEKDAY,MTWTFSS,1,bbda7b0af5b0,31,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R91A,WEEKDAY,MTWTFSS,1,bbda7b0af5b0,31,Midday,0,2,2,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R91B,WEEKDAY,MTWTFSS,0,9e2f774e2dc0,15,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R36A,WEEKDAY,MTWTFSS,1,f120953e1703,31,Morning peak,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R36A,WEEKDAY,MTWTFSS,0,ee6cb394cb6e,31,Late evening,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,1,d899e947bbb9,44,Morning peak,0,3,3,0,110.0,150.0,160.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,1,d899e947bbb9,44,Midday,0,3,3,0,150.0,214.0,230.0,False
+Rajkot gtfs_compat,R20,WEEKDAY,MTWTFSS,1,d899e947bbb9,44,Evening peak,0,2,2,0,55.0,55.0,55.0,False
+Rajkot gtfs_compat,R38A,WEEKDAY,MTWTFSS,1,11e332f73869,30,Morning peak,0,2,2,0,25.0,25.0,25.0,False
+Rajkot gtfs_compat,R38A,WEEKDAY,MTWTFSS,1,11e332f73869,30,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R38A,WEEKDAY,MTWTFSS,1,11e332f73869,30,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R38A,WEEKDAY,MTWTFSS,0,6f289b454ab3,30,Morning peak,0,2,2,0,75.0,75.0,75.0,False
+Rajkot gtfs_compat,R38A,WEEKDAY,MTWTFSS,0,6f289b454ab3,30,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,1,58cca7a1159a,20,Morning peak,0,5,5,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,1,58cca7a1159a,20,Midday,0,6,6,0,50.0,98.0,130.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,1,58cca7a1159a,20,Evening peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,1,58cca7a1159a,20,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,0,0bccb92af1c9,20,Morning peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,0,0bccb92af1c9,20,Evening peak,0,4,4,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,0,0bccb92af1c9,20,Late evening,0,2,2,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R83,WEEKDAY,MTWTFSS,0,0bccb92af1c9,20,Midday,0,6,6,0,50.0,98.0,130.0,False
+Rajkot gtfs_compat,R9A,WEEKDAY,MTWTFSS,0,fb33270b465b,48,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R9A,WEEKDAY,MTWTFSS,1,fb500414850f,48,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R21,WEEKDAY,MTWTFSS,0,3c7ea4c8096f,43,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R21,WEEKDAY,MTWTFSS,0,3c7ea4c8096f,43,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R21,WEEKDAY,MTWTFSS,0,3c7ea4c8096f,43,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R21,WEEKDAY,MTWTFSS,0,3c7ea4c8096f,43,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,0,5f2137c74adf,42,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,0,5f2137c74adf,42,Morning peak,0,2,2,0,55.0,55.0,55.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,0,5f2137c74adf,42,Midday,0,4,4,0,60.0,128.0,145.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,0,5f2137c74adf,42,Evening peak,0,2,2,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,0,5f2137c74adf,42,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,1,788bb922574e,19,Morning peak,0,87,87,0,3.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,1,788bb922574e,19,Midday,0,102,102,0,4.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,1,788bb922574e,19,Evening peak,0,68,68,0,4.0,4.0,4.0,True
+Rajkot gtfs_compat,B1,WEEKDAY,MTWTFSS,1,788bb922574e,19,Late evening,0,5,5,0,4.0,4.0,4.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,1,6bb2e5b6569d,42,Morning peak,0,4,4,0,50.0,106.0,120.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,1,6bb2e5b6569d,42,Midday,0,3,3,0,75.0,119.0,130.0,False
+Rajkot gtfs_compat,R22,WEEKDAY,MTWTFSS,1,6bb2e5b6569d,42,Evening peak,0,3,3,0,90.0,118.0,125.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,0,4a09f32ea8cc,43,Early morning,0,10,1,9,,,,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,0,4a09f32ea8cc,43,Morning peak,0,3,3,0,35.0,39.0,40.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,0,4a09f32ea8cc,43,Evening peak,0,2,2,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,0,4a09f32ea8cc,43,Midday,0,2,2,0,160.0,160.0,160.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,1,6514c122dbc5,43,Morning peak,0,7,7,0,35.0,45.0,55.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,1,6514c122dbc5,43,Midday,0,7,7,0,42.5,90.0,110.0,False
+Rajkot gtfs_compat,R23,WEEKDAY,MTWTFSS,1,6514c122dbc5,43,Evening peak,0,4,4,0,50.0,62.0,65.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,0,b4e196a36f44,36,Morning peak,0,5,5,0,56.5,77.0,80.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,0,b4e196a36f44,36,Evening peak,0,4,4,0,45.0,69.0,75.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,0,b4e196a36f44,36,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,0,b4e196a36f44,36,Midday,0,4,4,0,74.0,83.6,86.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,1,00f22c2c95af,36,Morning peak,0,9,9,0,20.0,33.0,40.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,1,00f22c2c95af,36,Midday,0,14,14,0,30.0,40.0,40.0,False
+Rajkot gtfs_compat,R24,WEEKDAY,MTWTFSS,1,00f22c2c95af,36,Evening peak,0,9,9,0,30.0,41.5,45.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,0,f5d57bafbb53,34,Morning peak,0,3,3,0,52.5,54.5,55.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,0,f5d57bafbb53,34,Evening peak,0,4,4,0,55.0,55.0,55.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,0,f5d57bafbb53,34,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,0,f5d57bafbb53,34,Midday,0,5,5,0,55.0,132.00000000000003,165.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,1,a8ddad466f7a,34,Morning peak,0,4,4,0,55.0,71.0,75.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,1,a8ddad466f7a,34,Evening peak,0,4,4,0,55.0,59.0,60.0,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,1,a8ddad466f7a,34,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R25,WEEKDAY,MTWTFSS,1,a8ddad466f7a,34,Midday,0,4,4,0,50.0,154.0,180.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,0,619431d397a4,39,Morning peak,0,4,4,0,40.0,80.0,90.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,0,619431d397a4,39,Evening peak,0,4,4,0,50.0,82.0,90.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,0,619431d397a4,39,Midday,0,5,5,0,45.0,60.5,65.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,1,eacdc91fe76d,39,Morning peak,0,3,3,0,60.0,76.0,80.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,1,eacdc91fe76d,39,Evening peak,0,3,3,0,70.0,86.0,90.0,False
+Rajkot gtfs_compat,R26,WEEKDAY,MTWTFSS,1,eacdc91fe76d,39,Midday,0,7,7,0,47.5,95.0,100.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,0,aeca578cbdce,17,Morning peak,0,6,6,0,35.0,43.0,45.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,0,aeca578cbdce,17,Midday,0,8,8,0,35.0,54.0,60.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,0,aeca578cbdce,17,Evening peak,0,6,6,0,40.0,45.0,45.0,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,0,4b5dbb77d448,30,Morning peak,0,6,6,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,0,4b5dbb77d448,30,Midday,0,10,10,0,35.0,43.00000000000001,75.0,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,0,4b5dbb77d448,30,Evening peak,0,6,6,0,35.0,40.0,40.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,1,b2cecc6b7b59,17,Morning peak,0,5,5,0,35.0,38.5,40.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,1,b2cecc6b7b59,17,Midday,0,9,9,0,40.0,48.0,55.0,False
+Rajkot gtfs_compat,R27,WEEKDAY,MTWTFSS,1,b2cecc6b7b59,17,Evening peak,0,6,6,0,40.0,43.0,45.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,0,204572462252,35,Morning peak,0,5,5,0,52.5,62.0,65.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,0,204572462252,35,Evening peak,0,4,4,0,55.0,91.0,100.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,0,204572462252,35,Late evening,0,2,2,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,0,204572462252,35,Midday,0,5,5,0,65.0,115.50000000000001,135.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,1,95a900c710f6,35,Morning peak,0,4,4,0,52.0,58.4,60.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,1,95a900c710f6,35,Evening peak,0,4,4,0,55.0,95.0,105.0,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,1,95a900c710f6,35,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R28,WEEKDAY,MTWTFSS,1,95a900c710f6,35,Midday,0,6,6,0,60.0,111.0,145.0,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,0,4b4877000225,41,Early morning,0,10,1,9,,,,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,0,4b4877000225,41,Morning peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,0,4b4877000225,41,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,1,b307b18bf7eb,41,Early morning,0,8,1,7,,,,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,1,b307b18bf7eb,41,Evening peak,0,3,3,0,60.0,76.0,80.0,False
+Rajkot gtfs_compat,R2,WEEKDAY,MTWTFSS,1,b307b18bf7eb,41,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R30CIRCULAR,WEEKDAY,MTWTFSS,0,6df544ee59c3,26,Morning peak,0,5,5,0,47.5,50.0,50.0,False
+Rajkot gtfs_compat,R30CIRCULAR,WEEKDAY,MTWTFSS,0,6df544ee59c3,26,Evening peak,0,5,5,0,50.0,53.5,55.0,False
+Rajkot gtfs_compat,R30CIRCULAR,WEEKDAY,MTWTFSS,0,6df544ee59c3,26,Late evening,0,2,2,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R30CIRCULAR,WEEKDAY,MTWTFSS,0,6df544ee59c3,26,Midday,0,5,5,0,55.0,107.50000000000001,130.0,False
+Rajkot gtfs_compat,R31CIRCULAR,WEEKDAY,MTWTFSS,0,483cda6b0003,26,Morning peak,0,5,5,0,50.0,58.5,60.0,False
+Rajkot gtfs_compat,R31CIRCULAR,WEEKDAY,MTWTFSS,0,483cda6b0003,26,Evening peak,0,5,5,0,50.0,53.5,55.0,False
+Rajkot gtfs_compat,R31CIRCULAR,WEEKDAY,MTWTFSS,0,483cda6b0003,26,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R31CIRCULAR,WEEKDAY,MTWTFSS,0,483cda6b0003,26,Midday,0,5,5,0,57.5,105.50000000000001,125.0,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,0,2a51367424fa,41,Morning peak,0,4,4,0,30.0,122.0,145.0,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,0,2a51367424fa,41,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,0,2a51367424fa,41,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,1,73a6ddea44da,41,Morning peak,0,2,2,0,15.0,15.0,15.0,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,1,73a6ddea44da,41,Midday,0,2,2,0,65.0,65.0,65.0,False
+Rajkot gtfs_compat,R32,WEEKDAY,MTWTFSS,1,73a6ddea44da,41,Evening peak,0,2,2,0,90.0,90.0,90.0,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,0,4d496279d433,40,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,0,4d496279d433,40,Midday,0,1,1,0,,,,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,1,653b5bb73bfe,30,Morning peak,0,6,6,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,1,653b5bb73bfe,30,Midday,0,8,8,0,35.0,83.00000000000004,155.0,False
+Rajkot gtfs_compat,B2,WEEKDAY,MTWTFSS,1,653b5bb73bfe,30,Evening peak,0,6,6,0,35.0,40.0,40.0,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,1,fdfa9dc7b367,40,Early morning,0,11,1,10,,,,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,1,fdfa9dc7b367,40,Morning peak,0,2,2,0,25.0,25.0,25.0,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,1,fdfa9dc7b367,40,Midday,0,3,3,0,20.0,28.0,30.0,False
+Rajkot gtfs_compat,R34,WEEKDAY,MTWTFSS,1,fdfa9dc7b367,40,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,0,52f230ea3d1c,24,Morning peak,0,4,4,0,35.0,75.0,85.0,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,0,52f230ea3d1c,24,Evening peak,0,4,4,0,45.0,93.0,105.0,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,0,52f230ea3d1c,24,Midday,0,4,4,0,50.0,142.0,165.0,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,1,dbb4a70736e7,24,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,1,dbb4a70736e7,24,Morning peak,0,4,4,0,35.0,71.0,80.0,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,1,dbb4a70736e7,24,Evening peak,0,2,2,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R35,WEEKDAY,MTWTFSS,1,dbb4a70736e7,24,Midday,0,4,4,0,45.0,69.0,75.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,0,230cb26cc7ca,35,Morning peak,0,6,6,0,30.0,47.0,55.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,0,230cb26cc7ca,35,Midday,0,7,7,0,30.0,95.0,155.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,0,230cb26cc7ca,35,Evening peak,0,5,5,0,30.0,61.50000000000001,75.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,1,24a02a6fccc4,35,Morning peak,0,3,3,0,47.5,61.5,65.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,1,24a02a6fccc4,35,Evening peak,0,7,7,0,30.0,52.5,75.0,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,1,24a02a6fccc4,35,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R36,WEEKDAY,MTWTFSS,1,24a02a6fccc4,35,Midday,0,7,7,0,32.5,90.0,115.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,0,0bdfe3956042,42,Morning peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,0,0bdfe3956042,42,Evening peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,0,0bdfe3956042,42,Late evening,0,2,2,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,0,0bdfe3956042,42,Midday,0,7,7,0,57.5,70.0,70.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,1,81283447c928,42,Morning peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,1,81283447c928,42,Evening peak,0,4,4,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,1,81283447c928,42,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R37,WEEKDAY,MTWTFSS,1,81283447c928,42,Midday,0,6,6,0,70.0,82.0,90.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,0,d03f7d4288b0,32,Morning peak,0,4,4,0,30.0,66.0,75.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,0,d03f7d4288b0,32,Evening peak,0,4,4,0,45.0,49.0,50.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,0,d03f7d4288b0,32,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,0,d03f7d4288b0,32,Midday,0,6,6,0,50.0,108.0,130.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,1,f5c85de3e9c7,32,Morning peak,0,3,3,0,27.5,29.5,30.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,1,f5c85de3e9c7,32,Evening peak,0,5,5,0,47.5,50.0,50.0,False
+Rajkot gtfs_compat,R38,WEEKDAY,MTWTFSS,1,f5c85de3e9c7,32,Midday,0,6,6,0,35.0,105.0,125.0,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,0,137f941202e6,54,Morning peak,0,3,3,0,80.0,80.0,80.0,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,0,137f941202e6,54,Midday,0,3,3,0,97.5,99.5,100.0,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,0,137f941202e6,54,Evening peak,0,3,3,0,82.5,92.5,95.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,0,d0dd68a63dd9,22,Midday,0,3,3,0,120.0,120.0,120.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,0,d0dd68a63dd9,22,Evening peak,0,2,2,0,120.0,120.0,120.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,0,d0dd68a63dd9,22,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,1,e9a00afb6008,54,Morning peak,0,3,3,0,87.5,93.5,95.0,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,1,e9a00afb6008,54,Midday,0,3,3,0,95.0,95.0,95.0,False
+Rajkot gtfs_compat,R3,WEEKDAY,MTWTFSS,1,e9a00afb6008,54,Evening peak,0,3,3,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,0,241fb14882d9,33,Morning peak,0,4,4,0,52.0,70.4,75.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,0,241fb14882d9,33,Midday,0,7,7,0,50.0,71.5,73.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,0,241fb14882d9,33,Evening peak,0,3,3,0,63.5,68.7,70.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,1,e707a3fbf7c5,33,Morning peak,0,4,4,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,1,e707a3fbf7c5,33,Midday,0,7,7,0,40.0,75.0,80.0,False
+Rajkot gtfs_compat,R40,WEEKDAY,MTWTFSS,1,e707a3fbf7c5,33,Evening peak,0,3,3,0,59.0,71.8,75.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,0,ed2506fc9aaf,35,Morning peak,0,4,4,0,60.0,84.0,90.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,0,ed2506fc9aaf,35,Evening peak,0,5,5,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,0,ed2506fc9aaf,35,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,0,ed2506fc9aaf,35,Midday,0,4,4,0,60.0,132.0,150.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,1,bd48c34a82eb,35,Morning peak,0,4,4,0,60.0,76.0,80.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,1,bd48c34a82eb,35,Evening peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,1,bd48c34a82eb,35,Late evening,0,2,2,0,50.0,50.0,50.0,False
+Rajkot gtfs_compat,R41,WEEKDAY,MTWTFSS,1,bd48c34a82eb,35,Midday,0,4,4,0,60.0,132.0,150.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,0,5a8513a6eacd,33,Morning peak,0,4,4,0,55.0,63.0,65.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,0,5a8513a6eacd,33,Evening peak,0,4,4,0,55.0,59.0,60.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,0,5a8513a6eacd,33,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,0,5a8513a6eacd,33,Midday,0,3,3,0,152.5,226.5,245.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,1,5e85115e10a6,33,Morning peak,0,4,4,0,50.0,58.0,60.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,1,5e85115e10a6,33,Evening peak,0,4,4,0,55.0,59.0,60.0,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,1,5e85115e10a6,33,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R42,WEEKDAY,MTWTFSS,1,5e85115e10a6,33,Midday,0,4,4,0,80.0,148.0,165.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,0,dfbb9df762c4,33,Morning peak,0,10,10,0,30.0,31.6,34.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,0,dfbb9df762c4,33,Midday,0,15,15,0,30.0,34.0,34.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,0,dfbb9df762c4,33,Evening peak,0,12,12,0,30.0,34.0,34.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,0,dfbb9df762c4,33,Late evening,0,4,4,0,21.0,28.2,30.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,1,fd3a061e6f3c,33,Morning peak,0,5,5,0,35.0,56.00000000000001,65.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,1,fd3a061e6f3c,33,Midday,0,7,7,0,35.0,75.0,85.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,1,fd3a061e6f3c,33,Evening peak,0,6,6,0,35.0,53.0,65.0,False
+Rajkot gtfs_compat,R43,WEEKDAY,MTWTFSS,1,fd3a061e6f3c,33,Late evening,0,3,3,0,27.5,29.5,30.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,0,32708385bf99,30,Morning peak,0,3,3,0,75.0,87.0,90.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,0,32708385bf99,30,Evening peak,0,4,4,0,50.0,74.0,80.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,0,32708385bf99,30,Midday,0,5,5,0,70.0,89.0,95.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,1,d8a7d57ead2d,22,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,1,d8a7d57ead2d,22,Midday,0,6,6,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,1,d8a7d57ead2d,22,Evening peak,0,4,4,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R100,WEEKDAY,MTWTFSS,1,d8a7d57ead2d,22,Late evening,0,2,2,0,60.0,60.0,60.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,1,acb74760991a,30,Morning peak,0,5,5,0,40.0,67.5,75.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,1,acb74760991a,30,Midday,0,7,7,0,60.0,70.0,75.0,False
+Rajkot gtfs_compat,R44,WEEKDAY,MTWTFSS,1,acb74760991a,30,Evening peak,0,2,2,0,98.0,98.0,98.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,0,fb3ff3516ffb,44,Morning peak,0,2,2,0,100.0,100.0,100.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,0,fb3ff3516ffb,44,Evening peak,0,4,4,0,70.0,90.0,95.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,0,fb3ff3516ffb,44,Midday,0,6,6,0,45.0,78.0,80.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,1,f60d015a8e4b,44,Morning peak,0,3,3,0,72.0,121.60000000000001,134.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,1,f60d015a8e4b,44,Evening peak,0,4,4,0,45.0,82.6,92.0,False
+Rajkot gtfs_compat,R45,WEEKDAY,MTWTFSS,1,f60d015a8e4b,44,Midday,0,5,5,0,65.0,94.10000000000001,98.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,0,7230f33d947c,27,Morning peak,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,0,7230f33d947c,27,Midday,0,4,4,0,63.0,140.6,160.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,0,7230f33d947c,27,Evening peak,0,4,4,0,40.0,88.0,100.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,1,bdef4078dbbb,27,Morning peak,0,4,4,0,30.0,102.0,120.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,1,bdef4078dbbb,27,Midday,0,3,3,0,105.0,149.0,160.0,False
+Rajkot gtfs_compat,R46,WEEKDAY,MTWTFSS,1,bdef4078dbbb,27,Evening peak,0,3,3,0,65.0,93.0,100.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,0,47e5fdd8f898,36,Early morning,0,7,7,0,35.0,87.5,120.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,0,47e5fdd8f898,36,Morning peak,0,14,14,0,15.0,43.00000000000001,45.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,0,47e5fdd8f898,36,Midday,0,13,13,0,26.5,58.50000000000001,72.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,0,47e5fdd8f898,36,Evening peak,0,3,3,0,65.0,73.0,75.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,1,2006cba228bb,48,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,1,2006cba228bb,48,Morning peak,0,7,7,0,25.0,67.5,75.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,1,2006cba228bb,48,Midday,0,6,6,0,60.0,76.0,80.0,False
+Rajkot gtfs_compat,R47,WEEKDAY,MTWTFSS,1,2006cba228bb,48,Evening peak,0,3,3,0,57.5,59.5,60.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,0,f0c015c4542d,48,Morning peak,0,2,2,0,75.0,75.0,75.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,0,f0c015c4542d,48,Midday,0,4,4,0,110.0,114.0,115.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,0,f0c015c4542d,48,Evening peak,0,2,2,0,100.0,100.0,100.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,1,5afeddc19e93,48,Morning peak,0,3,3,0,70.0,86.0,90.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,1,5afeddc19e93,48,Midday,0,4,4,0,97.0,117.8,123.0,False
+Rajkot gtfs_compat,R4,WEEKDAY,MTWTFSS,1,5afeddc19e93,48,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,0,78eccbc02723,41,Morning peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,0,78eccbc02723,41,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,0,78eccbc02723,41,Midday,0,4,4,0,70.0,138.0,155.0,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,0,78eccbc02723,41,Evening peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,0,b5b9881f69db,22,Morning peak,0,4,4,0,45.0,97.0,110.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,0,b5b9881f69db,22,Evening peak,0,3,3,0,67.5,93.5,100.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,0,b5b9881f69db,22,Late evening,0,2,2,0,45.0,45.0,45.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,0,b5b9881f69db,22,Midday,0,4,4,0,75.0,95.0,100.0,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,1,964c3dc67c69,41,Morning peak,0,4,4,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,1,964c3dc67c69,41,Evening peak,0,3,3,0,70.0,70.0,70.0,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,1,964c3dc67c69,41,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R51,WEEKDAY,MTWTFSS,1,964c3dc67c69,41,Midday,0,4,4,0,70.0,138.0,155.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,0,7f9b457f3dfe,21,Morning peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,0,7f9b457f3dfe,21,Midday,0,7,7,0,40.0,82.5,125.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,0,7f9b457f3dfe,21,Evening peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,0,7f9b457f3dfe,21,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,1,2fe8eaf87c88,21,Morning peak,0,5,5,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,1,2fe8eaf87c88,21,Midday,0,7,7,0,40.0,82.5,125.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,1,2fe8eaf87c88,21,Evening peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R53,WEEKDAY,MTWTFSS,1,2fe8eaf87c88,21,Late evening,0,2,2,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,0,b3312ed6203f,51,Morning peak,0,3,3,0,95.0,95.0,95.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,0,b3312ed6203f,51,Midday,0,2,2,0,95.0,95.0,95.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,0,b3312ed6203f,51,Evening peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,1,02a00d791917,51,Morning peak,0,4,4,0,30.0,82.0,95.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,1,02a00d791917,51,Midday,0,10,10,0,25.0,79.0,95.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,1,02a00d791917,51,Evening peak,0,4,4,0,15.0,79.0,95.0,False
+Rajkot gtfs_compat,R54,WEEKDAY,MTWTFSS,1,02a00d791917,51,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R55,WEEKDAY,MTWTFSS,1,fbd3052a20b7,38,Morning peak,0,2,2,0,85.0,85.0,85.0,False
+Rajkot gtfs_compat,R55,WEEKDAY,MTWTFSS,1,fbd3052a20b7,38,Midday,0,3,3,0,107.5,117.5,120.0,False
+Rajkot gtfs_compat,R55,WEEKDAY,MTWTFSS,1,fbd3052a20b7,38,Evening peak,0,2,2,0,105.0,105.0,105.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,0,7e119f6ba54b,24,Morning peak,0,3,3,0,115.0,127.0,130.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,0,7e119f6ba54b,24,Midday,0,3,3,0,117.5,123.5,125.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,0,7e119f6ba54b,24,Evening peak,0,2,2,0,105.0,105.0,105.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,1,d6cf7ef99ff6,24,Morning peak,0,3,3,0,95.0,99.0,100.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,1,d6cf7ef99ff6,24,Midday,0,2,2,0,127.0,127.0,127.0,False
+Rajkot gtfs_compat,R56,WEEKDAY,MTWTFSS,1,d6cf7ef99ff6,24,Evening peak,0,2,2,0,135.0,135.0,135.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,0,484f779c0142,26,Morning peak,0,5,5,0,39.0,51.900000000000006,57.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,0,484f779c0142,26,Midday,0,9,9,0,37.5,66.5,70.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,0,484f779c0142,26,Evening peak,0,7,7,0,32.5,57.5,60.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,0,484f779c0142,26,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,1,52d42c52c2e2,22,Morning peak,0,3,3,0,50.0,70.0,75.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,1,52d42c52c2e2,22,Evening peak,0,4,4,0,70.0,82.0,85.0,False
+Rajkot gtfs_compat,R11,WEEKDAY,MTWTFSS,1,52d42c52c2e2,22,Midday,0,4,4,0,50.0,74.0,80.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,1,bfbd467b333e,26,Morning peak,0,5,5,0,41.0,61.2,63.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,1,bfbd467b333e,26,Midday,0,10,10,0,35.0,60.0,60.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,1,bfbd467b333e,26,Evening peak,0,5,5,0,40.0,52.0,55.0,False
+Rajkot gtfs_compat,R57,WEEKDAY,MTWTFSS,1,bfbd467b333e,26,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,0,168ba7e6ab38,12,Morning peak,0,3,3,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,0,168ba7e6ab38,12,Evening peak,0,6,6,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,0,168ba7e6ab38,12,Midday,0,6,6,0,40.0,110.0,130.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,0,168ba7e6ab38,12,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,1,13aaae7fa664,14,Morning peak,0,4,4,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,1,13aaae7fa664,14,Midday,0,6,6,0,40.0,118.00000000000001,170.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,1,13aaae7fa664,14,Evening peak,0,5,5,0,40.0,40.0,40.0,False
+Rajkot gtfs_compat,R58,WEEKDAY,MTWTFSS,1,13aaae7fa664,14,Early morning,0,1,1,0,,,,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,0,efae810b1ac5,43,Morning peak,0,3,3,0,37.5,47.5,50.0,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,0,efae810b1ac5,43,Midday,0,10,8,2,35.0,52.0,55.0,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,0,efae810b1ac5,43,Evening peak,0,13,8,5,15.0,77.60000000000002,104.0,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,1,b74aa4baf812,43,Morning peak,0,4,4,0,45.0,69.0,75.0,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,1,b74aa4baf812,43,Midday,0,15,12,3,29.0,45.0,56.0,False
+Rajkot gtfs_compat,R5,WEEKDAY,MTWTFSS,1,b74aa4baf812,43,Evening peak,0,5,5,0,15.0,65.9,86.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,0,bc09edf01c16,42,Morning peak,0,6,6,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,0,bc09edf01c16,42,Midday,0,10,10,0,35.0,38.0,50.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,0,bc09edf01c16,42,Evening peak,0,8,8,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,0,bc09edf01c16,42,Late evening,0,1,1,0,,,,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,1,694a8598e1d6,42,Morning peak,0,4,4,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,1,694a8598e1d6,42,Evening peak,0,6,6,0,35.0,35.0,35.0,False
+Rajkot gtfs_compat,R60,WEEKDAY,MTWTFSS,1,694a8598e1d6,42,Midday,0,6,6,0,35.0,128.0,190.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,0,643fa80b0bca,39,Morning peak,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,0,643fa80b0bca,39,Midday,0,4,4,0,30.0,174.0,210.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,0,643fa80b0bca,39,Evening peak,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,1,996e4cef7178,39,Morning peak,0,4,4,0,30.0,110.0,130.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,1,996e4cef7178,39,Midday,0,3,3,0,80.0,120.0,130.0,False
+Rajkot gtfs_compat,R61,WEEKDAY,MTWTFSS,1,996e4cef7178,39,Evening peak,0,1,1,0,,,,False
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,0,dc2c1d1dae42,36,Morning peak,0,2,2,0,30.0,30.0,30.0,False
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,0,dc2c1d1dae42,36,Midday,0,3,3,0,145.0,237.0,260.0,False
+Rajkot gtfs_compat,R62,WEEKDAY,MTWTFSS,0,dc2c1d1dae42,36,Evening peak,0,3,3,0,82.5,124.5,135.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,0,0a5bc8786770,34,Morning peak,0,9,9,0,24.0,26.5,30.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,0,0a5bc8786770,34,Midday,0,16,16,0,25.0,33.0,40.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,0,0a5bc8786770,34,Evening peak,0,12,12,0,25.0,30.0,30.0,False
+Rajkot gtfs_compat,R13,WEEKDAY,MTWTFSS,0,0a5bc8786770,34,Late evening,0,2,2,0,35.0,35.0,35.0,False

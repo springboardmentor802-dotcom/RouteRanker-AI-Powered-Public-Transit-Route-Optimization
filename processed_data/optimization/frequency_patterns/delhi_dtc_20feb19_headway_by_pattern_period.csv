@@ -1,0 +1,613 @@
+dataset,route_id,service_id,active_days,direction_id,pattern_id,stop_count,time_period,service_day_offset,trip_records,unique_departures,duplicate_departure_records,median_headway_min,p90_headway_min,max_headway_min,candidate_flag
+delhi-dtc-20feb19,0,1,MTWTFSS,,3ee18681c003,48,Midday,0,37,37,0,8.0,13.0,34.0,False
+delhi-dtc-20feb19,0,1,MTWTFSS,,3ee18681c003,48,Evening peak,0,25,25,0,8.0,13.599999999999994,32.0,False
+delhi-dtc-20feb19,27,1,MTWTFSS,,f69cf949f7a7,36,Morning peak,0,24,24,0,10.0,20.0,50.0,False
+delhi-dtc-20feb19,27,1,MTWTFSS,,f69cf949f7a7,36,Evening peak,0,22,21,1,7.5,20.0,25.0,False
+delhi-dtc-20feb19,27,1,MTWTFSS,,f69cf949f7a7,36,Midday,0,32,32,0,10.0,20.0,20.0,False
+delhi-dtc-20feb19,27,1,MTWTFSS,,f69cf949f7a7,36,Late evening,0,6,6,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,0,1,MTWTFSS,,3ee18681c003,48,Late evening,0,15,15,0,8.0,8.0,8.0,False
+delhi-dtc-20feb19,1,1,MTWTFSS,,ef8608e0f2b1,12,Late evening,0,17,17,0,8.0,8.0,16.0,False
+delhi-dtc-20feb19,1,1,MTWTFSS,,ef8608e0f2b1,12,Midday,0,17,17,0,8.0,8.0,16.0,False
+delhi-dtc-20feb19,379,1,MTWTFSS,,e1d8315e1637,28,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,379,1,MTWTFSS,,e1d8315e1637,28,Morning peak,0,2,2,0,144.0,144.0,144.0,False
+delhi-dtc-20feb19,380,1,MTWTFSS,,4db6fe5d51ff,34,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,380,1,MTWTFSS,,4db6fe5d51ff,34,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,380,1,MTWTFSS,,4db6fe5d51ff,34,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,385,1,MTWTFSS,,7a581bb2d269,48,Evening peak,0,21,21,0,10.5,19.000000000000014,28.0,False
+delhi-dtc-20feb19,385,1,MTWTFSS,,7a581bb2d269,48,Midday,0,29,29,0,12.5,28.0,28.0,False
+delhi-dtc-20feb19,385,1,MTWTFSS,,7a581bb2d269,48,Morning peak,0,15,15,0,12.5,23.800000000000015,28.0,False
+delhi-dtc-20feb19,385,1,MTWTFSS,,7a581bb2d269,48,Late evening,0,15,15,0,8.5,14.0,14.0,False
+delhi-dtc-20feb19,386,1,MTWTFSS,,06704da185b4,50,Midday,0,33,33,0,11.5,17.60000000000001,28.0,False
+delhi-dtc-20feb19,386,1,MTWTFSS,,06704da185b4,50,Evening peak,0,21,21,0,11.0,15.40000000000002,28.0,False
+delhi-dtc-20feb19,386,1,MTWTFSS,,06704da185b4,50,Morning peak,0,22,22,0,11.0,21.0,28.0,False
+delhi-dtc-20feb19,386,1,MTWTFSS,,06704da185b4,50,Late evening,0,4,4,0,7.0,12.6,14.0,False
+delhi-dtc-20feb19,399,1,MTWTFSS,,d277f61a8578,40,Midday,0,25,25,0,12.0,26.799999999999997,42.0,False
+delhi-dtc-20feb19,399,1,MTWTFSS,,d277f61a8578,40,Morning peak,0,23,23,0,8.0,16.0,20.0,False
+delhi-dtc-20feb19,399,1,MTWTFSS,,d277f61a8578,40,Evening peak,0,22,22,0,8.0,16.0,28.0,False
+delhi-dtc-20feb19,400,1,MTWTFSS,,a24e01d4513e,42,Midday,0,26,26,0,8.0,26.400000000000006,44.0,False
+delhi-dtc-20feb19,400,1,MTWTFSS,,a24e01d4513e,42,Evening peak,0,25,25,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,400,1,MTWTFSS,,a24e01d4513e,42,Morning peak,0,15,15,0,8.0,18.800000000000004,20.0,False
+delhi-dtc-20feb19,400,1,MTWTFSS,,a24e01d4513e,42,Late evening,0,4,4,0,16.0,25.6,28.0,False
+delhi-dtc-20feb19,407,1,MTWTFSS,,f58eaf88166e,48,Evening peak,0,38,38,0,6.0,11.599999999999994,14.0,True
+delhi-dtc-20feb19,407,1,MTWTFSS,,f58eaf88166e,48,Midday,0,51,51,0,7.0,14.0,14.0,True
+delhi-dtc-20feb19,407,1,MTWTFSS,,f58eaf88166e,48,Morning peak,0,32,32,0,4.0,10.0,14.0,True
+delhi-dtc-20feb19,407,1,MTWTFSS,,f58eaf88166e,48,Late evening,0,27,27,0,4.0,8.5,11.0,True
+delhi-dtc-20feb19,408,1,MTWTFSS,,1294e5ccd797,50,Midday,0,57,57,0,7.0,10.5,14.0,True
+delhi-dtc-20feb19,408,1,MTWTFSS,,1294e5ccd797,50,Evening peak,0,37,37,0,5.0,14.0,16.0,True
+delhi-dtc-20feb19,408,1,MTWTFSS,,1294e5ccd797,50,Morning peak,0,47,47,0,4.0,10.5,15.0,True
+delhi-dtc-20feb19,408,1,MTWTFSS,,1294e5ccd797,50,Late evening,0,7,7,0,5.5,9.0,11.0,False
+delhi-dtc-20feb19,413,1,MTWTFSS,,13ae2547321f,67,Late evening,0,5,5,0,22.0,29.700000000000003,33.0,False
+delhi-dtc-20feb19,413,1,MTWTFSS,,13ae2547321f,67,Evening peak,0,3,3,0,22.0,22.0,22.0,False
+delhi-dtc-20feb19,414,1,MTWTFSS,,7c93c6e0aa1a,58,Morning peak,0,7,7,0,22.0,27.5,33.0,False
+delhi-dtc-20feb19,414,1,MTWTFSS,,7c93c6e0aa1a,58,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,85,1,MTWTFSS,,8d889bf4a2ce,53,Midday,0,41,39,2,10.0,14.400000000000034,20.0,True
+delhi-dtc-20feb19,85,1,MTWTFSS,,8d889bf4a2ce,53,Evening peak,0,30,30,0,8.0,10.399999999999999,20.0,True
+delhi-dtc-20feb19,85,1,MTWTFSS,,8d889bf4a2ce,53,Morning peak,0,23,23,0,8.0,19.00000000000002,20.0,False
+delhi-dtc-20feb19,85,1,MTWTFSS,,8d889bf4a2ce,53,Late evening,0,2,2,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,415,1,MTWTFSS,,54eae7137630,35,Morning peak,0,12,12,0,15.0,20.0,20.0,False
+delhi-dtc-20feb19,415,1,MTWTFSS,,54eae7137630,35,Early morning,0,4,4,0,10.0,18.0,20.0,False
+delhi-dtc-20feb19,92,1,MTWTFSS,,c60d054382ca,56,Morning peak,0,18,18,0,10.0,20.0,20.0,False
+delhi-dtc-20feb19,92,1,MTWTFSS,,c60d054382ca,56,Midday,0,50,48,2,8.0,12.0,30.0,True
+delhi-dtc-20feb19,92,1,MTWTFSS,,c60d054382ca,56,Evening peak,0,25,25,0,10.0,15.499999999999996,20.0,False
+delhi-dtc-20feb19,417,1,MTWTFSS,,ba9b9fd19704,34,Midday,0,14,14,0,22.0,33.0,42.0,False
+delhi-dtc-20feb19,417,1,MTWTFSS,,ba9b9fd19704,34,Morning peak,0,10,10,0,22.0,33.0,33.0,False
+delhi-dtc-20feb19,417,1,MTWTFSS,,ba9b9fd19704,34,Evening peak,0,8,8,0,22.0,26.400000000000006,33.0,False
+delhi-dtc-20feb19,418,1,MTWTFSS,,afd60c020140,34,Midday,0,14,14,0,22.0,33.0,44.0,False
+delhi-dtc-20feb19,418,1,MTWTFSS,,afd60c020140,34,Evening peak,0,10,10,0,22.0,33.0,33.0,False
+delhi-dtc-20feb19,418,1,MTWTFSS,,afd60c020140,34,Late evening,0,2,2,0,22.0,22.0,22.0,False
+delhi-dtc-20feb19,418,1,MTWTFSS,,afd60c020140,34,Morning peak,0,6,6,0,22.0,28.6,33.0,False
+delhi-dtc-20feb19,419,1,MTWTFSS,,5b6f25bc4fec,47,Midday,0,14,14,0,20.0,35.2,78.0,False
+delhi-dtc-20feb19,419,1,MTWTFSS,,5b6f25bc4fec,47,Evening peak,0,10,10,0,16.0,46.800000000000004,74.0,False
+delhi-dtc-20feb19,419,1,MTWTFSS,,5b6f25bc4fec,47,Morning peak,0,7,7,0,20.0,32.0,32.0,False
+delhi-dtc-20feb19,419,1,MTWTFSS,,5b6f25bc4fec,47,Late evening,0,2,2,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,420,1,MTWTFSS,,846ab10f7326,45,Morning peak,0,11,11,0,16.0,32.8,40.0,False
+delhi-dtc-20feb19,420,1,MTWTFSS,,846ab10f7326,45,Evening peak,0,7,7,0,16.0,32.0,40.0,False
+delhi-dtc-20feb19,420,1,MTWTFSS,,846ab10f7326,45,Midday,0,15,15,0,20.0,32.0,80.0,False
+delhi-dtc-20feb19,421,1,MTWTFSS,,60b47f3e4c73,49,Evening peak,0,15,14,1,14.0,25.40000000000001,42.0,False
+delhi-dtc-20feb19,421,1,MTWTFSS,,60b47f3e4c73,49,Midday,0,22,22,0,14.0,14.0,42.0,False
+delhi-dtc-20feb19,421,1,MTWTFSS,,60b47f3e4c73,49,Morning peak,0,13,13,0,14.0,14.0,14.0,False
+delhi-dtc-20feb19,36,1,MTWTFSS,,ddb1886e7f72,35,Midday,0,42,42,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,36,1,MTWTFSS,,ddb1886e7f72,35,Evening peak,0,31,31,0,8.0,12.200000000000003,24.0,True
+delhi-dtc-20feb19,421,1,MTWTFSS,,60b47f3e4c73,49,Late evening,0,10,9,1,14.0,18.199999999999996,28.0,False
+delhi-dtc-20feb19,422,1,MTWTFSS,,295f81cd2e35,47,Midday,0,22,22,0,14.0,14.0,68.0,False
+delhi-dtc-20feb19,422,1,MTWTFSS,,295f81cd2e35,47,Evening peak,0,17,15,2,14.0,15.400000000000002,28.0,False
+delhi-dtc-20feb19,422,1,MTWTFSS,,295f81cd2e35,47,Morning peak,0,21,21,0,14.0,14.0,14.0,True
+delhi-dtc-20feb19,423,1,MTWTFSS,,fa4d3f3d9c8c,47,Midday,0,26,26,0,12.0,12.0,48.0,False
+delhi-dtc-20feb19,423,1,MTWTFSS,,fa4d3f3d9c8c,47,Evening peak,0,19,19,0,12.0,12.0,36.0,False
+delhi-dtc-20feb19,423,1,MTWTFSS,,fa4d3f3d9c8c,47,Morning peak,0,16,16,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,423,1,MTWTFSS,,fa4d3f3d9c8c,47,Late evening,0,11,11,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,424,1,MTWTFSS,,d94b6730e486,46,Midday,0,28,28,0,12.0,12.0,70.0,False
+delhi-dtc-20feb19,36,1,MTWTFSS,,ddb1886e7f72,35,Morning peak,0,28,28,0,8.0,12.0,16.0,True
+delhi-dtc-20feb19,424,1,MTWTFSS,,d94b6730e486,46,Evening peak,0,20,20,0,12.0,12.0,14.0,True
+delhi-dtc-20feb19,424,1,MTWTFSS,,d94b6730e486,46,Morning peak,0,24,24,0,12.0,12.0,12.0,True
+delhi-dtc-20feb19,429,1,MTWTFSS,,7e0bd9986755,53,Midday,0,28,28,0,12.0,14.400000000000013,58.0,False
+delhi-dtc-20feb19,429,1,MTWTFSS,,7e0bd9986755,53,Evening peak,0,20,20,0,12.0,15.2,26.0,False
+delhi-dtc-20feb19,429,1,MTWTFSS,,7e0bd9986755,53,Late evening,0,6,6,0,12.0,15.600000000000001,18.0,False
+delhi-dtc-20feb19,429,1,MTWTFSS,,7e0bd9986755,53,Morning peak,0,18,18,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,430,1,MTWTFSS,,cdc1e4c43f70,50,Morning peak,0,26,26,0,12.0,15.0,24.0,True
+delhi-dtc-20feb19,430,1,MTWTFSS,,cdc1e4c43f70,50,Evening peak,0,15,15,0,12.0,18.0,24.0,False
+delhi-dtc-20feb19,430,1,MTWTFSS,,cdc1e4c43f70,50,Midday,0,31,30,1,12.0,12.599999999999998,36.0,False
+delhi-dtc-20feb19,433,1,MTWTFSS,,53fd766d281b,53,Midday,0,3,3,0,165.0,273.0,300.0,False
+delhi-dtc-20feb19,433,1,MTWTFSS,,53fd766d281b,53,Morning peak,0,12,12,0,15.0,30.0,30.0,False
+delhi-dtc-20feb19,433,1,MTWTFSS,,53fd766d281b,53,Evening peak,0,3,3,0,60.0,84.0,90.0,False
+delhi-dtc-20feb19,434,1,MTWTFSS,,b004254b93dd,55,Evening peak,0,3,3,0,98.5,153.3,167.0,False
+delhi-dtc-20feb19,434,1,MTWTFSS,,b004254b93dd,55,Midday,0,4,4,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,434,1,MTWTFSS,,b004254b93dd,55,Morning peak,0,5,5,0,30.0,72.00000000000001,90.0,False
+delhi-dtc-20feb19,434,1,MTWTFSS,,b004254b93dd,55,Late evening,0,6,6,0,16.0,30.0,30.0,False
+delhi-dtc-20feb19,435,1,MTWTFSS,,b8deff89f010,58,Midday,0,27,27,0,12.0,16.5,36.0,False
+delhi-dtc-20feb19,435,1,MTWTFSS,,b8deff89f010,58,Evening peak,0,19,19,0,12.0,12.900000000000002,38.0,False
+delhi-dtc-20feb19,435,1,MTWTFSS,,b8deff89f010,58,Morning peak,0,15,15,0,12.0,14.100000000000003,18.0,False
+delhi-dtc-20feb19,435,1,MTWTFSS,,b8deff89f010,58,Late evening,0,8,8,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,436,1,MTWTFSS,,afe440a8ae28,53,Evening peak,0,17,17,0,12.0,18.0,24.0,False
+delhi-dtc-20feb19,436,1,MTWTFSS,,afe440a8ae28,53,Morning peak,0,24,24,0,12.0,15.0,36.0,False
+delhi-dtc-20feb19,436,1,MTWTFSS,,afe440a8ae28,53,Midday,0,28,28,0,12.0,12.0,36.0,False
+delhi-dtc-20feb19,437,1,MTWTFSS,,4d21d3597704,46,Midday,0,15,14,1,20.0,56.00000000000003,70.0,False
+delhi-dtc-20feb19,437,1,MTWTFSS,,4d21d3597704,46,Evening peak,0,10,10,0,20.0,33.00000000000001,65.0,False
+delhi-dtc-20feb19,437,1,MTWTFSS,,4d21d3597704,46,Morning peak,0,11,11,0,20.0,42.49999999999999,65.0,False
+delhi-dtc-20feb19,437,1,MTWTFSS,,4d21d3597704,46,Late evening,0,4,4,0,20.0,36.0,40.0,False
+delhi-dtc-20feb19,36,1,MTWTFSS,,ddb1886e7f72,35,Late evening,0,16,16,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,167,1,MTWTFSS,,56b72d35670e,57,Evening peak,0,30,30,0,5.0,10.0,20.0,True
+delhi-dtc-20feb19,167,1,MTWTFSS,,56b72d35670e,57,Midday,0,41,41,0,7.5,20.0,20.0,False
+delhi-dtc-20feb19,167,1,MTWTFSS,,56b72d35670e,57,Morning peak,0,26,26,0,5.0,10.0,20.0,True
+delhi-dtc-20feb19,167,1,MTWTFSS,,56b72d35670e,57,Late evening,0,19,19,0,5.0,10.0,20.0,False
+delhi-dtc-20feb19,168,1,MTWTFSS,,96c58da61ea1,58,Midday,0,45,45,0,5.0,13.500000000000014,20.0,True
+delhi-dtc-20feb19,168,1,MTWTFSS,,96c58da61ea1,58,Evening peak,0,30,30,0,5.0,12.0,20.0,True
+delhi-dtc-20feb19,168,1,MTWTFSS,,96c58da61ea1,58,Morning peak,0,39,39,0,5.0,10.0,20.0,True
+delhi-dtc-20feb19,168,1,MTWTFSS,,96c58da61ea1,58,Late evening,0,2,2,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,37,1,MTWTFSS,,7f36ad1efa99,37,Midday,0,43,43,0,8.0,15.599999999999994,16.0,False
+delhi-dtc-20feb19,449,1,MTWTFSS,,0a62abc8da04,50,Midday,0,31,31,0,10.0,10.0,45.0,False
+delhi-dtc-20feb19,449,1,MTWTFSS,,0a62abc8da04,50,Evening peak,0,22,22,0,10.0,10.0,35.0,False
+delhi-dtc-20feb19,449,1,MTWTFSS,,0a62abc8da04,50,Morning peak,0,22,22,0,10.0,10.0,10.0,True
+delhi-dtc-20feb19,449,1,MTWTFSS,,0a62abc8da04,50,Late evening,0,13,13,0,10.0,10.0,10.0,False
+delhi-dtc-20feb19,450,1,MTWTFSS,,fb89631a04c7,52,Midday,0,32,32,0,10.0,10.0,43.0,False
+delhi-dtc-20feb19,450,1,MTWTFSS,,fb89631a04c7,52,Morning peak,0,31,31,0,10.0,10.0,10.0,True
+delhi-dtc-20feb19,450,1,MTWTFSS,,fb89631a04c7,52,Evening peak,0,23,23,0,10.0,10.0,10.0,True
+delhi-dtc-20feb19,452,1,MTWTFSS,,5a2ebea460c1,86,Evening peak,0,2,2,0,172.0,172.0,172.0,False
+delhi-dtc-20feb19,452,1,MTWTFSS,,5a2ebea460c1,86,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,453,1,MTWTFSS,,e21a08de1aeb,61,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,453,1,MTWTFSS,,e21a08de1aeb,61,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,37,1,MTWTFSS,,7f36ad1efa99,37,Morning peak,0,35,35,0,8.0,12.0,16.0,True
+delhi-dtc-20feb19,457,1,MTWTFSS,,53147589a219,29,Evening peak,0,7,7,0,30.0,45.0,60.0,False
+delhi-dtc-20feb19,457,1,MTWTFSS,,53147589a219,29,Midday,0,10,10,0,30.0,60.0,60.0,False
+delhi-dtc-20feb19,457,1,MTWTFSS,,53147589a219,29,Morning peak,0,6,6,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,457,1,MTWTFSS,,53147589a219,29,Late evening,0,5,5,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,458,1,MTWTFSS,,ee1a46b59b21,32,Midday,0,10,10,0,30.0,58.4,60.0,False
+delhi-dtc-20feb19,458,1,MTWTFSS,,ee1a46b59b21,32,Evening peak,0,7,7,0,30.0,31.0,32.0,False
+delhi-dtc-20feb19,458,1,MTWTFSS,,ee1a46b59b21,32,Morning peak,0,10,10,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,458,1,MTWTFSS,,ee1a46b59b21,32,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,459,1,MTWTFSS,,847e8da83f2c,41,Morning peak,0,32,32,0,9.0,12.0,12.0,True
+delhi-dtc-20feb19,459,1,MTWTFSS,,847e8da83f2c,41,Midday,0,37,37,0,12.0,12.0,24.0,True
+delhi-dtc-20feb19,459,1,MTWTFSS,,847e8da83f2c,41,Evening peak,0,24,24,0,12.0,12.0,24.0,True
+delhi-dtc-20feb19,37,1,MTWTFSS,,7f36ad1efa99,37,Evening peak,0,30,30,0,8.0,12.799999999999997,26.0,True
+delhi-dtc-20feb19,459,1,MTWTFSS,,847e8da83f2c,41,Late evening,0,9,9,0,9.0,12.0,12.0,False
+delhi-dtc-20feb19,462,1,MTWTFSS,,e867bb9d661c,28,Midday,0,36,36,0,12.0,12.0,24.0,True
+delhi-dtc-20feb19,462,1,MTWTFSS,,e867bb9d661c,28,Morning peak,0,23,23,0,9.0,12.0,12.0,True
+delhi-dtc-20feb19,462,1,MTWTFSS,,e867bb9d661c,28,Evening peak,0,27,27,0,9.0,12.0,24.0,True
+delhi-dtc-20feb19,462,1,MTWTFSS,,e867bb9d661c,28,Late evening,0,16,16,0,9.0,12.0,12.0,False
+delhi-dtc-20feb19,467,1,MTWTFSS,,678a3e0d2109,24,Midday,0,38,38,0,8.0,16.0,30.0,False
+delhi-dtc-20feb19,467,1,MTWTFSS,,678a3e0d2109,24,Morning peak,0,34,34,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,467,1,MTWTFSS,,678a3e0d2109,24,Evening peak,0,28,28,0,8.0,16.0,28.0,False
+delhi-dtc-20feb19,2,1,MTWTFSS,,32f6b0e87e14,12,Morning peak,0,17,17,0,8.0,8.0,16.0,False
+delhi-dtc-20feb19,467,1,MTWTFSS,,678a3e0d2109,24,Late evening,0,12,12,0,6.0,12.0,12.0,False
+delhi-dtc-20feb19,468,1,MTWTFSS,,a77e9fac7840,25,Midday,0,39,39,0,8.0,16.0,32.0,False
+delhi-dtc-20feb19,468,1,MTWTFSS,,a77e9fac7840,25,Evening peak,0,30,30,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,468,1,MTWTFSS,,a77e9fac7840,25,Morning peak,0,28,28,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,2,1,MTWTFSS,,32f6b0e87e14,12,Midday,0,17,17,0,8.0,9.0,16.0,False
+delhi-dtc-20feb19,37,1,MTWTFSS,,7f36ad1efa99,37,Late evening,0,6,6,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,468,1,MTWTFSS,,a77e9fac7840,25,Late evening,0,15,15,0,8.0,16.0,28.0,False
+delhi-dtc-20feb19,469,1,MTWTFSS,,c65faa8dee4c,32,Early morning,0,3,3,0,22.0,25.2,26.0,False
+delhi-dtc-20feb19,469,1,MTWTFSS,,c65faa8dee4c,32,Morning peak,0,16,16,0,18.0,26.6,27.0,False
+delhi-dtc-20feb19,469,1,MTWTFSS,,c65faa8dee4c,32,Evening peak,0,12,12,0,18.0,27.0,42.0,False
+delhi-dtc-20feb19,469,1,MTWTFSS,,c65faa8dee4c,32,Midday,0,32,32,0,10.0,18.0,25.0,False
+delhi-dtc-20feb19,470,1,MTWTFSS,,1b454a532649,31,Midday,0,30,30,0,11.0,20.4,26.0,False
+delhi-dtc-20feb19,470,1,MTWTFSS,,1b454a532649,31,Morning peak,0,18,18,0,15.0,27.0,27.0,False
+delhi-dtc-20feb19,470,1,MTWTFSS,,1b454a532649,31,Evening peak,0,16,16,0,14.0,21.0,27.0,False
+delhi-dtc-20feb19,470,1,MTWTFSS,,1b454a532649,31,Late evening,0,6,6,0,20.0,28.4,30.0,False
+delhi-dtc-20feb19,471,1,MTWTFSS,,27fd3401faa7,40,Midday,0,12,12,0,28.0,28.0,54.0,False
+delhi-dtc-20feb19,471,1,MTWTFSS,,27fd3401faa7,40,Evening peak,0,8,8,0,28.0,40.000000000000014,58.0,False
+delhi-dtc-20feb19,471,1,MTWTFSS,,27fd3401faa7,40,Morning peak,0,8,8,0,28.0,39.20000000000001,56.0,False
+delhi-dtc-20feb19,472,1,MTWTFSS,,76d38d97c3f5,40,Evening peak,0,7,7,0,28.0,42.0,56.0,False
+delhi-dtc-20feb19,472,1,MTWTFSS,,76d38d97c3f5,40,Midday,0,11,11,0,28.0,56.0,56.0,False
+delhi-dtc-20feb19,472,1,MTWTFSS,,76d38d97c3f5,40,Morning peak,0,6,6,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,472,1,MTWTFSS,,76d38d97c3f5,40,Late evening,0,4,4,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,476,1,MTWTFSS,,8b0909e0039f,56,Midday,0,29,29,0,10.0,13.000000000000007,83.0,False
+delhi-dtc-20feb19,476,1,MTWTFSS,,8b0909e0039f,56,Evening peak,0,21,21,0,10.0,10.70000000000001,20.0,True
+delhi-dtc-20feb19,476,1,MTWTFSS,,8b0909e0039f,56,Morning peak,0,29,29,0,10.0,10.0,20.0,True
+delhi-dtc-20feb19,476,1,MTWTFSS,,8b0909e0039f,56,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,477,1,MTWTFSS,,f2b9c2b5a7a7,59,Evening peak,0,4,4,0,44.0,91.2,103.0,False
+delhi-dtc-20feb19,477,1,MTWTFSS,,f2b9c2b5a7a7,59,Midday,0,9,9,0,33.0,65.89999999999999,117.0,False
+delhi-dtc-20feb19,477,1,MTWTFSS,,f2b9c2b5a7a7,59,Morning peak,0,5,5,0,33.0,44.0,44.0,False
+delhi-dtc-20feb19,477,1,MTWTFSS,,f2b9c2b5a7a7,59,Late evening,0,6,6,0,22.0,28.6,33.0,False
+delhi-dtc-20feb19,478,1,MTWTFSS,,daadacac3535,59,Morning peak,0,7,7,0,22.0,44.0,44.0,False
+delhi-dtc-20feb19,478,1,MTWTFSS,,daadacac3535,59,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,478,1,MTWTFSS,,daadacac3535,59,Evening peak,0,8,8,0,22.0,44.0,44.0,False
+delhi-dtc-20feb19,478,1,MTWTFSS,,daadacac3535,59,Midday,0,8,8,0,22.0,46.0,49.0,False
+delhi-dtc-20feb19,479,1,MTWTFSS,,5e62c6ce182f,59,Evening peak,0,7,7,0,26.0,40.0,54.0,False
+delhi-dtc-20feb19,479,1,MTWTFSS,,5e62c6ce182f,59,Midday,0,11,11,0,26.0,54.39999999999999,76.0,False
+delhi-dtc-20feb19,479,1,MTWTFSS,,5e62c6ce182f,59,Morning peak,0,5,5,0,26.0,26.0,26.0,False
+delhi-dtc-20feb19,479,1,MTWTFSS,,5e62c6ce182f,59,Late evening,0,4,4,0,26.0,26.0,26.0,False
+delhi-dtc-20feb19,39,1,MTWTFSS,,45e535630b13,17,Midday,0,10,10,0,24.0,55.2,76.0,False
+delhi-dtc-20feb19,450,1,MTWTFSS,,fb89631a04c7,52,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,450,1,MTWTFSS,,fb89631a04c7,52,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,39,1,MTWTFSS,,45e535630b13,17,Morning peak,0,9,9,0,24.0,48.0,48.0,False
+delhi-dtc-20feb19,39,1,MTWTFSS,,45e535630b13,17,Evening peak,0,8,8,0,24.0,57.60000000000001,72.0,False
+delhi-dtc-20feb19,39,1,MTWTFSS,,45e535630b13,17,Late evening,0,3,3,0,20.0,23.2,24.0,False
+delhi-dtc-20feb19,469,1,MTWTFSS,,c65faa8dee4c,32,Late evening,0,7,7,0,18.0,19.5,21.0,False
+delhi-dtc-20feb19,500,1,MTWTFSS,,f9422d4654f0,47,Midday,0,26,26,0,13.0,18.0,54.0,False
+delhi-dtc-20feb19,500,1,MTWTFSS,,f9422d4654f0,47,Evening peak,0,16,16,0,9.0,23.4,45.0,False
+delhi-dtc-20feb19,500,1,MTWTFSS,,f9422d4654f0,47,Morning peak,0,21,21,0,9.0,18.0,27.0,False
+delhi-dtc-20feb19,500,1,MTWTFSS,,f9422d4654f0,47,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,501,1,MTWTFSS,,ea82a7678044,55,Evening peak,0,17,17,0,11.5,22.5,45.0,False
+delhi-dtc-20feb19,501,1,MTWTFSS,,ea82a7678044,55,Midday,0,23,23,0,9.0,27.0,54.0,False
+delhi-dtc-20feb19,501,1,MTWTFSS,,ea82a7678044,55,Morning peak,0,14,14,0,9.0,18.0,27.0,False
+delhi-dtc-20feb19,501,1,MTWTFSS,,ea82a7678044,55,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,504,1,MTWTFSS,,e49b44943d4a,11,Late evening,0,7,7,0,9.0,22.5,27.0,False
+delhi-dtc-20feb19,505,1,MTWTFSS,,03ad0c245200,12,Morning peak,0,16,16,0,9.0,18.0,18.0,False
+delhi-dtc-20feb19,43,1,MTWTFSS,,94bf0436f1e6,25,Midday,0,21,21,0,18.0,19.800000000000026,36.0,False
+delhi-dtc-20feb19,43,1,MTWTFSS,,94bf0436f1e6,25,Evening peak,0,18,18,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,43,1,MTWTFSS,,94bf0436f1e6,25,Morning peak,0,17,17,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,43,1,MTWTFSS,,94bf0436f1e6,25,Late evening,0,8,8,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,527,1,MTWTFSS,,8480cb03e320,29,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,527,1,MTWTFSS,,8480cb03e320,29,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,527,1,MTWTFSS,,8480cb03e320,29,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,527,1,MTWTFSS,,8480cb03e320,29,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,530,1,MTWTFSS,,ff0dcb7fc7e9,29,Morning peak,0,2,2,0,130.0,130.0,130.0,False
+delhi-dtc-20feb19,530,1,MTWTFSS,,ff0dcb7fc7e9,29,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,530,1,MTWTFSS,,ff0dcb7fc7e9,29,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,537,1,MTWTFSS,,7622aacf1e53,55,Evening peak,0,21,21,0,10.0,10.0,40.0,False
+delhi-dtc-20feb19,537,1,MTWTFSS,,7622aacf1e53,55,Midday,0,30,30,0,10.0,10.0,40.0,False
+delhi-dtc-20feb19,537,1,MTWTFSS,,7622aacf1e53,55,Morning peak,0,19,19,0,10.0,10.0,10.0,False
+delhi-dtc-20feb19,537,1,MTWTFSS,,7622aacf1e53,55,Late evening,0,14,14,0,10.0,10.0,10.0,False
+delhi-dtc-20feb19,538,1,MTWTFSS,,7a1535b079c1,55,Midday,0,30,30,0,10.0,10.0,68.0,False
+delhi-dtc-20feb19,538,1,MTWTFSS,,7a1535b079c1,55,Evening peak,0,24,24,0,10.0,10.0,12.0,True
+delhi-dtc-20feb19,538,1,MTWTFSS,,7a1535b079c1,55,Morning peak,0,30,30,0,10.0,10.0,10.0,True
+delhi-dtc-20feb19,539,1,MTWTFSS,,5cbde4d2971b,47,Midday,0,22,22,0,12.0,19.0,77.0,False
+delhi-dtc-20feb19,539,1,MTWTFSS,,5cbde4d2971b,47,Morning peak,0,19,19,0,6.0,16.0,20.0,False
+delhi-dtc-20feb19,539,1,MTWTFSS,,5cbde4d2971b,47,Evening peak,0,20,19,1,4.0,16.0,84.0,False
+delhi-dtc-20feb19,539,1,MTWTFSS,,5cbde4d2971b,47,Late evening,0,13,13,0,4.0,16.0,16.0,False
+delhi-dtc-20feb19,540,1,MTWTFSS,,a3c10e13063c,44,Morning peak,0,21,21,0,12.0,16.400000000000006,46.0,False
+delhi-dtc-20feb19,540,1,MTWTFSS,,a3c10e13063c,44,Midday,0,30,30,0,8.0,16.0,90.0,False
+delhi-dtc-20feb19,540,1,MTWTFSS,,a3c10e13063c,44,Evening peak,0,23,22,1,8.0,16.0,54.0,False
+delhi-dtc-20feb19,0,1,MTWTFSS,,3ee18681c003,48,Morning peak,0,25,25,0,8.0,8.0,16.0,True
+delhi-dtc-20feb19,3,1,MTWTFSS,,fcb712796c75,46,Midday,0,36,36,0,8.0,13.600000000000009,32.0,False
+delhi-dtc-20feb19,3,1,MTWTFSS,,fcb712796c75,46,Morning peak,0,34,34,0,8.0,8.0,16.0,True
+delhi-dtc-20feb19,48,1,MTWTFSS,,754c1545b0e3,27,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,49,1,MTWTFSS,,1e4c4a7ee4d8,32,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,50,1,MTWTFSS,,25dd00b70319,47,Morning peak,0,2,2,0,49.0,49.0,49.0,False
+delhi-dtc-20feb19,50,1,MTWTFSS,,25dd00b70319,47,Evening peak,0,2,2,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,50,1,MTWTFSS,,25dd00b70319,47,Midday,0,2,2,0,56.0,56.0,56.0,False
+delhi-dtc-20feb19,53,1,MTWTFSS,,1f11eeacba68,50,Midday,0,3,3,0,162.0,243.6,264.0,False
+delhi-dtc-20feb19,53,1,MTWTFSS,,1f11eeacba68,50,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,53,1,MTWTFSS,,1f11eeacba68,50,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,53,1,MTWTFSS,,1f11eeacba68,50,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,62,1,MTWTFSS,,bf2d7f28beb5,48,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,65,1,MTWTFSS,,8124e359c45b,48,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,66,1,MTWTFSS,,6ec7c3fd1f96,63,Evening peak,0,10,10,0,18.0,23.400000000000006,45.0,False
+delhi-dtc-20feb19,66,1,MTWTFSS,,6ec7c3fd1f96,63,Morning peak,0,12,12,0,18.0,18.0,36.0,False
+delhi-dtc-20feb19,66,1,MTWTFSS,,6ec7c3fd1f96,63,Midday,0,14,14,0,18.0,36.0,72.0,False
+delhi-dtc-20feb19,67,1,MTWTFSS,,af935446455d,63,Midday,0,15,15,0,18.0,42.30000000000001,70.0,False
+delhi-dtc-20feb19,67,1,MTWTFSS,,af935446455d,63,Evening peak,0,10,10,0,18.0,40.0,56.0,False
+delhi-dtc-20feb19,67,1,MTWTFSS,,af935446455d,63,Morning peak,0,6,6,0,18.0,28.8,36.0,False
+delhi-dtc-20feb19,67,1,MTWTFSS,,af935446455d,63,Late evening,0,5,5,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,78,1,MTWTFSS,,ab0cf158161d,39,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,78,1,MTWTFSS,,ab0cf158161d,39,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,82,1,MTWTFSS,,5b87a2148cf4,42,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,82,1,MTWTFSS,,5b87a2148cf4,42,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,83,1,MTWTFSS,,db7ceb130441,59,Midday,0,31,31,0,10.0,18.200000000000003,25.0,False
+delhi-dtc-20feb19,83,1,MTWTFSS,,db7ceb130441,59,Evening peak,0,20,20,0,10.0,17.599999999999998,22.0,False
+delhi-dtc-20feb19,83,1,MTWTFSS,,db7ceb130441,59,Morning peak,0,28,28,0,10.0,10.0,25.0,True
+delhi-dtc-20feb19,83,1,MTWTFSS,,db7ceb130441,59,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,3,1,MTWTFSS,,fcb712796c75,46,Evening peak,0,26,26,0,8.0,8.0,32.0,False
+delhi-dtc-20feb19,83,1,MTWTFSS,,db7ceb130441,59,Late evening,0,4,4,0,10.0,10.0,10.0,False
+delhi-dtc-20feb19,84,1,MTWTFSS,,4f78f4b4302d,57,Midday,0,32,32,0,10.0,17.0,25.0,False
+delhi-dtc-20feb19,84,1,MTWTFSS,,4f78f4b4302d,57,Evening peak,0,21,21,0,10.0,15.500000000000007,25.0,False
+delhi-dtc-20feb19,84,1,MTWTFSS,,4f78f4b4302d,57,Morning peak,0,18,18,0,10.0,14.000000000000004,25.0,False
+delhi-dtc-20feb19,84,1,MTWTFSS,,4f78f4b4302d,57,Late evening,0,13,13,0,10.0,17.700000000000003,20.0,False
+delhi-dtc-20feb19,92,1,MTWTFSS,,c60d054382ca,56,Late evening,0,3,3,0,10.0,12.4,13.0,False
+delhi-dtc-20feb19,93,1,MTWTFSS,,01871fee8a3b,52,Midday,0,17,17,0,16.0,31.0,56.0,False
+delhi-dtc-20feb19,93,1,MTWTFSS,,01871fee8a3b,52,Evening peak,0,10,10,0,16.0,22.800000000000004,50.0,False
+delhi-dtc-20feb19,93,1,MTWTFSS,,01871fee8a3b,52,Morning peak,0,14,14,0,16.0,32.0,32.0,False
+delhi-dtc-20feb19,3,1,MTWTFSS,,fcb712796c75,46,Late evening,0,6,6,0,8.0,8.0,8.0,False
+delhi-dtc-20feb19,93,1,MTWTFSS,,01871fee8a3b,52,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,105,1,MTWTFSS,,4373fafea408,38,Midday,0,36,36,0,5.0,18.0,56.0,False
+delhi-dtc-20feb19,105,1,MTWTFSS,,4373fafea408,38,Morning peak,0,33,33,0,5.0,13.0,31.0,False
+delhi-dtc-20feb19,4,1,MTWTFSS,,98b2c8d2d678,56,Evening peak,0,8,8,0,35.0,42.0,45.0,False
+delhi-dtc-20feb19,105,1,MTWTFSS,,4373fafea408,38,Evening peak,0,25,25,0,6.5,16.499999999999996,36.0,False
+delhi-dtc-20feb19,4,1,MTWTFSS,,98b2c8d2d678,56,Midday,0,11,11,0,35.0,40.8,48.0,False
+delhi-dtc-20feb19,105,1,MTWTFSS,,4373fafea408,38,Late evening,0,8,8,0,5.0,8.4,9.0,False
+delhi-dtc-20feb19,4,1,MTWTFSS,,98b2c8d2d678,56,Morning peak,0,8,8,0,35.0,42.0,45.0,False
+delhi-dtc-20feb19,106,1,MTWTFSS,,230a2b1ca9f8,38,Evening peak,0,24,24,0,5.0,17.000000000000004,31.0,False
+delhi-dtc-20feb19,106,1,MTWTFSS,,230a2b1ca9f8,38,Midday,0,36,36,0,5.0,18.0,58.0,False
+delhi-dtc-20feb19,106,1,MTWTFSS,,230a2b1ca9f8,38,Morning peak,0,25,25,0,5.0,16.499999999999996,31.0,False
+delhi-dtc-20feb19,106,1,MTWTFSS,,230a2b1ca9f8,38,Late evening,0,17,17,0,5.0,11.0,18.0,False
+delhi-dtc-20feb19,4,1,MTWTFSS,,98b2c8d2d678,56,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,109,1,MTWTFSS,,57e5ae53fa80,57,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,109,1,MTWTFSS,,57e5ae53fa80,57,Midday,0,3,2,1,25.0,25.0,25.0,False
+delhi-dtc-20feb19,110,1,MTWTFSS,,5e75e4057ddb,56,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,110,1,MTWTFSS,,5e75e4057ddb,56,Midday,0,3,3,0,7.5,9.5,10.0,False
+delhi-dtc-20feb19,113,1,MTWTFSS,,b7ef7688e597,47,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,113,1,MTWTFSS,,b7ef7688e597,47,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,116,1,MTWTFSS,,c1fd1472b180,49,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,116,1,MTWTFSS,,c1fd1472b180,49,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,125,1,MTWTFSS,,f8af8eff792f,38,Midday,0,2,2,0,250.0,250.0,250.0,False
+delhi-dtc-20feb19,125,1,MTWTFSS,,f8af8eff792f,38,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,125,1,MTWTFSS,,f8af8eff792f,38,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,130,1,MTWTFSS,,9d466eff6f2d,39,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,130,1,MTWTFSS,,9d466eff6f2d,39,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,130,1,MTWTFSS,,9d466eff6f2d,39,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,130,1,MTWTFSS,,9d466eff6f2d,39,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,132,1,MTWTFSS,,d87e724f931c,56,Midday,0,11,11,0,18.0,62.39999999999997,138.0,False
+delhi-dtc-20feb19,132,1,MTWTFSS,,d87e724f931c,56,Morning peak,0,9,9,0,18.0,57.59999999999999,108.0,False
+delhi-dtc-20feb19,132,1,MTWTFSS,,d87e724f931c,56,Evening peak,0,6,6,0,18.0,39.6,54.0,False
+delhi-dtc-20feb19,133,1,MTWTFSS,,db3d6d11ee67,53,Midday,0,9,9,0,18.0,65.69999999999999,135.0,False
+delhi-dtc-20feb19,133,1,MTWTFSS,,db3d6d11ee67,53,Evening peak,0,6,6,0,18.0,88.20000000000002,135.0,False
+delhi-dtc-20feb19,133,1,MTWTFSS,,db3d6d11ee67,53,Morning peak,0,7,7,0,18.0,27.0,36.0,False
+delhi-dtc-20feb19,133,1,MTWTFSS,,db3d6d11ee67,53,Late evening,0,4,4,0,13.0,17.0,18.0,False
+delhi-dtc-20feb19,134,1,MTWTFSS,,b588c929d7a2,54,Midday,0,10,10,0,28.0,47.2,68.0,False
+delhi-dtc-20feb19,134,1,MTWTFSS,,b588c929d7a2,54,Morning peak,0,8,8,0,28.0,42.0,42.0,False
+delhi-dtc-20feb19,134,1,MTWTFSS,,b588c929d7a2,54,Evening peak,0,6,6,0,28.0,36.4,42.0,False
+delhi-dtc-20feb19,137,1,MTWTFSS,,93a334edfd8e,54,Evening peak,0,6,6,0,28.0,58.800000000000004,70.0,False
+delhi-dtc-20feb19,137,1,MTWTFSS,,93a334edfd8e,54,Midday,0,9,9,0,28.0,50.39999999999999,70.0,False
+delhi-dtc-20feb19,137,1,MTWTFSS,,93a334edfd8e,54,Morning peak,0,6,6,0,28.0,36.4,42.0,False
+delhi-dtc-20feb19,137,1,MTWTFSS,,93a334edfd8e,54,Late evening,0,3,3,0,35.0,40.6,42.0,False
+delhi-dtc-20feb19,147,1,MTWTFSS,,7e3cee0eda2a,40,Midday,0,19,19,0,16.0,23.200000000000017,48.0,False
+delhi-dtc-20feb19,147,1,MTWTFSS,,7e3cee0eda2a,40,Evening peak,0,14,14,0,16.0,16.0,40.0,False
+delhi-dtc-20feb19,147,1,MTWTFSS,,7e3cee0eda2a,40,Morning peak,0,9,9,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,147,1,MTWTFSS,,7e3cee0eda2a,40,Late evening,0,6,6,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,7,1,MTWTFSS,,0b623152a583,21,Late evening,0,7,7,0,37.5,45.0,50.0,False
+delhi-dtc-20feb19,150,1,MTWTFSS,,0582256e88d6,40,Midday,0,20,20,0,16.0,20.799999999999983,46.0,False
+delhi-dtc-20feb19,150,1,MTWTFSS,,0582256e88d6,40,Evening peak,0,13,13,0,16.0,17.8,40.0,False
+delhi-dtc-20feb19,150,1,MTWTFSS,,0582256e88d6,40,Morning peak,0,15,15,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,8,1,MTWTFSS,,669aac02b720,20,Morning peak,0,7,7,0,32.5,42.5,45.0,False
+delhi-dtc-20feb19,151,1,MTWTFSS,,424b345cca35,37,Midday,0,8,8,0,30.0,71.20000000000002,88.0,False
+delhi-dtc-20feb19,151,1,MTWTFSS,,424b345cca35,37,Morning peak,0,7,7,0,30.0,60.0,60.0,False
+delhi-dtc-20feb19,151,1,MTWTFSS,,424b345cca35,37,Evening peak,0,5,5,0,30.0,51.00000000000001,60.0,False
+delhi-dtc-20feb19,152,1,MTWTFSS,,549f04f89047,35,Evening peak,0,5,5,0,45.0,81.0,90.0,False
+delhi-dtc-20feb19,152,1,MTWTFSS,,549f04f89047,35,Midday,0,7,7,0,30.0,75.0,90.0,False
+delhi-dtc-20feb19,152,1,MTWTFSS,,549f04f89047,35,Morning peak,0,5,5,0,30.0,51.00000000000001,60.0,False
+delhi-dtc-20feb19,152,1,MTWTFSS,,549f04f89047,35,Late evening,0,3,3,0,45.0,57.0,60.0,False
+delhi-dtc-20feb19,9,1,MTWTFSS,,0499d32d24c6,57,Evening peak,0,7,7,0,30.0,47.5,50.0,False
+delhi-dtc-20feb19,9,1,MTWTFSS,,0499d32d24c6,57,Midday,0,11,11,0,35.0,45.0,45.0,False
+delhi-dtc-20feb19,9,1,MTWTFSS,,0499d32d24c6,57,Morning peak,0,5,5,0,35.0,42.0,45.0,False
+delhi-dtc-20feb19,9,1,MTWTFSS,,0499d32d24c6,57,Late evening,0,5,5,0,30.0,40.0,40.0,False
+delhi-dtc-20feb19,10,1,MTWTFSS,,54ad98e384a6,44,Midday,0,17,17,0,12.0,44.5,113.0,False
+delhi-dtc-20feb19,10,1,MTWTFSS,,54ad98e384a6,44,Evening peak,0,26,26,0,12.0,12.0,18.0,True
+delhi-dtc-20feb19,10,1,MTWTFSS,,54ad98e384a6,44,Morning peak,0,26,26,0,6.0,12.0,12.0,True
+delhi-dtc-20feb19,11,1,MTWTFSS,,94c0087cfa7e,46,Evening peak,0,26,26,0,7.0,12.0,15.0,True
+delhi-dtc-20feb19,11,1,MTWTFSS,,94c0087cfa7e,46,Midday,0,22,22,0,7.0,27.0,38.0,False
+delhi-dtc-20feb19,11,1,MTWTFSS,,94c0087cfa7e,46,Morning peak,0,32,32,0,6.0,12.0,18.0,True
+delhi-dtc-20feb19,12,1,MTWTFSS,,43e3390cce1d,25,Evening peak,0,4,4,0,48.0,48.0,48.0,False
+delhi-dtc-20feb19,12,1,MTWTFSS,,43e3390cce1d,25,Late evening,0,4,4,0,24.0,43.2,48.0,False
+delhi-dtc-20feb19,171,1,MTWTFSS,,800918e04f54,35,Evening peak,0,5,5,0,42.0,93.80000000000001,110.0,False
+delhi-dtc-20feb19,171,1,MTWTFSS,,800918e04f54,35,Midday,0,4,4,0,112.0,112.0,112.0,False
+delhi-dtc-20feb19,171,1,MTWTFSS,,800918e04f54,35,Morning peak,0,5,5,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,171,1,MTWTFSS,,800918e04f54,35,Late evening,0,2,2,0,112.0,112.0,112.0,False
+delhi-dtc-20feb19,172,1,MTWTFSS,,176e5925af2b,30,Midday,0,6,6,0,28.0,127.6,138.0,False
+delhi-dtc-20feb19,172,1,MTWTFSS,,176e5925af2b,30,Evening peak,0,3,3,0,71.0,105.4,114.0,False
+delhi-dtc-20feb19,172,1,MTWTFSS,,176e5925af2b,30,Morning peak,0,6,6,0,28.0,61.60000000000001,84.0,False
+delhi-dtc-20feb19,172,1,MTWTFSS,,176e5925af2b,30,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,173,1,MTWTFSS,,556287edfe2d,52,Midday,0,7,7,0,28.0,112.0,112.0,False
+delhi-dtc-20feb19,173,1,MTWTFSS,,556287edfe2d,52,Evening peak,0,3,3,0,112.0,112.0,112.0,False
+delhi-dtc-20feb19,173,1,MTWTFSS,,556287edfe2d,52,Morning peak,0,2,2,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,173,1,MTWTFSS,,556287edfe2d,52,Late evening,0,4,4,0,28.0,28.0,28.0,False
+delhi-dtc-20feb19,174,1,MTWTFSS,,c19845728c9a,52,Midday,0,6,6,0,28.0,94.0,138.0,False
+delhi-dtc-20feb19,174,1,MTWTFSS,,c19845728c9a,52,Evening peak,0,5,5,0,28.0,88.20000000000002,114.0,False
+delhi-dtc-20feb19,174,1,MTWTFSS,,c19845728c9a,52,Morning peak,0,4,4,0,84.0,106.4,112.0,False
+delhi-dtc-20feb19,174,1,MTWTFSS,,c19845728c9a,52,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,175,1,MTWTFSS,,5598399cc200,58,Morning peak,0,25,25,0,6.0,12.0,12.0,True
+delhi-dtc-20feb19,175,1,MTWTFSS,,5598399cc200,58,Midday,0,37,37,0,6.0,12.0,36.0,False
+delhi-dtc-20feb19,175,1,MTWTFSS,,5598399cc200,58,Evening peak,0,19,19,0,6.0,12.0,12.0,False
+delhi-dtc-20feb19,15,1,MTWTFSS,,2a5a4e859de0,24,Morning peak,0,4,4,0,35.0,37.4,38.0,False
+delhi-dtc-20feb19,15,1,MTWTFSS,,2a5a4e859de0,24,Late evening,0,3,3,0,22.5,23.7,24.0,False
+delhi-dtc-20feb19,15,1,MTWTFSS,,2a5a4e859de0,24,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,16,1,MTWTFSS,,f7f19934771f,29,Morning peak,0,37,37,0,6.0,6.0,6.0,True
+delhi-dtc-20feb19,178,1,MTWTFSS,,7979cbdeac0b,58,Midday,0,43,43,0,6.0,12.0,52.0,False
+delhi-dtc-20feb19,178,1,MTWTFSS,,7979cbdeac0b,58,Evening peak,0,29,29,0,6.0,12.0,24.0,True
+delhi-dtc-20feb19,178,1,MTWTFSS,,7979cbdeac0b,58,Morning peak,0,8,8,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,178,1,MTWTFSS,,7979cbdeac0b,58,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,179,1,MTWTFSS,,5f2c2e505303,25,Midday,0,43,43,0,7.5,10.0,35.0,False
+delhi-dtc-20feb19,179,1,MTWTFSS,,5f2c2e505303,25,Morning peak,0,39,39,0,8.0,10.0,10.0,True
+delhi-dtc-20feb19,179,1,MTWTFSS,,5f2c2e505303,25,Evening peak,0,32,32,0,10.0,10.0,10.0,True
+delhi-dtc-20feb19,16,1,MTWTFSS,,f7f19934771f,29,Midday,0,53,53,0,6.0,6.0,24.0,True
+delhi-dtc-20feb19,179,1,MTWTFSS,,5f2c2e505303,25,Late evening,0,14,14,0,10.0,10.0,10.0,False
+delhi-dtc-20feb19,16,1,MTWTFSS,,f7f19934771f,29,Evening peak,0,38,38,0,6.0,6.0,12.0,True
+delhi-dtc-20feb19,181,1,MTWTFSS,,91dcc53e6cba,19,Morning peak,0,23,23,0,7.5,15.900000000000002,25.0,False
+delhi-dtc-20feb19,181,1,MTWTFSS,,91dcc53e6cba,19,Early morning,0,3,3,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,182,1,MTWTFSS,,3e02c5e15053,17,Late evening,0,16,16,0,9.0,15.2,43.0,False
+delhi-dtc-20feb19,182,1,MTWTFSS,,3e02c5e15053,17,Evening peak,0,10,10,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,183,1,MTWTFSS,,0a3bb0c7ff6f,39,Midday,0,19,19,0,14.0,28.0,49.0,False
+delhi-dtc-20feb19,183,1,MTWTFSS,,0a3bb0c7ff6f,39,Evening peak,0,14,14,0,14.0,26.600000000000005,28.0,False
+delhi-dtc-20feb19,183,1,MTWTFSS,,0a3bb0c7ff6f,39,Morning peak,0,19,19,0,14.0,21.0,28.0,False
+delhi-dtc-20feb19,184,1,MTWTFSS,,377b36f2505e,38,Evening peak,0,15,15,0,14.0,25.900000000000006,28.0,False
+delhi-dtc-20feb19,184,1,MTWTFSS,,377b36f2505e,38,Midday,0,21,21,0,14.0,28.0,28.0,False
+delhi-dtc-20feb19,184,1,MTWTFSS,,377b36f2505e,38,Morning peak,0,12,12,0,14.0,21.0,28.0,False
+delhi-dtc-20feb19,184,1,MTWTFSS,,377b36f2505e,38,Late evening,0,4,4,0,21.0,26.6,28.0,False
+delhi-dtc-20feb19,185,1,MTWTFSS,,384302da8351,46,Midday,0,33,32,1,12.0,12.0,24.0,True
+delhi-dtc-20feb19,185,1,MTWTFSS,,384302da8351,46,Evening peak,0,21,21,0,12.0,12.0,24.0,True
+delhi-dtc-20feb19,185,1,MTWTFSS,,384302da8351,46,Morning peak,0,15,15,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,185,1,MTWTFSS,,384302da8351,46,Late evening,0,13,13,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,186,1,MTWTFSS,,71098fae303e,45,Midday,0,33,32,1,12.0,12.0,19.0,True
+delhi-dtc-20feb19,186,1,MTWTFSS,,71098fae303e,45,Evening peak,0,20,20,0,12.0,12.0,23.0,True
+delhi-dtc-20feb19,186,1,MTWTFSS,,71098fae303e,45,Morning peak,0,25,24,1,12.0,12.0,24.0,True
+delhi-dtc-20feb19,186,1,MTWTFSS,,71098fae303e,45,Late evening,0,4,4,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,189,1,MTWTFSS,,d75c818e6c15,43,Midday,0,30,30,0,12.0,12.0,18.0,True
+delhi-dtc-20feb19,189,1,MTWTFSS,,d75c818e6c15,43,Morning peak,0,17,17,0,12.0,12.0,19.0,False
+delhi-dtc-20feb19,189,1,MTWTFSS,,d75c818e6c15,43,Evening peak,0,22,22,0,12.0,12.0,12.0,True
+delhi-dtc-20feb19,189,1,MTWTFSS,,d75c818e6c15,43,Late evening,0,11,11,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,190,1,MTWTFSS,,f69b4eefe649,45,Morning peak,0,16,16,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,190,1,MTWTFSS,,f69b4eefe649,45,Early morning,0,3,3,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,191,1,MTWTFSS,,2ae4c29e925d,42,Midday,0,29,29,0,12.0,12.0,16.0,True
+delhi-dtc-20feb19,191,1,MTWTFSS,,2ae4c29e925d,42,Evening peak,0,22,22,0,12.0,12.0,20.0,True
+delhi-dtc-20feb19,191,1,MTWTFSS,,2ae4c29e925d,42,Morning peak,0,7,7,0,12.0,58.5,78.0,False
+delhi-dtc-20feb19,191,1,MTWTFSS,,2ae4c29e925d,42,Late evening,0,3,3,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,197,1,MTWTFSS,,47b5edcab705,46,Midday,0,44,44,0,8.0,14.0,16.0,True
+delhi-dtc-20feb19,197,1,MTWTFSS,,47b5edcab705,46,Morning peak,0,32,32,0,8.0,16.0,16.0,False
+delhi-dtc-20feb19,197,1,MTWTFSS,,47b5edcab705,46,Evening peak,0,20,20,0,10.0,16.0,16.0,False
+delhi-dtc-20feb19,16,1,MTWTFSS,,f7f19934771f,29,Late evening,0,5,5,0,9.0,12.0,12.0,False
+delhi-dtc-20feb19,198,1,MTWTFSS,,1a305aabddee,48,Midday,0,42,41,1,8.0,16.0,20.0,False
+delhi-dtc-20feb19,198,1,MTWTFSS,,1a305aabddee,48,Morning peak,0,26,26,0,8.0,16.0,32.0,False
+delhi-dtc-20feb19,198,1,MTWTFSS,,1a305aabddee,48,Evening peak,0,26,26,0,10.0,15.200000000000003,16.0,False
+delhi-dtc-20feb19,198,1,MTWTFSS,,1a305aabddee,48,Late evening,0,2,2,0,46.0,46.0,46.0,False
+delhi-dtc-20feb19,199,1,MTWTFSS,,b5cb583196fb,63,Midday,0,30,30,0,10.0,20.0,30.0,False
+delhi-dtc-20feb19,199,1,MTWTFSS,,b5cb583196fb,63,Morning peak,0,29,29,0,10.0,16.500000000000004,20.0,False
+delhi-dtc-20feb19,199,1,MTWTFSS,,b5cb583196fb,63,Evening peak,0,19,19,0,10.0,16.500000000000004,20.0,False
+delhi-dtc-20feb19,199,1,MTWTFSS,,b5cb583196fb,63,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,200,1,MTWTFSS,,99b37deb48d3,64,Evening peak,0,20,20,0,10.0,20.0,30.0,False
+delhi-dtc-20feb19,200,1,MTWTFSS,,99b37deb48d3,64,Midday,0,32,32,0,10.0,20.0,40.0,False
+delhi-dtc-20feb19,200,1,MTWTFSS,,99b37deb48d3,64,Late evening,0,10,10,0,10.0,12.000000000000002,20.0,False
+delhi-dtc-20feb19,200,1,MTWTFSS,,99b37deb48d3,64,Morning peak,0,17,17,0,10.0,15.0,20.0,False
+delhi-dtc-20feb19,17,1,MTWTFSS,,e7b1b94a12fe,36,Late evening,0,19,19,0,6.0,6.0,6.0,False
+delhi-dtc-20feb19,202,1,MTWTFSS,,08c5a360736a,51,Evening peak,0,34,34,0,9.0,12.0,14.0,True
+delhi-dtc-20feb19,202,1,MTWTFSS,,08c5a360736a,51,Midday,0,55,55,0,5.5,12.0,12.0,True
+delhi-dtc-20feb19,202,1,MTWTFSS,,08c5a360736a,51,Morning peak,0,21,21,0,12.0,24.0,24.0,False
+delhi-dtc-20feb19,202,1,MTWTFSS,,08c5a360736a,51,Late evening,0,2,2,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,207,1,MTWTFSS,,4e13175dfd5a,38,Morning peak,0,8,8,0,20.0,36.000000000000014,60.0,False
+delhi-dtc-20feb19,18,1,MTWTFSS,,3698d43b6c8a,36,Morning peak,0,19,19,0,6.0,6.0,6.0,False
+delhi-dtc-20feb19,207,1,MTWTFSS,,4e13175dfd5a,38,Midday,0,13,13,0,20.0,59.0,80.0,False
+delhi-dtc-20feb19,207,1,MTWTFSS,,4e13175dfd5a,38,Evening peak,0,9,9,0,20.0,53.0,60.0,False
+delhi-dtc-20feb19,208,1,MTWTFSS,,c6af20dca3ed,38,Midday,0,12,12,0,20.0,50.0,78.0,False
+delhi-dtc-20feb19,208,1,MTWTFSS,,c6af20dca3ed,38,Evening peak,0,8,8,0,20.0,49.00000000000002,85.0,False
+delhi-dtc-20feb19,208,1,MTWTFSS,,c6af20dca3ed,38,Morning peak,0,6,6,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,208,1,MTWTFSS,,c6af20dca3ed,38,Late evening,0,4,4,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,209,1,MTWTFSS,,698e72bed5e9,33,Midday,0,4,4,0,30.0,46.0,50.0,False
+delhi-dtc-20feb19,209,1,MTWTFSS,,698e72bed5e9,33,Morning peak,0,7,7,0,28.0,32.0,32.0,False
+delhi-dtc-20feb19,209,1,MTWTFSS,,698e72bed5e9,33,Evening peak,0,3,3,0,59.0,87.0,94.0,False
+delhi-dtc-20feb19,210,1,MTWTFSS,,983f9ecb5589,32,Evening peak,0,4,4,0,30.0,114.80000000000001,136.0,False
+delhi-dtc-20feb19,210,1,MTWTFSS,,983f9ecb5589,32,Midday,0,2,2,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,210,1,MTWTFSS,,983f9ecb5589,32,Morning peak,0,7,7,0,28.0,32.0,32.0,False
+delhi-dtc-20feb19,210,1,MTWTFSS,,983f9ecb5589,32,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,212,1,MTWTFSS,,6bd49e1f25fc,54,Evening peak,0,4,4,0,28.0,40.8,44.0,False
+delhi-dtc-20feb19,212,1,MTWTFSS,,6bd49e1f25fc,54,Late evening,0,5,5,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,213,1,MTWTFSS,,a4bf17d925a4,48,Evening peak,0,8,8,0,20.0,34.0,40.0,False
+delhi-dtc-20feb19,213,1,MTWTFSS,,a4bf17d925a4,48,Midday,0,13,13,0,24.0,40.0,40.0,False
+delhi-dtc-20feb19,213,1,MTWTFSS,,a4bf17d925a4,48,Morning peak,0,2,2,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,213,1,MTWTFSS,,a4bf17d925a4,48,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,215,1,MTWTFSS,,8b5a16da9cd3,43,Morning peak,0,6,6,0,20.0,26.0,30.0,False
+delhi-dtc-20feb19,215,1,MTWTFSS,,8b5a16da9cd3,43,Midday,0,14,14,0,20.0,40.0,40.0,False
+delhi-dtc-20feb19,215,1,MTWTFSS,,8b5a16da9cd3,43,Evening peak,0,9,9,0,20.0,40.0,40.0,False
+delhi-dtc-20feb19,215,1,MTWTFSS,,8b5a16da9cd3,43,Late evening,0,3,3,0,45.0,49.0,50.0,False
+delhi-dtc-20feb19,19,1,MTWTFSS,,ee5ec753aaf3,28,Midday,0,53,53,0,6.0,6.0,36.0,False
+delhi-dtc-20feb19,220,1,MTWTFSS,,933e35ffcd1c,58,Midday,0,40,38,2,10.0,17.0,23.0,False
+delhi-dtc-20feb19,220,1,MTWTFSS,,933e35ffcd1c,58,Evening peak,0,25,25,0,10.0,15.0,17.0,True
+delhi-dtc-20feb19,220,1,MTWTFSS,,933e35ffcd1c,58,Morning peak,0,33,33,0,10.0,14.50000000000001,30.0,True
+delhi-dtc-20feb19,220,1,MTWTFSS,,933e35ffcd1c,58,Late evening,0,5,5,0,15.0,20.0,20.0,False
+delhi-dtc-20feb19,223,1,MTWTFSS,,5b806ff97c28,57,Midday,0,38,36,2,10.0,15.0,20.0,True
+delhi-dtc-20feb19,223,1,MTWTFSS,,5b806ff97c28,57,Evening peak,0,26,25,1,10.0,15.0,20.0,True
+delhi-dtc-20feb19,19,1,MTWTFSS,,ee5ec753aaf3,28,Morning peak,0,28,28,0,6.0,6.0,6.0,True
+delhi-dtc-20feb19,223,1,MTWTFSS,,5b806ff97c28,57,Morning peak,0,21,21,0,10.0,17.300000000000004,23.0,False
+delhi-dtc-20feb19,223,1,MTWTFSS,,5b806ff97c28,57,Late evening,0,18,16,2,10.0,18.799999999999997,20.0,False
+delhi-dtc-20feb19,19,1,MTWTFSS,,ee5ec753aaf3,28,Evening peak,0,39,39,0,6.0,6.0,12.0,True
+delhi-dtc-20feb19,229,1,MTWTFSS,,1dbc34ac9703,43,Evening peak,0,17,17,0,16.0,16.0,32.0,False
+delhi-dtc-20feb19,229,1,MTWTFSS,,1dbc34ac9703,43,Midday,0,23,23,0,16.0,16.0,24.0,False
+delhi-dtc-20feb19,229,1,MTWTFSS,,1dbc34ac9703,43,Morning peak,0,14,14,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,229,1,MTWTFSS,,1dbc34ac9703,43,Late evening,0,6,6,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,232,1,MTWTFSS,,d7aeea27bf8a,43,Midday,0,26,26,0,16.0,16.0,22.0,False
+delhi-dtc-20feb19,232,1,MTWTFSS,,d7aeea27bf8a,43,Morning peak,0,17,17,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,232,1,MTWTFSS,,d7aeea27bf8a,43,Evening peak,0,16,16,0,16.0,16.0,32.0,False
+delhi-dtc-20feb19,232,1,MTWTFSS,,d7aeea27bf8a,43,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,237,1,MTWTFSS,,78abdc6d97fe,45,Morning peak,0,12,12,0,18.0,36.0,44.0,False
+delhi-dtc-20feb19,237,1,MTWTFSS,,78abdc6d97fe,45,Evening peak,0,7,7,0,18.0,27.0,36.0,False
+delhi-dtc-20feb19,237,1,MTWTFSS,,78abdc6d97fe,45,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,237,1,MTWTFSS,,78abdc6d97fe,45,Midday,0,13,13,0,18.0,36.0,72.0,False
+delhi-dtc-20feb19,238,1,MTWTFSS,,e0f1d9aca3b6,16,Late evening,0,7,7,0,18.0,27.0,36.0,False
+delhi-dtc-20feb19,238,1,MTWTFSS,,e0f1d9aca3b6,16,Evening peak,0,4,4,0,36.0,36.0,36.0,False
+delhi-dtc-20feb19,239,1,MTWTFSS,,7b75591ee765,16,Morning peak,0,9,9,0,18.0,23.4,36.0,False
+delhi-dtc-20feb19,239,1,MTWTFSS,,7b75591ee765,16,Early morning,0,2,2,0,30.0,30.0,30.0,False
+delhi-dtc-20feb19,240,1,MTWTFSS,,16789bc80ac5,45,Midday,0,13,13,0,18.0,36.0,63.0,False
+delhi-dtc-20feb19,240,1,MTWTFSS,,16789bc80ac5,45,Morning peak,0,9,9,0,18.0,36.0,36.0,False
+delhi-dtc-20feb19,240,1,MTWTFSS,,16789bc80ac5,45,Evening peak,0,10,10,0,18.0,36.0,36.0,False
+delhi-dtc-20feb19,240,1,MTWTFSS,,16789bc80ac5,45,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,248,1,MTWTFSS,,a605a13790be,53,Midday,0,24,24,0,18.0,18.0,49.0,False
+delhi-dtc-20feb19,248,1,MTWTFSS,,a605a13790be,53,Evening peak,0,14,14,0,18.0,18.0,38.0,False
+delhi-dtc-20feb19,248,1,MTWTFSS,,a605a13790be,53,Morning peak,0,12,12,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,248,1,MTWTFSS,,a605a13790be,53,Late evening,0,6,6,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,249,1,MTWTFSS,,4d3721e1ae6c,54,Evening peak,0,11,11,0,18.0,18.0,18.0,False
+delhi-dtc-20feb19,249,1,MTWTFSS,,4d3721e1ae6c,54,Morning peak,0,19,19,0,18.0,18.0,22.0,False
+delhi-dtc-20feb19,249,1,MTWTFSS,,4d3721e1ae6c,54,Midday,0,26,26,0,14.0,18.0,36.0,False
+delhi-dtc-20feb19,252,1,MTWTFSS,,46bc036fb6e4,56,Midday,0,44,44,0,9.0,12.0,26.0,True
+delhi-dtc-20feb19,252,1,MTWTFSS,,46bc036fb6e4,56,Evening peak,0,13,12,1,9.0,24.0,24.0,False
+delhi-dtc-20feb19,252,1,MTWTFSS,,46bc036fb6e4,56,Morning peak,0,5,5,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,255,1,MTWTFSS,,4c0ce2dfc71d,59,Morning peak,0,24,24,0,9.0,12.0,12.0,True
+delhi-dtc-20feb19,255,1,MTWTFSS,,4c0ce2dfc71d,59,Midday,0,39,38,1,9.0,12.0,24.0,True
+delhi-dtc-20feb19,255,1,MTWTFSS,,4c0ce2dfc71d,59,Evening peak,0,26,26,0,6.0,24.0,24.0,False
+delhi-dtc-20feb19,19,1,MTWTFSS,,ee5ec753aaf3,28,Late evening,0,13,13,0,6.0,12.0,12.0,False
+delhi-dtc-20feb19,255,1,MTWTFSS,,4c0ce2dfc71d,59,Late evening,0,2,2,0,11.0,11.0,11.0,False
+delhi-dtc-20feb19,256,1,MTWTFSS,,d034f250f87e,52,Evening peak,0,3,3,0,34.5,45.3,48.0,False
+delhi-dtc-20feb19,256,1,MTWTFSS,,d034f250f87e,52,Midday,0,3,3,0,136.0,219.2,240.0,False
+delhi-dtc-20feb19,256,1,MTWTFSS,,d034f250f87e,52,Morning peak,0,2,2,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,257,1,MTWTFSS,,d4cec74612dc,39,Morning peak,0,8,8,0,29.0,34.0,37.0,False
+delhi-dtc-20feb19,257,1,MTWTFSS,,d4cec74612dc,39,Midday,0,10,10,0,26.0,53.20000000000001,106.0,False
+delhi-dtc-20feb19,257,1,MTWTFSS,,d4cec74612dc,39,Evening peak,0,4,4,0,56.0,69.6,73.0,False
+delhi-dtc-20feb19,258,1,MTWTFSS,,a425002a343c,39,Midday,0,11,11,0,29.0,36.59999999999998,78.0,False
+delhi-dtc-20feb19,258,1,MTWTFSS,,a425002a343c,39,Evening peak,0,4,4,0,53.0,88.2,97.0,False
+delhi-dtc-20feb19,258,1,MTWTFSS,,a425002a343c,39,Morning peak,0,5,5,0,28.0,34.1,35.0,False
+delhi-dtc-20feb19,258,1,MTWTFSS,,a425002a343c,39,Late evening,0,2,2,0,16.0,16.0,16.0,False
+delhi-dtc-20feb19,259,1,MTWTFSS,,7d08092247b1,52,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,259,1,MTWTFSS,,7d08092247b1,52,Evening peak,0,5,5,0,40.0,63.400000000000006,70.0,False
+delhi-dtc-20feb19,259,1,MTWTFSS,,7d08092247b1,52,Morning peak,0,2,2,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,264,1,MTWTFSS,,7908f0b5824d,60,Morning peak,0,18,18,0,12.0,14.0,14.0,False
+delhi-dtc-20feb19,265,1,MTWTFSS,,b10f6f563dad,77,Morning peak,0,8,8,0,24.0,30.8,32.0,False
+delhi-dtc-20feb19,266,1,MTWTFSS,,a24d68ecd0bd,70,Late evening,0,5,5,0,24.0,32.0,32.0,False
+delhi-dtc-20feb19,266,1,MTWTFSS,,a24d68ecd0bd,70,Evening peak,0,3,3,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,267,1,MTWTFSS,,90e30644c721,69,Morning peak,0,12,12,0,16.0,26.0,28.0,False
+delhi-dtc-20feb19,268,1,MTWTFSS,,9260718a02ab,66,Late evening,0,9,9,0,10.0,20.799999999999997,32.0,False
+delhi-dtc-20feb19,268,1,MTWTFSS,,9260718a02ab,66,Evening peak,0,3,3,0,32.5,32.9,33.0,False
+delhi-dtc-20feb19,269,1,MTWTFSS,,47c82c446ce7,69,Morning peak,0,26,26,0,5.0,10.0,13.0,True
+delhi-dtc-20feb19,270,1,MTWTFSS,,b7d196346d6f,15,Late evening,0,16,16,0,14.0,14.6,21.0,False
+delhi-dtc-20feb19,270,1,MTWTFSS,,b7d196346d6f,15,Evening peak,0,2,2,0,14.0,14.0,14.0,False
+delhi-dtc-20feb19,271,1,MTWTFSS,,b54715e78366,48,Midday,0,29,29,0,14.0,16.100000000000005,21.0,False
+delhi-dtc-20feb19,271,1,MTWTFSS,,b54715e78366,48,Evening peak,0,20,20,0,14.0,15.399999999999995,21.0,False
+delhi-dtc-20feb19,271,1,MTWTFSS,,b54715e78366,48,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,271,1,MTWTFSS,,b54715e78366,48,Morning peak,0,4,4,0,14.0,19.6,21.0,False
+delhi-dtc-20feb19,272,1,MTWTFSS,,60849701bb02,47,Midday,0,28,28,0,14.0,21.0,21.0,False
+delhi-dtc-20feb19,272,1,MTWTFSS,,60849701bb02,47,Evening peak,0,19,19,0,14.0,16.100000000000005,21.0,False
+delhi-dtc-20feb19,272,1,MTWTFSS,,60849701bb02,47,Morning peak,0,15,15,0,14.0,18.900000000000006,21.0,False
+delhi-dtc-20feb19,272,1,MTWTFSS,,60849701bb02,47,Late evening,0,10,10,0,14.0,14.0,14.0,False
+delhi-dtc-20feb19,276,1,MTWTFSS,,1cb33a8fc788,44,Evening peak,0,7,7,0,24.0,27.0,30.0,False
+delhi-dtc-20feb19,276,1,MTWTFSS,,1cb33a8fc788,44,Morning peak,0,7,7,0,24.0,39.0,48.0,False
+delhi-dtc-20feb19,276,1,MTWTFSS,,1cb33a8fc788,44,Midday,0,13,13,0,24.0,48.0,48.0,False
+delhi-dtc-20feb19,10,1,MTWTFSS,,54ad98e384a6,44,Late evening,0,12,12,0,6.0,12.0,12.0,False
+delhi-dtc-20feb19,11,1,MTWTFSS,,94c0087cfa7e,46,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,277,1,MTWTFSS,,f52765b1fdf1,45,Midday,0,23,23,0,12.0,12.0,18.0,True
+delhi-dtc-20feb19,278,1,MTWTFSS,,66fd4a62ea8e,47,Midday,0,22,22,0,12.0,12.0,13.0,True
+delhi-dtc-20feb19,278,1,MTWTFSS,,66fd4a62ea8e,47,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,279,1,MTWTFSS,,b740478e2486,49,Evening peak,0,26,26,0,10.0,13.000000000000007,15.0,True
+delhi-dtc-20feb19,279,1,MTWTFSS,,b740478e2486,49,Midday,0,38,38,0,10.0,15.0,17.0,True
+delhi-dtc-20feb19,279,1,MTWTFSS,,b740478e2486,49,Morning peak,0,7,7,0,10.0,12.5,15.0,False
+delhi-dtc-20feb19,279,1,MTWTFSS,,b740478e2486,49,Late evening,0,6,6,0,5.0,13.0,15.0,False
+delhi-dtc-20feb19,280,1,MTWTFSS,,f162dc96849e,53,Evening peak,0,26,26,0,10.0,10.0,15.0,True
+delhi-dtc-20feb19,280,1,MTWTFSS,,f162dc96849e,53,Morning peak,0,22,22,0,10.0,10.0,15.0,True
+delhi-dtc-20feb19,280,1,MTWTFSS,,f162dc96849e,53,Midday,0,38,38,0,10.0,15.0,15.0,True
+delhi-dtc-20feb19,280,1,MTWTFSS,,f162dc96849e,53,Late evening,0,17,17,0,10.0,12.5,15.0,False
+delhi-dtc-20feb19,281,1,MTWTFSS,,48ed9353bad8,47,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,282,1,MTWTFSS,,d1b9a2add998,27,Late evening,0,26,26,0,10.0,13.000000000000007,15.0,True
+delhi-dtc-20feb19,288,1,MTWTFSS,,a5ffcc1a86ec,33,Morning peak,0,9,9,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,289,1,MTWTFSS,,91c62ddd71e2,32,Late evening,0,8,8,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,289,1,MTWTFSS,,91c62ddd71e2,32,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,290,1,MTWTFSS,,ed1a0f7a8469,35,Morning peak,0,10,10,0,18.0,20.8,24.0,False
+delhi-dtc-20feb19,291,1,MTWTFSS,,8e2803591915,34,Late evening,0,10,10,0,18.0,24.0,24.0,False
+delhi-dtc-20feb19,294,1,MTWTFSS,,83d7d79162d2,36,Evening peak,0,3,3,0,58.5,84.5,91.0,False
+delhi-dtc-20feb19,294,1,MTWTFSS,,83d7d79162d2,36,Midday,0,6,6,0,46.0,73.60000000000001,92.0,False
+delhi-dtc-20feb19,294,1,MTWTFSS,,83d7d79162d2,36,Morning peak,0,6,6,0,46.0,46.0,46.0,False
+delhi-dtc-20feb19,297,1,MTWTFSS,,a6eb47933454,35,Evening peak,0,3,3,0,58.5,82.9,89.0,False
+delhi-dtc-20feb19,297,1,MTWTFSS,,a6eb47933454,35,Midday,0,7,7,0,46.0,51.0,56.0,False
+delhi-dtc-20feb19,297,1,MTWTFSS,,a6eb47933454,35,Morning peak,0,4,4,0,46.0,46.0,46.0,False
+delhi-dtc-20feb19,297,1,MTWTFSS,,a6eb47933454,35,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,302,1,MTWTFSS,,fc274593c7a0,39,Morning peak,0,9,9,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,302,1,MTWTFSS,,fc274593c7a0,39,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,303,1,MTWTFSS,,5decdb91946b,41,Late evening,0,9,9,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,303,1,MTWTFSS,,5decdb91946b,41,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,304,1,MTWTFSS,,9516272e0ec5,40,Morning peak,0,12,11,1,18.0,24.0,24.0,False
+delhi-dtc-20feb19,304,1,MTWTFSS,,9516272e0ec5,40,Early morning,0,1,1,0,,,,False
+delhi-dtc-20feb19,305,1,MTWTFSS,,3e6ced132c90,40,Late evening,0,11,11,0,18.0,24.0,24.0,False
+delhi-dtc-20feb19,305,1,MTWTFSS,,3e6ced132c90,40,Evening peak,0,2,2,0,12.0,12.0,12.0,False
+delhi-dtc-20feb19,306,1,MTWTFSS,,d2e71ca336ac,49,Midday,0,12,12,0,32.0,32.0,48.0,False
+delhi-dtc-20feb19,306,1,MTWTFSS,,d2e71ca336ac,49,Evening peak,0,9,9,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,306,1,MTWTFSS,,d2e71ca336ac,49,Morning peak,0,2,2,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,306,1,MTWTFSS,,d2e71ca336ac,49,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,307,1,MTWTFSS,,774197fa4368,43,Morning peak,0,7,7,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,307,1,MTWTFSS,,774197fa4368,43,Midday,0,12,12,0,32.0,32.0,48.0,False
+delhi-dtc-20feb19,307,1,MTWTFSS,,774197fa4368,43,Evening peak,0,5,5,0,24.0,32.0,32.0,False
+delhi-dtc-20feb19,308,1,MTWTFSS,,20df808f95c4,48,Evening peak,0,14,14,0,16.0,32.0,32.0,False
+delhi-dtc-20feb19,308,1,MTWTFSS,,20df808f95c4,48,Midday,0,19,19,0,19.0,32.0,48.0,False
+delhi-dtc-20feb19,308,1,MTWTFSS,,20df808f95c4,48,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,308,1,MTWTFSS,,20df808f95c4,48,Morning peak,0,2,2,0,32.0,32.0,32.0,False
+delhi-dtc-20feb19,309,1,MTWTFSS,,6030653d8165,45,Morning peak,0,9,9,0,26.0,32.0,32.0,False
+delhi-dtc-20feb19,309,1,MTWTFSS,,6030653d8165,45,Midday,0,18,18,0,24.0,32.0,48.0,False
+delhi-dtc-20feb19,309,1,MTWTFSS,,6030653d8165,45,Evening peak,0,9,9,0,8.0,25.2,28.0,False
+delhi-dtc-20feb19,311,1,MTWTFSS,,444cfb270a07,71,Midday,0,10,10,0,20.0,43.60000000000002,138.0,False
+delhi-dtc-20feb19,311,1,MTWTFSS,,444cfb270a07,71,Evening peak,0,5,5,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,311,1,MTWTFSS,,444cfb270a07,71,Morning peak,0,5,5,0,20.0,20.0,20.0,False
+delhi-dtc-20feb19,312,1,MTWTFSS,,196449b11544,16,Morning peak,0,2,2,0,17.0,17.0,17.0,False
+delhi-dtc-20feb19,313,1,MTWTFSS,,dd468349d9a8,13,Morning peak,0,2,2,0,17.0,17.0,17.0,False
+delhi-dtc-20feb19,316,1,MTWTFSS,,08bb8fe9610f,41,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,316,1,MTWTFSS,,08bb8fe9610f,41,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,317,1,MTWTFSS,,70a607c29a69,42,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,317,1,MTWTFSS,,70a607c29a69,42,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,324,1,MTWTFSS,,b76ec66abd5f,30,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,324,1,MTWTFSS,,b76ec66abd5f,30,Midday,0,1,1,0,,,,False
+delhi-dtc-20feb19,324,1,MTWTFSS,,b76ec66abd5f,30,Late evening,0,1,1,0,,,,False
+delhi-dtc-20feb19,326,1,MTWTFSS,,742149f8af0d,31,Morning peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,326,1,MTWTFSS,,742149f8af0d,31,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,327,1,MTWTFSS,,a07cdd8df33a,39,Midday,0,31,31,0,9.0,21.200000000000003,30.0,False
+delhi-dtc-20feb19,327,1,MTWTFSS,,a07cdd8df33a,39,Evening peak,0,22,22,0,9.0,20.0,30.0,False
+delhi-dtc-20feb19,327,1,MTWTFSS,,a07cdd8df33a,39,Morning peak,0,25,25,0,10.5,15.0,24.0,True
+delhi-dtc-20feb19,327,1,MTWTFSS,,a07cdd8df33a,39,Late evening,0,2,2,0,36.0,36.0,36.0,False
+delhi-dtc-20feb19,26,1,MTWTFSS,,ec755a6faaf6,43,Midday,0,33,33,0,10.0,20.0,28.0,False
+delhi-dtc-20feb19,330,1,MTWTFSS,,c8c277c20483,38,Evening peak,0,22,22,0,9.0,18.0,27.0,False
+delhi-dtc-20feb19,330,1,MTWTFSS,,c8c277c20483,38,Midday,0,29,29,0,10.5,21.0,30.0,False
+delhi-dtc-20feb19,330,1,MTWTFSS,,c8c277c20483,38,Morning peak,0,18,18,0,9.0,19.200000000000003,24.0,False
+delhi-dtc-20feb19,26,1,MTWTFSS,,ec755a6faaf6,43,Evening peak,0,25,23,2,7.0,20.0,23.0,False
+delhi-dtc-20feb19,330,1,MTWTFSS,,c8c277c20483,38,Late evening,0,13,13,0,7.5,19.8,36.0,False
+delhi-dtc-20feb19,331,1,MTWTFSS,,3140aca07709,42,Midday,0,31,31,0,9.0,19.400000000000006,33.0,False
+delhi-dtc-20feb19,331,1,MTWTFSS,,3140aca07709,42,Evening peak,0,20,20,0,9.0,16.199999999999996,33.0,False
+delhi-dtc-20feb19,331,1,MTWTFSS,,3140aca07709,42,Morning peak,0,26,26,0,9.0,19.800000000000004,33.0,False
+delhi-dtc-20feb19,26,1,MTWTFSS,,ec755a6faaf6,43,Morning peak,0,24,24,0,10.0,20.0,20.0,False
+delhi-dtc-20feb19,331,1,MTWTFSS,,3140aca07709,42,Late evening,0,3,3,0,19.5,32.7,36.0,False
+delhi-dtc-20feb19,332,1,MTWTFSS,,01c099da8cc8,42,Evening peak,0,21,21,0,9.0,18.300000000000004,30.0,False
+delhi-dtc-20feb19,332,1,MTWTFSS,,01c099da8cc8,42,Midday,0,29,29,0,10.5,19.800000000000004,33.0,False
+delhi-dtc-20feb19,332,1,MTWTFSS,,01c099da8cc8,42,Morning peak,0,17,17,0,12.0,18.0,24.0,False
+delhi-dtc-20feb19,332,1,MTWTFSS,,01c099da8cc8,42,Late evening,0,13,13,0,6.0,20.400000000000002,36.0,False
+delhi-dtc-20feb19,26,1,MTWTFSS,,ec755a6faaf6,43,Late evening,0,2,2,0,15.0,15.0,15.0,False
+delhi-dtc-20feb19,370,1,MTWTFSS,,0252b4e20dae,42,Evening peak,0,1,1,0,,,,False
+delhi-dtc-20feb19,370,1,MTWTFSS,,0252b4e20dae,42,Midday,0,1,1,0,,,,False
