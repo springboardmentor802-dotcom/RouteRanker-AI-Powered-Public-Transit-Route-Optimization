@@ -1,0 +1,9 @@
+metric,baseline_value
+total_routes,4434.0
+total_scheduled_trips,57836.0
+total_stop_events,1540686.0
+average_trips_per_route,13.04
+average_active_hours,7.17
+high_activity_routes,93.0
+medium_activity_routes,1081.0
+low_activity_routes,3260.0

@@ -1,0 +1,4 @@
+predicted_cluster,trip_count,total_stop_events,peak_hourly_events,average_hourly_events,active_hours,route_count
+0,30.42,751.7,84.56,47.07,15.02,194
+1,172.31,5868.12,489.19,309.11,19.0,26
+2,2.88,76.65,23.96,15.69,4.4,667

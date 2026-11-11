@@ -1,5 +1,6 @@
 
 import pandas as pd
+from sklearn.metrics import silhouette_score
 from pathlib import Path
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
@@ -14,6 +15,36 @@ REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Load route data
 route_df = pd.read_csv(DATA_DIR / "route_profile.csv")
+# Select features
+features = route_df[["trip_count", "route_type"]]
+
+# Scale features
+scaler = StandardScaler()
+scaled_features = scaler.fit_transform(features)
+
+# Train K-Means model
+model = KMeans(n_clusters=3, random_state=42, n_init=10)
+
+# Assign clusters
+route_df["cluster"] = model.fit_predict(scaled_features)
+
+# Evaluate K-Means model
+score = silhouette_score(scaled_features, route_df["cluster"])
+
+print("\nModel Evaluation:")
+print("Silhouette Score:", round(score, 4))
+print("Inertia:", round(model.inertia_, 2))
+
+# Cluster analysis
+cluster_summary = route_df.groupby("cluster")["trip_count"].agg(
+    ["count", "mean", "median", "min", "max"]
+)
+
+print("\nCluster Summary:")
+print(cluster_summary)
+
+# Save cluster summary
+cluster_summary.to_csv(REPORT_DIR / "cluster_summary.csv")
 
 # Select features for clustering
 features = route_df[["trip_count", "route_type"]].copy()

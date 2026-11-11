@@ -11,6 +11,56 @@ DATA_DIR = PROJECT_DIR / "data" / "processed"
 route_df = pd.read_csv(DATA_DIR / "route_profile.csv")
 hourly_df = pd.read_csv(DATA_DIR / "hourly_route_profile.csv")
 
+# Load GTFS datasets for geographical heatmap
+stops_df = pd.read_csv(DATA_DIR / "stops.txt", dtype={"stop_id": str})
+stop_times_df = pd.read_csv(DATA_DIR / "stop_times.txt", dtype={"stop_id": str, "trip_id": str})
+trips_df = pd.read_csv(DATA_DIR / "trips.txt", dtype={"trip_id": str})
+
+# Connect stop times with routes
+route_stops = stop_times_df.merge(
+    trips_df[["trip_id", "route_id"]],
+    on="trip_id",
+    how="left"
+)
+
+# Connect route stops with geographical coordinates
+route_stops = route_stops.merge(
+    stops_df[["stop_id", "stop_lat", "stop_lon"]],
+    on="stop_id",
+    how="left"
+)
+
+# Remove records without valid coordinates
+route_stops["stop_lat"] = pd.to_numeric(route_stops["stop_lat"], errors="coerce")
+route_stops["stop_lon"] = pd.to_numeric(route_stops["stop_lon"], errors="coerce")
+
+valid_stops = route_stops.dropna(subset=["stop_lat", "stop_lon"])
+
+print("Total scheduled stop events:", len(route_stops))
+print("Events with valid coordinates:", len(valid_stops))
+print("Events without coordinates:", len(route_stops) - len(valid_stops))
+
+# Create geographical stop-event density heatmap
+plt.figure(figsize=(10, 8))
+
+plt.hexbin(
+    valid_stops["stop_lon"],
+    valid_stops["stop_lat"],
+    gridsize=40,
+    mincnt=1
+)
+
+plt.colorbar(label="Scheduled Stop Events")
+plt.title("Bengaluru Route Activity Density Heatmap")
+plt.xlabel("Longitude")
+plt.ylabel("Latitude")
+plt.tight_layout()
+
+plt.savefig(PROJECT_DIR / "reports" / "route_density_heatmap.png")
+plt.show()
+
+print("Route density heatmap saved successfully!")
+
 # 1. Basic information
 print("Route Profile Shape:", route_df.shape)
 print("Hourly Profile Shape:", hourly_df.shape)

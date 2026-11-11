@@ -1,0 +1,19 @@
+route_long_name,route_short_name,agency_id,route_type,route_id,trip_count,found_in_trips_file
+Attibele Bus Stand ⇔ Hebbala Bridge,V-500DH,1,3,2216,0,False
+BTL College ⇔ Vijayanagara Bus Station,V-600K,1,3,2226,0,False
+Central Silk Board ⇔ Central Silk Board,V-DIVYA DHARSHANA-5,1,3,8525,0,False
+Channammanakere Achukattu ⇔ Kempegowda Bus Station,V-45G,1,3,6514,0,False
+Depot-13 Kathriguppe ⇔ Kadugodi Bus Station,V-500CA	   KDG-D13G,1,3,6091,0,False
+Electronic City Wipro Main Gate ⇔ Basaveshwaranagara New Bus Stand,EXP NICE-6E,1,3,8110,0,False
+Electronic City Wipro Main Gate ⇔ Brigade Road,V-G-3,1,3,6471,0,False
+Electronic City Wipro Main Gate ⇔ Kempegowda Bus Station,V-360B KBS-ELCW,1,3,9551,0,False
+Hebbala Bridge ⇔ Banashankari Bus Station,V-501A,1,3,6013,0,False
+Hosakote Bus Stand (Old) ⇔ Banashankari Bus Station,V-500CK BSK-HSK,1,3,7129,0,False
+ITPL ⇔ Vijayanagara,V-500K,1,3,2102,0,False
+Kadugodi Bus Station ⇔ Kempegowda Bus Station,V-333E,1,3,2248,0,False
+Kadugodi Bus Station ⇔ Mysore Road Bus Station,V-500KS,1,3,2205,0,False
+Kamakya Talkies ⇔ Shivajinagara Bus Station,V-13 SBS-D13G,1,3,2185,0,False
+Kempegowda Bus Station ⇔ Kempegowda Bus Station,V-DIVYA DARSHANA-2,1,3,8431,0,False
+Kempegowda Bus Station ⇔ Kempegowda Bus Station,V-DIVYA DHARSHANA-5A,1,3,8798,0,False
+Kempegowda International Airport ⇔ White Field Bus Station (Vydehi Hospital),KIA-6W,1,3,1700,0,False
+White Field Bus Station (Vydehi Hospital) ⇔ White Field Bus Station (Vydehi Hospital),V-DIVYA DHARSHANA-1D,1,3,8522,0,False
