@@ -1,0 +1,86 @@
+================================================================================
+ROUTERANKER: WEEK 3 EXPLORATORY DATA ANALYSIS (EDA) EXECUTIVE SUMMARY
+Project: RouteRanker – AI-Powered Public Transit Route Optimization
+Dataset: Hyderabad TGSRTC GTFS Dataset (Open Data Telangana)
+================================================================================
+
+1. DATASET SCALE AND INVENTORY
+--------------------------------------------------------------------------------
+- Total Cataloged Routes:      1,031
+- Total Scheduled Trips:       44,892
+- Total Physical Bus Stops:    5,028
+- Total Scheduled Stop Events: 1,132,807
+- Calendar Active Days:        Monday-Sunday (All 7 Days Active)
+- Trips Per Route:             Mean = 43.54 | Median = 8.0 | Max = 2087
+- Stops Per Trip:              Mean = 25.23 | Median = 25.0 | Max = 87
+- Stops Per Route:             Mean = 63.86 | Median = 55.0 | Max = 795
+
+2. HIGH-SERVICE-ACTIVITY TIME WINDOWS (HOURLY DEPARTURES)
+--------------------------------------------------------------------------------
+- Busiest Operating Hour:      07:00 with 3,183 scheduled departures
+- Morning Peak Period:         07:00–10:59 (Total Scheduled Trips: 11,470)
+- Evening Peak Period:         16:00–19:59 (Total Scheduled Trips: 11,131)
+- Combined Peak Volume:        22,601 trips (50.35%) across 8 peak hours
+- Non-Peak Volume:             22,291 trips (49.65%) across 16 off-peak hours
+- Peak Service Intensity:      2825.1 trips/hour
+- Non-Peak Intensity:          1393.2 trips/hour
+- Service Intensity Ratio:     2.03x higher during peak windows
+
+3. ROUTE USAGE AND SERVICE PATTERNS
+--------------------------------------------------------------------------------
+- Top 5 Highest-Frequency Routes:
+route_id route_long_name  total_trips  unique_stops
+     219             219         2087           795
+     300             300         1314           496
+     10H             10H         1161           270
+      8A              8A          783           121
+    299X            299X          771           133
+
+- Bottom 5 Lowest-Frequency Routes:
+   route_id route_long_name  total_trips  unique_stops
+        93L             93L            1             6
+     92U/5K          92U/5K            1            22
+92A/49M/250     92A/49M/250            1            46
+   92A/251V        92A/251V            1            36
+     211DMC          211DMC            1            29
+
+- Service Tier Quartiles:
+  * High Scheduled Service (>= 32 trips): 259 routes
+  * Medium Scheduled Service (2–32 trips): 503 routes
+  * Low Scheduled Service (<= 2 trips): 269 routes
+
+4. ROUTE OVERLAP AND JACCARD SIMILARITY FINDINGS
+--------------------------------------------------------------------------------
+- Analyzed Overlapping Route Pairs: 89,724 pairs sharing >= 1 stop
+- Highly Overlapping Pairs:         19,402 pairs (Jaccard >= 0.40 or Shared Stops >= 15)
+- Mean Jaccard Similarity:          0.0627
+- Max Jaccard Similarity:           1.0000
+- Top 5 Overlapping Route Pairs:
+route_name_a route_name_b  shared_stops_count  jaccard_similarity  max_containment_pct
+       72B/J          72J                  42              1.0000               100.00
+          AA           AM                  21              1.0000               100.00
+          2V          83V                   8              1.0000               100.00
+        116G    116G/220K                  74              0.9737                98.67
+      203A/R         203W                  73              0.9605                98.65
+
+* CRITICAL INTERPRETATION NOTE:
+Route overlap indicates common corridor utilization. High overlap does not imply
+inefficiency; arterial corridors naturally host multiple branching or express lines.
+
+5. POTENTIALLY UNDERUTILIZED ROUTE CANDIDATES
+--------------------------------------------------------------------------------
+- Identified Candidate Routes:     100 routes
+- Selection Criteria:              Total Trips <= 2, Unique Stops <= 25, Directional Imbalance
+- Top 5 Candidate Routes:
+route_id route_long_name  total_trips  unique_stops  underutilization_score
+      94              94            2             2                  0.9988
+  100G/L          100G/L            1             5                  0.9979
+     5MD             5MD            1             5                  0.9979
+     49R             49R            1             6                  0.9975
+    19VM            19VM            1             6                  0.9975
+
+* CRITICAL DATASET LIMITATION:
+These rankings reflect low scheduled service provision in the GTFS timetable.
+GTFS data contains no passenger ticket or real-time occupancy counts.
+Low service frequency must NOT be conflated with low passenger demand.
+================================================================================

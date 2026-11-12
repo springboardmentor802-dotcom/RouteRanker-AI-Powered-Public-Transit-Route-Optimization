@@ -3,7 +3,6 @@
 **Project:** RouteRanker – AI-Powered Public Transit Route Optimization (Infosys Springboard)  
 **Dataset:** Hyderabad TGSRTC General Transit Feed Specification (GTFS)  
 **Data Source:** Open Data Telangana (Official Transit Feed)  
-**Generated On:** 2026-10-28 21:45:23  
 
 ---
 

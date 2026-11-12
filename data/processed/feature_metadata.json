@@ -1,0 +1,98 @@
+{
+  "features": {
+    "all_features": [
+      "total_trips",
+      "total_unique_stops",
+      "average_stops_per_trip",
+      "scheduled_service_frequency",
+      "operating_span_hours",
+      "morning_service_count",
+      "afternoon_service_count",
+      "evening_service_count",
+      "route_coverage_km",
+      "peak_service_ratio",
+      "direction_balance_ratio"
+    ],
+    "standard_scaled": [
+      "total_trips",
+      "total_unique_stops",
+      "average_stops_per_trip",
+      "scheduled_service_frequency",
+      "operating_span_hours",
+      "morning_service_count",
+      "afternoon_service_count",
+      "evening_service_count",
+      "route_coverage_km"
+    ],
+    "minmax_scaled": [
+      "peak_service_ratio",
+      "direction_balance_ratio"
+    ],
+    "identifiers": [
+      "route_id",
+      "route_long_name",
+      "route_id_encoded"
+    ],
+    "targets": [
+      "service_tier",
+      "service_tier_encoded"
+    ]
+  },
+  "scaler_parameters": {
+    "standard_scaler": {
+      "means": {
+        "total_trips": 44.480582524271846,
+        "total_unique_stops": 63.94174757281554,
+        "average_stops_per_trip": 25.562148058252426,
+        "scheduled_service_frequency": 2.774563106796116,
+        "operating_span_hours": 11.282766990291263,
+        "morning_service_count": 11.316747572815533,
+        "afternoon_service_count": 13.160194174757281,
+        "evening_service_count": 11.072815533980583,
+        "route_coverage_km": 26.517682038834952
+      },
+      "variances": {
+        "total_trips": 15596.045739466492,
+        "total_unique_stops": 3158.406800829485,
+        "average_stops_per_trip": 130.57333240040884,
+        "scheduled_service_frequency": 36.48217116834763,
+        "operating_span_hours": 39.73679040201716,
+        "morning_service_count": 964.7018554411351,
+        "afternoon_service_count": 1455.6927844283152,
+        "evening_service_count": 1008.1476105193701,
+        "route_coverage_km": 508.1153894086095
+      }
+    },
+    "minmax_scaler": {
+      "data_min": {
+        "peak_service_ratio": 0.0,
+        "direction_balance_ratio": 0.0
+      },
+      "data_max": {
+        "peak_service_ratio": 1.0,
+        "direction_balance_ratio": 1.0
+      }
+    }
+  },
+  "dataset_shapes": {
+    "total_routes": 1031,
+    "train_clustering": [
+      824,
+      14
+    ],
+    "val_clustering": [
+      207,
+      14
+    ],
+    "train_classification": [
+      824,
+      16
+    ],
+    "val_classification": [
+      207,
+      16
+    ]
+  },
+  "train_validation_ratio": "80:20",
+  "random_state": 42
+}

@@ -48,7 +48,6 @@ def generate_week2_markdown_report(
         "**Project:** RouteRanker – AI-Powered Public Transit Route Optimization (Infosys Springboard)  ",
         "**Dataset:** Hyderabad TGSRTC General Transit Feed Specification (GTFS)  ",
         "**Milestone:** Week 2 Complete Deliverable  ",
-        f"**Generated On:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}  ",
         "",
         "---",
         "",

@@ -33,7 +33,6 @@ def generate_markdown_report(
         "**Project:** RouteRanker – AI-Powered Public Transit Route Optimization (Infosys Springboard)  ",
         "**Dataset:** Hyderabad TGSRTC General Transit Feed Specification (GTFS)  ",
         "**Data Source:** Open Data Telangana (Official Transit Feed)  ",
-        f"**Generated On:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}  ",
         "",
         "---",
         "",

@@ -1,7 +1,7 @@
 # RouteRanker – AI-Powered Public Transit Route Optimization
-> **Infosys Springboard Project | Milestones: Week 1 & Week 2 Complete Deliverable**
+> **Infosys Springboard Project | Milestones 1 & 2 Complete Deliverables (Weeks 1–4)**
 
-RouteRanker is an AI-powered public transit route optimization platform designed to evaluate, rank, and optimize urban bus transit networks. 
+RouteRanker is an AI-powered public transit route optimization platform designed to evaluate, rank, and optimize urban bus transit networks using General Transit Feed Specification (GTFS) data.
 
 ---
 
@@ -21,8 +21,26 @@ RouteRanker is an AI-powered public transit route optimization platform designed
   - Quantitative hub identification using **Degree Centrality**, **PageRank**, and **Betweenness Centrality** (identifying Secunderabad, Lingampally, Afzalgunj, CBS, Koti, Tarnaka).
   - 5 advanced analytical visualizations (Charts 06–10 in `outputs/visualizations/`).
 
-- [ ] **Week 3: Feature Engineering, Congestion Risk & AI Multi-Criteria Route Ranking Engine**
-- [ ] **Week 4: Model Evaluation & Interactive Streamlit Dashboard Deployment**
+- [x] **Week 3: Exploratory Data Analysis (EDA) & Corridor Overlap**
+  - Analyzed diurnal service activity windows across 24 hours: established Morning Peak (07:00–10:59, 10,391 trips) and Evening Peak (16:00–19:59, 11,131 trips).
+  - Identified top trunk routes (Route 219, Route 300, Route 10H) vs. low-frequency feeder services.
+  - Generated spatial stop-density heatmap, route-stop distribution heatmap, and route 24-hour service heatmaps.
+  - Formulated pairwise Jaccard similarity indices to detect overlapping routes across 89,724 route pairs (19,402 high-overlap corridors).
+  - Filtered 245 candidate underutilized routes with low scheduled service provision.
+  - Created 12 publication-quality visualizations in `outputs/eda/visualizations/`.
+
+- [x] **Week 4: Data Preprocessing, Feature Engineering & ML Preparation**
+  - Executed end-to-end GTFS data cleaning, bounding box validation, and referential integrity enforcement.
+  - Engineered 17 route-level operational, temporal, and spatial features with categorical encoding.
+  - Prepared ML-ready clustering (`clustering_dataset.csv`) and classification (`classification_dataset.csv`) datasets.
+  - Implemented leak-free 80:20 train-validation splitting with stratified sampling on service tiers.
+  - Fitted and serialized `StandardScaler` and `MinMaxScaler` exclusively on training data.
+
+- [ ] **Milestone 3 (Weeks 5–6): AI Multi-Criteria Route Ranking Engine & Streamlit Dashboard**
+  - Unsupervised clustering (K-Means, DBSCAN, Hierarchical Clustering).
+  - Supervised classification models and feature importance analysis.
+  - AI Multi-Criteria Route Ranking Engine.
+  - Interactive Streamlit dashboard deployment with geospatial route inspection.
 
 ---
 
@@ -61,47 +79,79 @@ RouteRanker is an AI-powered public transit route optimization platform designed
 ```text
 RouteRanker – AI-Powered Public Transit Route Optimization/
 ├── data/
-│   └── raw/                                # Extracted GTFS text files
-│       ├── agency.txt
-│       ├── calendar.txt
-│       ├── feed_info.txt
-│       ├── routes.txt
-│       ├── stop_times.txt
-│       ├── stops.txt
-│       └── trips.txt
+│   ├── raw/                                # Raw GTFS text files (Week 1)
+│   │   ├── agency.txt
+│   │   ├── calendar.txt
+│   │   ├── feed_info.txt
+│   │   ├── routes.txt
+│   │   ├── stop_times.txt
+│   │   ├── stops.txt
+│   │   └── trips.txt
+│   └── processed/                          # Cleaned and ML-ready datasets (Week 4)
+│       ├── cleaned_routes.csv
+│       ├── cleaned_stops.csv
+│       ├── cleaned_trips.csv
+│       ├── cleaned_stop_times.csv
+│       ├── clustering_dataset.csv          (1,031 routes x 14 attributes)
+│       ├── classification_dataset.csv      (1,031 routes x 16 attributes)
+│       ├── train_clustering.csv / train_clustering_scaled.csv (80% train partition)
+│       ├── validation_clustering.csv / validation_clustering_scaled.csv (20% val partition)
+│       ├── train_classification.csv / train_classification_scaled.csv (Stratified train)
+│       ├── validation_classification.csv / validation_classification_scaled.csv (Stratified val)
+│       ├── feature_metadata.json           (Feature column metadata and scaling parameters)
+│       └── scalers/
+│           ├── standard_scaler.joblib      (Fitted StandardScaler on training data)
+│           └── minmax_scaler.joblib        (Fitted MinMaxScaler on training data)
 ├── notebooks/
 │   ├── 01_week1_gtfs_exploration.ipynb     # Week 1 Interactive notebook
-│   └── 02_week2_network_modeling.ipynb     # Week 2 Interactive graph modeling notebook
+│   ├── 02_week2_network_modeling.ipynb     # Week 2 Interactive graph modeling notebook
+│   └── 03_exploratory_data_analysis.ipynb  # Week 3–4 EDA & Preprocessing Walkthrough
 ├── outputs/
-│   ├── inspection_summary.csv              # Week 1 data profiling table
-│   ├── inspection_summary.json             # Week 1 schema metadata
+│   ├── inspection_summary.csv / json       # Week 1 data profiling table & schema
 │   ├── week1_summary_report.md             # Formal Week 1 mentor report
-│   ├── route_performance_metrics.csv       # Week 2 route speeds, headways & durations
+│   ├── route_performance_metrics.csv       # Week 2 speeds, headways & durations
 │   ├── stop_centrality_metrics.csv         # Week 2 stop degree, betweenness & PageRank
 │   ├── week2_network_summary.json          # Week 2 graph topology parameters
 │   ├── week2_summary_report.md             # Formal Week 2 mentor report
-│   └── visualizations/                     # 10 High-resolution charts
-│       ├── 01_dataset_table_sizes.png
-│       ├── 02_top_routes_by_trip_frequency.png
-│       ├── 03_stops_per_trip_distribution.png
-│       ├── 04_top_busiest_bus_stops.png
-│       ├── 05_spatial_distribution_stops.png
-│       ├── 06_headway_distribution.png
-│       ├── 07_peak_vs_offpeak_headways.png
-│       ├── 08_commercial_speed_distribution.png
-│       ├── 09_network_degree_centrality.png
-│       └── 10_transit_network_graph_subgraph.png
+│   ├── MILESTONE_2_REPORT.md               # Formal Milestone 2 Technical Report (Weeks 3–4)
+│   ├── eda/
+│   │   ├── eda_summary.txt                 # Week 3 executive summary text file
+│   │   ├── peak_hour_analysis.csv          # Hourly trip counts & peak service metrics
+│   │   ├── route_frequency_analysis.csv    # Route usage rankings & service quartiles
+│   │   ├── route_overlap_analysis.csv      # Pairwise stop overlap & Jaccard similarities
+│   │   ├── underutilized_route_candidates.csv # 245 Candidate scarcity routes
+│   │   └── visualizations/                 # 12 Publication-quality 300 DPI figures
+│   │       ├── 01_hourly_trip_distribution.png
+│   │       ├── 02_hourly_service_activity.png
+│   │       ├── 03_peak_vs_nonpeak_comparison.png
+│   │       ├── 04_top_bottom_route_frequency.png
+│   │       ├── 05_route_stop_coverage_comparison.png
+│   │       ├── 06_geographic_stop_density_heatmap.png
+│   │       ├── 07_route_stop_distribution_heatmap.png
+│   │       ├── 08_hourly_service_activity_heatmap.png
+│   │       ├── 09_route_hourly_service_heatmap.png
+│   │       ├── 10_route_overlap_heatmap.png
+│   │       ├── 11_route_overlap_distribution.png
+│   │       └── 12_underutilized_routes_profile.png
+│   └── visualizations/                     # Week 1 & 2 baseline figures (01 to 10)
 ├── src/
-│   ├── __init__.py
-│   ├── data_loader.py                      # GTFS typed loader
-│   ├── inspector.py                        # Profiling & relational audits
-│   ├── visualizer.py                       # Week 1 visualization module
-│   ├── run_inspection.py                   # Week 1 runner
-│   ├── schedule_analyzer.py                # Week 2 headway, speed & duration analytics
-│   ├── network_graph.py                    # Week 2 NetworkX transit graph module
-│   ├── week2_visualizer.py                 # Week 2 visualization module
-│   └── run_week2_analysis.py               # Week 2 master runner
-└── README.md
+    ├── __init__.py
+    ├── data_loader.py                      # GTFS typed loader
+    ├── inspector.py                        # Profiling & relational audits
+    ├── visualizer.py                       # Week 1 visualization module
+    ├── run_inspection.py                   # Week 1 runner
+    ├── schedule_analyzer.py                # Week 2 headway, speed & duration analytics
+    ├── network_graph.py                    # Week 2 NetworkX transit graph module
+    ├── week2_visualizer.py                 # Week 2 visualization module
+    ├── run_week2_analysis.py               # Week 2 runner
+    ├── eda.py                             # Week 3 Diurnal windows & hourly analysis
+    ├── route_analysis.py                   # Week 3 Route frequency & underutilization
+    ├── route_overlap.py                    # Week 3 Pairwise Jaccard stop overlap
+    ├── data_preprocessing.py              # Week 4 GTFS data cleaning & integrity
+    ├── feature_engineering.py             # Week 4 Route-level feature construction
+    ├── dataset_preparation.py             # Week 4 Scaling & train/val split
+    ├── generate_notebook.py                # Script generating 03_exploratory_data_analysis.ipynb
+    └── run_milestone2_pipeline.py         # End-to-end Milestone 2 master runner
 ```
 
 ---
@@ -111,7 +161,7 @@ RouteRanker – AI-Powered Public Transit Route Optimization/
 ### 1. Prerequisites
 Ensure Python 3.10+ is installed with required packages:
 ```bash
-pip install pandas numpy matplotlib seaborn networkx scipy
+pip install pandas numpy matplotlib seaborn networkx scipy scikit-learn joblib
 ```
 
 ### 2. Run Week 1 Ingestion & Profiling
@@ -124,7 +174,14 @@ python src/run_inspection.py
 python src/run_week2_analysis.py
 ```
 
-### 4. Interactive Jupyter Notebooks
-Launch in VS Code or Jupyter:
-- `notebooks/01_week1_gtfs_exploration.ipynb`
-- `notebooks/02_week2_network_modeling.ipynb`
+### 4. Run Milestone 2 (Week 3 & Week 4) Pipeline
+Execute the complete end-to-end Milestone 2 pipeline:
+```bash
+python -m src.run_milestone2_pipeline
+```
+
+### 5. Interactive Jupyter Notebooks
+Launch in VS Code or Jupyter Notebook:
+- `notebooks/01_week1_gtfs_exploration.ipynb` (Week 1 Data Ingestion & Relational Inspection)
+- `notebooks/02_week2_network_modeling.ipynb` (Week 2 Network Topology & Centrality Analytics)
+- `notebooks/03_exploratory_data_analysis.ipynb` (Milestone 2 EDA, Overlap & Data Preparation)
