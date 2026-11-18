@@ -216,5 +216,8 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Local runner helper
+powershell.cmd
+
 # Streamlit
 .streamlit/secrets.toml

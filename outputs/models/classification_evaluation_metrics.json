@@ -1,0 +1,161 @@
+{
+  "random_forest": {
+    "model_name": "Random Forest",
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "confusion_matrix": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        101,
+        0
+      ],
+      [
+        0,
+        0,
+        52
+      ]
+    ],
+    "per_class_metrics": {
+      "Underutilized": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 54
+      },
+      "Balanced": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 101
+      },
+      "Overcrowded": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 52
+      }
+    }
+  },
+  "xgboost": {
+    "model_name": "XGBoost",
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "confusion_matrix": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        101,
+        0
+      ],
+      [
+        0,
+        0,
+        52
+      ]
+    ],
+    "per_class_metrics": {
+      "Underutilized": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 54
+      },
+      "Balanced": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 101
+      },
+      "Overcrowded": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 52
+      }
+    }
+  },
+  "best_performing_model": "random_forest",
+  "feature_importances": [
+    {
+      "feature": "total_trips",
+      "random_forest_importance": 0.3519785418772497,
+      "xgboost_importance": 0.45900025963783264,
+      "mean_importance": 0.40548940075754114
+    },
+    {
+      "feature": "scheduled_service_frequency",
+      "random_forest_importance": 0.16472330517718714,
+      "xgboost_importance": 0.0971684679389,
+      "mean_importance": 0.13094588655804357
+    },
+    {
+      "feature": "afternoon_service_count",
+      "random_forest_importance": 0.13745139492698968,
+      "xgboost_importance": 0.09904906153678894,
+      "mean_importance": 0.11825022823188931
+    },
+    {
+      "feature": "morning_service_count",
+      "random_forest_importance": 0.10823491436691364,
+      "xgboost_importance": 0.12300681322813034,
+      "mean_importance": 0.11562086379752198
+    },
+    {
+      "feature": "operating_span_hours",
+      "random_forest_importance": 0.0812684398177397,
+      "xgboost_importance": 0.12478622794151306,
+      "mean_importance": 0.10302733387962637
+    },
+    {
+      "feature": "evening_service_count",
+      "random_forest_importance": 0.09474912284944835,
+      "xgboost_importance": 0.03642098605632782,
+      "mean_importance": 0.06558505445288809
+    },
+    {
+      "feature": "direction_balance_ratio",
+      "random_forest_importance": 0.02997564721012862,
+      "xgboost_importance": 0.018910566344857216,
+      "mean_importance": 0.024443106777492916
+    },
+    {
+      "feature": "peak_service_ratio",
+      "random_forest_importance": 0.015119225975070242,
+      "xgboost_importance": 0.028452089056372643,
+      "mean_importance": 0.02178565751572144
+    },
+    {
+      "feature": "total_unique_stops",
+      "random_forest_importance": 0.011806282853316849,
+      "xgboost_importance": 0.0030881299171596766,
+      "mean_importance": 0.007447206385238263
+    },
+    {
+      "feature": "average_stops_per_trip",
+      "random_forest_importance": 0.0023430081185049066,
+      "xgboost_importance": 0.009182698093354702,
+      "mean_importance": 0.005762853105929804
+    },
+    {
+      "feature": "route_coverage_km",
+      "random_forest_importance": 0.0023501168274513927,
+      "xgboost_importance": 0.0009347121231257915,
+      "mean_importance": 0.0016424144752885921
+    }
+  ]
+}
