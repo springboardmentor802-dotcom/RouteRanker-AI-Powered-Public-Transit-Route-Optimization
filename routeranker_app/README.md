@@ -4,6 +4,7 @@ Streamlit app that finds inefficient bus routes from GTFS data and tests improve
 
 ## Files
 - `app.py`: the dashboard (map, KPI cards, clusters, predictions, optimisation scenarios)
+- `auth.py`: login, roles and user management (standard library only)
 - `core.py`: the analysis engine (features, KMeans/DBSCAN, Random Forest/XGBoost, optimisation). No Streamlit code, so it can also be used from a notebook.
 - `requirements.txt`: Python packages
 
@@ -33,8 +34,21 @@ print("Password:", urllib.request.urlopen("https://ipv4.icanhazip.com").read().d
 ```
 Open the link it prints and enter the printed password.
 
+## Login and roles
+The dashboard asks for a login. The first time it runs, it asks you to create the **Planner** account.
+
+| Role | Can do |
+|---|---|
+| Planner | Load GTFS data, use any setting (including Custom), download CSV results, add and remove users |
+| Viewer | Look at the results of the dataset a planner loaded. Cannot load data, use Custom settings or download |
+
+- Passwords are stored only as salted PBKDF2 hashes in `users.json` (never in plain text). A password needs 8+ characters with a letter and a digit.
+- An account is locked for 60 seconds after 5 wrong passwords.
+- `users.json` and `active_dataset.json` are listed in `.gitignore`. Never commit them.
+- This is a demo-level login. A real deployment also needs HTTPS and a proper user database.
+
 ## Use it
-1. In the sidebar open **Data**, choose **Upload GTFS files** (routes, trips, stop_times, stops, calendar) or **Local folder** and type the folder path.
+1. Sign in as a planner. In the sidebar open **Data**, choose **Upload GTFS files** (routes, trips, stop_times, stops, calendar) or **Local folder** and type the folder path.
 2. Enter the city name and click **Run analysis** (about one minute for a city the size of Delhi).
 3. Pick a route, choose an optimisation objective and explore the map, charts and tabs.
 

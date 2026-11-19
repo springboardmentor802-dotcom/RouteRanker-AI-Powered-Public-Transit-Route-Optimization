@@ -10,6 +10,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 from folium.plugins import HeatMap
 
+import auth
 import core
 
 st.set_page_config(page_title="RouteRanker", page_icon="🚌", layout="wide")
@@ -101,45 +102,128 @@ def network_map(opt, res, selected=None, top_n=40):
     return m
 
 
+# ----------------------------------------------------------------------------- sign-in
+def login_screen():
+    """Show the sign-in form (or first-time setup) and stop the script until someone is signed in."""
+    st.title("🚌 RouteRanker")
+    if not auth.has_users():
+        st.subheader("First-time setup: create the Planner account")
+        st.caption("The planner loads data, changes settings, downloads results and manages other users.")
+        with st.form("setup"):
+            u = st.text_input("Username")
+            p1 = st.text_input("Password", type="password")
+            p2 = st.text_input("Confirm password", type="password")
+            created = st.form_submit_button("Create planner account")
+        if created:
+            err = "Passwords do not match." if p1 != p2 else auth.add_user(u, p1, "planner")
+            if err:
+                st.error(err)
+            else:
+                st.success("Account created. Please sign in.")
+                st.rerun()
+        st.stop()
+    st.subheader("Sign in")
+    with st.form("login"):
+        u = st.text_input("Username")
+        p = st.text_input("Password", type="password")
+        submitted = st.form_submit_button("Sign in")
+    if submitted:
+        found, err = auth.authenticate(u, p)
+        if found:
+            st.session_state["user"] = found
+            st.rerun()
+        else:
+            st.error(err)
+    st.stop()
+
+
+user = st.session_state.get("user")
+if not user:
+    login_screen()
+role = user["role"]
+is_planner = role == "planner"
+
 # ----------------------------------------------------------------------------- sidebar
 st.sidebar.title("🚌 RouteRanker")
-has_data = "folder" in st.session_state
-with st.sidebar.expander("Data", expanded=not has_data):
-    source = st.radio("Data source", ["Upload GTFS files", "Local folder"])
-    city = st.text_input("City name", value="Delhi")
-    files, folder_text = None, ""
-    if source == "Upload GTFS files":
-        files = st.file_uploader("routes, trips, stop_times, stops, calendar (.txt)", type=["txt"],
-                                 accept_multiple_files=True)
-    else:
-        folder_text = st.text_input("Folder with GTFS .txt files", value="data/delhi")
-    run = st.button("Run analysis", type="primary")
+st.sidebar.caption(f"Signed in as **{user['username']}** ({role})")
+if st.sidebar.button("Log out"):
+    st.session_state.pop("user", None)
+    st.rerun()
 
-if run:
-    if source == "Upload GTFS files":
-        names = {Path(f.name).stem for f in (files or [])}
-        missing = [n for n in core.REQUIRED if n not in names]
-        if missing:
-            st.sidebar.error("Missing files: " + ", ".join(m + ".txt" for m in missing))
+if is_planner:
+    with st.sidebar.expander("Data", expanded="folder" not in st.session_state):
+        source = st.radio("Data source", ["Upload GTFS files", "Local folder"])
+        city = st.text_input("City name", value="Delhi")
+        files, folder_text = None, ""
+        if source == "Upload GTFS files":
+            files = st.file_uploader("routes, trips, stop_times, stops, calendar (.txt)", type=["txt"],
+                                     accept_multiple_files=True)
         else:
-            st.session_state["folder"], st.session_state["city"] = save_uploads(files), city
-    else:
-        st.session_state["folder"], st.session_state["city"] = folder_text, city
+            folder_text = st.text_input("Folder with GTFS .txt files", value="data/delhi")
+        run = st.button("Run analysis", type="primary")
 
-if "folder" not in st.session_state:
+    if run:
+        chosen = None
+        if source == "Upload GTFS files":
+            names = {Path(f.name).stem for f in (files or [])}
+            missing = [n for n in core.REQUIRED if n not in names]
+            if missing:
+                st.sidebar.error("Missing files: " + ", ".join(m + ".txt" for m in missing))
+            else:
+                chosen = save_uploads(files)
+        else:
+            chosen = folder_text
+        if chosen:
+            st.session_state["folder"], st.session_state["city"] = chosen, city
+            auth.save_active_dataset(chosen, city)            # viewers see this dataset
+
+    with st.sidebar.expander("Manage users"):
+        st.write(", ".join(f"{n} ({r})" for n, r in auth.list_users().items()))
+        with st.form("add_user"):
+            new_name = st.text_input("New username")
+            new_pw = st.text_input("New password", type="password")
+            new_role = st.selectbox("Role", ["viewer", "planner"])
+            add = st.form_submit_button("Add user")
+        if add:
+            err = auth.add_user(new_name, new_pw, new_role)
+            if err:
+                st.error(err)
+            else:
+                st.success("User added.")
+                st.rerun()
+        others = [n for n in auth.list_users() if n != user["username"]]
+        if others:
+            victim = st.selectbox("Remove user", others)
+            if st.button("Remove user"):
+                err = auth.delete_user(victim, user["username"])
+                if err:
+                    st.error(err)
+                else:
+                    st.rerun()
+
+folder, city_name = st.session_state.get("folder"), st.session_state.get("city")
+if not folder:
+    shared = auth.load_active_dataset()                       # dataset a planner loaded earlier
+    if shared:
+        folder, city_name = shared["folder"], shared["city"]
+
+if not folder:
     st.title("🚌 RouteRanker")
-    st.subheader("Find inefficient bus routes and test improvements before changing a single timetable.")
-    st.markdown("""
+    if is_planner:
+        st.subheader("Find inefficient bus routes and test improvements before changing a single timetable.")
+        st.markdown("""
 **How to use**
 1. Open **Data** in the sidebar, then upload the GTFS files of a city (or point to a local folder).
 2. Click **Run analysis**. The app builds route features, groups routes with KMeans and DBSCAN,
    and predicts which routes are overcrowded or underutilized.
 3. Pick a route, choose an optimisation objective and see how merging, splitting and frequency changes affect the network.
 """)
+    else:
+        st.info("No data has been loaded yet. Ask a planner to load a dataset, then refresh this page.")
     st.stop()
 
 try:
-    res = analyse(st.session_state["folder"], st.session_state["city"])
+    res = analyse(folder, city_name)
 except Exception as exc:                        # bad or incomplete GTFS data
     st.error(f"Could not analyse this data: {exc}")
     st.stop()
@@ -149,7 +233,7 @@ st.sidebar.subheader("Time frame")
 h0, h1 = st.sidebar.select_slider("Time of day", options=list(range(24)), value=(6, 22),
                                   format_func=lambda h: f"{h:02d}:00")
 st.sidebar.subheader("Parameters")
-objective = st.sidebar.selectbox("Optimisation objective", list(PRESETS), index=0)
+objective = st.sidebar.selectbox("Optimisation objective", [k for k in PRESETS if is_planner or k != "Custom"], index=0)
 if PRESETS[objective] is None:
     conf = st.sidebar.slider("Minimum model confidence to flag a route", min_value=0.34, max_value=0.9, value=0.5, step=0.05)
     max_up = st.sidebar.slider("Largest frequency increase (x)", min_value=1.1, max_value=3.0, value=2.0, step=0.1)
@@ -317,7 +401,8 @@ with tab_pred:
     prob_cols = ["p_underutilized", "p_balanced", "p_overcrowded"]
     st.dataframe(view.sort_values("inefficiency_score", ascending=False)[SHOW_COLS[:2] + ["problem_type"] + prob_cols].round(2),
                  use_container_width=True)
-    st.download_button("Download predictions (CSV)", view[SHOW_COLS + prob_cols].to_csv(index=False), "predictions.csv")
+    if is_planner:
+        st.download_button("Download predictions (CSV)", view[SHOW_COLS + prob_cols].to_csv(index=False), "predictions.csv")
 
 with tab_scen:
     st.write("Pick another objective in the sidebar (or choose Custom) to test other scenarios.")
@@ -338,7 +423,8 @@ with tab_scen:
     sug = opt[opt["action"].isin(actions)].sort_values("inefficiency_score", ascending=False)
     cols = ["route_uid", "route_long_name", "action", "suggestion", "trips_per_hr", "new_trips_per_hr", "inefficiency_score"]
     st.dataframe(sug[cols].round(2), use_container_width=True)
-    st.download_button("Download recommendations (CSV)", sug[cols].to_csv(index=False), "recommendations.csv")
+    if is_planner:
+        st.download_button("Download recommendations (CSV)", sug[cols].to_csv(index=False), "recommendations.csv")
 
 with tab_about:
     st.markdown("""
