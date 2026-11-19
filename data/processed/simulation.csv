@@ -1250,7 +1250,7 @@ route_id,trip_count,optimized_trip_count,load_delta,performance,cluster
 3162,9,9,0,balanced,0
 3163,3,9,6,balanced,0
 3165,2,9,7,balanced,0
-3166,2,7,5,underutilized,0
+3166,2,9,7,balanced,0
 3168,5,9,4,balanced,0
 3169,5,9,4,balanced,0
 3172,30,9,-21,balanced,0
@@ -4224,7 +4224,7 @@ route_id,trip_count,optimized_trip_count,load_delta,performance,cluster
 9438,1,9,8,balanced,0
 9440,2,9,7,balanced,0
 9442,4,10,6,overcrowded,0
-9443,3,7,4,underutilized,0
+9443,3,9,6,balanced,0
 9444,1,9,8,balanced,0
 9445,1,7,6,underutilized,0
 9446,1,7,6,underutilized,0
@@ -4326,7 +4326,7 @@ route_id,trip_count,optimized_trip_count,load_delta,performance,cluster
 9576,2,9,7,balanced,0
 9577,2,9,7,balanced,0
 9578,1,9,8,balanced,0
-9579,4,7,3,underutilized,0
+9579,4,9,5,balanced,0
 9580,4,9,5,balanced,0
 9581,1,9,8,balanced,0
 9582,2,9,7,balanced,0

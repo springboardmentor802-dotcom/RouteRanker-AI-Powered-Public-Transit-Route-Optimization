@@ -1,8 +1,7 @@
 """
-preprocessing.py
+preprocessing.py - Milestone 2
 Scales numeric features, encodes labels, and produces train/val splits.
 """
-
 import os
 import joblib
 import numpy as np
@@ -15,12 +14,12 @@ OUT_DIR = "data/processed"
 MODEL_DIR = "models"
 os.makedirs(MODEL_DIR, exist_ok=True)
 
-
 def main():
+    print("Loading data for preprocessing...")
     df = pd.read_csv(IN)
-    print("Loaded:", df.shape)
+    print(f"Loaded shape: {df.shape}")
 
-    # Drop non-numeric identifier columns before scaling
+    # 1. Drop non-numeric identifier columns before scaling
     drop_cols = ["route_id", "route_short_name", "route_long_name", "rough_label"]
     drop_cols = [c for c in drop_cols if c in df.columns]
 
@@ -31,48 +30,38 @@ def main():
     X_df = X_df.select_dtypes(include=[np.number])
     X_df = X_df.fillna(X_df.median())
 
-    print("Feature matrix:", X_df.shape)
+    print(f"Feature matrix shape: {X_df.shape}")
 
-    # Scale
+    # 2. Normalize/Scale features (Milestone Requirement)
     scaler = StandardScaler()
     X_scaled = scaler.fit_transform(X_df)
 
-    # Encode labels
+    # 3. Encode categorical target variable (Milestone Requirement)
     le = LabelEncoder()
     y = le.fit_transform(y_raw)
-    print("Label classes:", list(le.classes_))
+    print(f"Label classes: {list(le.classes_)}")
 
-    # Save scaler and encoder
+    # Save scaler and encoder for later use
     joblib.dump(scaler, f"{MODEL_DIR}/scaler.pkl")
     joblib.dump(le, f"{MODEL_DIR}/label_encoder.pkl")
     joblib.dump(list(X_df.columns), f"{MODEL_DIR}/feature_columns.pkl")
-    print(f"Saved scaler + encoder + feature columns to {MODEL_DIR}/")
+    print(f"Saved scaler + encoder to {MODEL_DIR}/")
 
-    # Save scaled feature matrix for downstream use
-    np.save(f"{OUT_DIR}/X_scaled.npy", X_scaled)
-    np.save(f"{OUT_DIR}/y.npy", y)
-    np.save(f"{OUT_DIR}/route_ids.npy", route_ids)
-
-    # Stratified split — only if every class has >= 2 samples
-    classes, counts = np.unique(y, return_counts=True)
-    min_count = counts.min()
-    if min_count >= 2 and len(classes) > 1:
-        strat = y
-    else:
-        strat = None
-        print(f"Warning: min class count = {min_count}. Using non-stratified split.")
-
-    X_tr, X_te, y_tr, y_te = train_test_split(
-        X_scaled, y, test_size=0.2, random_state=42, stratify=strat
+    # 4. Split data into training and validation sets (Milestone Requirement)
+    # We use 80% for training and 20% for validation
+    X_train, X_val, y_train, y_val = train_test_split(
+        X_scaled, y, test_size=0.2, random_state=42
     )
-    np.save(f"{OUT_DIR}/X_train.npy", X_tr)
-    np.save(f"{OUT_DIR}/X_test.npy", X_te)
-    np.save(f"{OUT_DIR}/y_train.npy", y_tr)
-    np.save(f"{OUT_DIR}/y_test.npy", y_te)
+    
+    # Save the splits so Milestone 3 can use them
+    np.save(f"{OUT_DIR}/X_train.npy", X_train)
+    np.save(f"{OUT_DIR}/X_val.npy", X_val)
+    np.save(f"{OUT_DIR}/y_train.npy", y_train)
+    np.save(f"{OUT_DIR}/y_val.npy", y_val)
 
-    print(f"Train: {X_tr.shape}, Test: {X_te.shape}")
-    print("Preprocessing complete.")
-
+    print(f"Train set: {X_train.shape} (Features) | {y_train.shape} (Labels)")
+    print(f"Validation set: {X_val.shape} (Features) | {y_val.shape} (Labels)")
+    print("\nMilestone 2 Data Processing Complete!")
 
 if __name__ == "__main__":
     main()
