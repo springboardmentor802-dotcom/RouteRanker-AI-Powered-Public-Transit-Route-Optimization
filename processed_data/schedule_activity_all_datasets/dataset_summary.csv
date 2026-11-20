@@ -1,0 +1,11 @@
+dataset_id,dataset_folder,raw_trip_count_in_scope,trips_with_usable_stop_events,included_trip_count,excluded_trip_count,quality_excluded_trip_count,out_of_scope_trip_count,included_stop_event_count,included_route_count,weekday_activity_rows,weekend_activity_rows,data_type,passenger_count_available
+Ahmedabad_gtfs_compat,Ahmedabad gtfs_compat,14323,14323,14246,77,77,0,640836,633,6536,6536,GTFS_schedule_derived_proxy,False
+bangalore_mtc,bangalore mtc,57836,57836,57836,0,0,0,1540686,4416,31799,31799,GTFS_schedule_derived_proxy,False
+bus,bus,89393,89393,89393,0,0,0,3724320,2403,33797,33797,GTFS_schedule_derived_proxy,False
+chennai-unified-gtfs,chennai-unified-gtfs,47047,47047,47047,0,0,1388,1360443,3934,29008,29008,GTFS_schedule_derived_proxy,False
+delhi-dtc-20feb19,delhi-dtc-20feb19,16562,8658,8658,7904,7904,0,389145,195,2513,2513,GTFS_schedule_derived_proxy,False
+KochiTransport,KochiTransport,933,933,933,0,0,0,46648,473,764,764,GTFS_schedule_derived_proxy,False
+mumbai_gtfs_compat,mumbai gtfs_compat,99080,99080,99080,0,0,0,2655026,612,11105,11105,GTFS_schedule_derived_proxy,False
+pune_mdb-3137-202610080025,pune mdb-3137-202610080025,10128,10128,10128,0,0,0,429302,315,3541,3541,GTFS_schedule_derived_proxy,False
+Rajkot_gtfs_compat,Rajkot gtfs_compat,3168,3168,3168,0,0,0,94206,150,1358,1358,GTFS_schedule_derived_proxy,False
+telangana_opendata_gtfs_tgsrtc_08_february_2026,telangana_opendata_gtfs_tgsrtc_08_february_2026,44892,44892,44063,829,829,0,1087367,1016,31083,31083,GTFS_schedule_derived_proxy,False
