@@ -22,3 +22,4 @@ Delhi observed route-date-hour ticket counts (October 2026),external_data\delhi_
 Delhi passenger-ticket and schedule comparison,external_data\delhi_ticketing_oct2026\delhi_route_hour_passenger_schedule_comparison.csv,36676,15,Found
 Delhi route-level observed ticketing features v3,processed_data\passenger_demand\delhi_route_observed_ticketing_features_oct2026_v3.csv,969,16,Found
 Delhi GTFS routes merged with observed ticketing features v3,processed_data\passenger_demand\delhi_bus_route_features_with_observed_ticketing_oct2026_v3.csv,2403,77,Found
+Delhi schedule-to-passenger correlation summary,processed_data\passenger_demand\delhi_schedule_passenger_correlation_summary_oct2026.csv,4,13,Found

@@ -1,0 +1,5 @@
+route_group,routes,bootstrap_resamples,random_seed,pearson_r,pearson_r_ci95_lower,pearson_r_ci95_upper,spearman_rho,spearman_rho_ci95_lower,spearman_rho_ci95_upper,log_passenger_pearson_r,log_passenger_pearson_r_ci95_lower,log_passenger_pearson_r_ci95_upper
+All matched routes,969,2000,42,0.399039,0.323534,0.478759,0.333634,0.271347,0.396934,0.374979,0.309532,0.437105
+DIMTS,396,2000,42,0.154792,0.088560,0.251788,0.310990,0.212571,0.406337,0.178210,0.070538,0.271008
+DTC,573,2000,42,0.473245,0.379346,0.568195,0.410873,0.332348,0.482576,0.468748,0.395813,0.535240
+At least 25 observed days,751,2000,42,0.415630,0.329413,0.505183,0.383933,0.315077,0.447377,0.428578,0.361189,0.490891

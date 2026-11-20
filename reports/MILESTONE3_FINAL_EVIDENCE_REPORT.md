@@ -326,7 +326,7 @@ Evidence file:
 | Split suggestions | Structural screening and direction-aware review generated |
 | Frequency suggestions | Schedule-based review flags and 10%/20% hypothetical scenario simulation completed across qualifying patterns |
 | Schedule activity analysis | Schedule-derived activity profiles generated for all 10 GTFS datasets; not passenger counts |
-| Observed passenger-count analysis | Partial Delhi ticketing analysis completed, including route-level v3 features; other datasets pending |
+| Observed passenger-count analysis | Delhi ticketing analysis completed for 969 uniquely mapped routes in the `bus` feed; other nine datasets were not passenger-validated and are outside the current passenger-analysis scope |
 | Delhi passenger-schedule comparison | Route-hour comparison generated and reconciled; limited ticket coverage |
 | Operational changes | Not implemented |
 | Schedule-level baseline vs simulated comparison | Completed for all 10 datasets; hypothetical scenarios only |
@@ -336,7 +336,7 @@ Evidence file:
 
 The following items remain open. The current evidence does not establish complete real-world passenger demand or operational outcomes across the ten datasets.
 
-1. **Passenger-demand validation across datasets:** Partial observed ticketing evidence is available for Delhi (DIMTS and DTC). Suitable observed passenger-count data and verified route/time mappings are still required for the other datasets. The Delhi ticketing file has limited coverage and must not be treated as total network ridership. Do not classify routes as balanced or overcrowded using schedule proxies or incomplete ticket observations alone.
+1. **Passenger-demand validation across datasets:** Observed ticketing evidence is available for 969 uniquely mapped Delhi `bus` routes (DIMTS and DTC). Passenger validation for the other nine datasets has not been performed and is outside the current scope. The Delhi ticketing file has limited coverage and must not be treated as total network ridership. Do not classify routes as balanced or overcrowded using schedule proxies or incomplete ticket observations alone.
 2. **Scheduled-time verification:** Check suspicious trip durations and stop-time gaps against source feeds or operational records. GTFS schedule values alone do not establish actual travel time.
 3. **Operational route review:** Obtain agency review of merge and split candidates, including route identity, agency, direction, timetable and service-calendar context. Current candidate outputs are review suggestions, not approved route changes.
 4. **Operational feasibility:** Obtain vehicle, driver, recovery-time, transfer and demand constraints before designing an implementable proposed timetable or route plan.
@@ -439,6 +439,46 @@ Validation:
 
 Null values in either side of the outer join indicate that the corresponding source has no matching record. They must not be interpreted as zero passengers or zero scheduled activity. The GTFS schedule profile is not proof that every scheduled trip operated on a specific observed date.
 
+### Schedule intensity versus observed passenger activity
+
+An exploratory route-level association analysis was performed using the merged v3 feature file:
+
+- `processed_data/passenger_demand/delhi_bus_route_features_with_observed_ticketing_oct2026_v3.csv`
+- Matched routes analyzed: 969
+- Schedule variable: `mean_scheduled_trips_per_active_service_day`
+- Observed passenger variable: `mean_passengers_per_observed_day`
+
+#### Correlation results
+
+| Route group | Routes | Pearson r | Pearson 95% CI | Spearman rho | Spearman 95% CI | Log-passenger Pearson r | Log Pearson 95% CI |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All matched routes | 969 | 0.3990 | 0.3235 to 0.4788 | 0.3336 | 0.2713 to 0.3969 | 0.3750 | 0.3095 to 0.4371 |
+| DIMTS | 396 | 0.1548 | 0.0886 to 0.2518 | 0.3110 | 0.2126 to 0.4063 | 0.1782 | 0.0705 to 0.2710 |
+| DTC | 573 | 0.4732 | 0.3793 to 0.5682 | 0.4109 | 0.3323 to 0.4826 | 0.4687 | 0.3958 to 0.5352 |
+| At least 25 observed days | 751 | 0.4156 | 0.3294 to 0.5052 | 0.3839 | 0.3151 to 0.4474 | 0.4286 | 0.3612 to 0.4909 |
+
+Confidence intervals were estimated using 2,000 route-level bootstrap resamples with random seed 42. The DIMTS, DTC and at-least-25-day groups were analyzed separately.
+
+#### Descriptive schedule-intensity bands
+
+| Schedule-intensity band | Routes | Mean observed passengers per observed day | Median observed passengers per observed day |
+|---|---:|---:|---:|
+| Low | 347 | 19.56 | 6.42 |
+| Medium | 343 | 24.21 | 10.29 |
+| High | 279 | 77.03 | 43.74 |
+
+The bands use the `bus` classifier metadata thresholds (q33 = 14 and q67 = 38) as descriptive schedule-intensity boundaries. They are not passenger-demand classes or predictions from a passenger-trained model.
+
+#### Interpretation and limitations
+
+The overall Pearson correlation indicates a moderate positive association between scheduled-service intensity and observed daily passenger activity in the 969 matched route profiles. The association differs by agency: it is stronger for DTC than DIMTS. Spearman correlations are also positive, indicating a positive rank-based association.
+
+The passenger distribution is strongly right-skewed: mean observed passengers per observed day is 37.76, while the median is 10.58. The correlation results should therefore be interpreted alongside the rank-based and log-transformed results.
+
+These are exploratory observational associations, not causal effects. They do not establish that additional scheduled trips cause increased ridership, that schedules were operated as published, or that any route is overcrowded or under-served. The bootstrap intervals describe route-level resampling uncertainty and do not correct for incomplete ticket coverage, route-mapping limitations, agency-level clustering, or schedule-versus-operated-service differences.
+
+The existing classifier remains schedule-based. Passenger observations were not added to its training target or used to claim passenger-demand prediction performance.
+
 ### Additional summary outputs
 
 - `external_data/delhi_ticketing_oct2026/delhi_observed_hourly_passenger_summary.csv`
@@ -447,10 +487,10 @@ Null values in either side of the outer join indicate that the corresponding sou
 
 ### Limitations and milestone status
 
-This is partial observed passenger-count evidence for the Delhi `bus` feed (DIMTS and DTC) only. It does not validate passenger demand across all ten GTFS datasets. Suitable observed passenger-count sources and verified route/time mappings are still required for the other datasets.
+Observed passenger-count analysis in this milestone is limited to the Delhi `bus` feed (DIMTS and DTC). The other nine datasets have not been passenger-validated; no all-ten-dataset passenger-demand claim is made.
 
 The ticket file has limited coverage and is not a complete ridership census. Route-label mapping is based on unique `route_long_name` matches, not a universal exact source-ID mapping. The schedule comparison is contextual and does not establish actual operated service, passenger load, occupancy, or overcrowding.
 
 No operational route changes or measured before/after operational outcomes are established by this analysis. These results must not be used to claim that routes are balanced or overcrowded.
 
-**Status:** Partial Delhi observed passenger-count analysis and route-level feature integration completed. Passenger-demand validation across all ten datasets remains pending. Operational implementation and actual before/after evaluation also remain pending.
+**Status:** Delhi observed ticketing analysis, route-level feature integration, and exploratory schedule-to-passenger correlation analysis completed for 969 uniquely mapped routes. Passenger validation of the other nine datasets is outside the current scope. Operational implementation and actual before/after evaluation remain pending.
