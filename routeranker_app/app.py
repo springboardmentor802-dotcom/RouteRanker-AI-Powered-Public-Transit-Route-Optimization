@@ -1,4 +1,5 @@
 """RouteRanker dashboard (Streamlit).  Run with:  streamlit run app.py"""
+import html as html_lib
 import tempfile
 from pathlib import Path
 
@@ -48,8 +49,42 @@ def show_map(m, height=480):
     components.html(m.get_root().render(), height=height)
 
 
-def base_map(lat, lon, zoom=10):
-    return folium.Map(location=[float(lat), float(lon)], zoom_start=zoom, tiles="cartodbpositron")
+ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services"      # public tiles, no API key needed
+MAP_STYLES = {
+    "Satellite": [(f"{ESRI}/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}", "Imagery © Esri, Maxar, Earthstar Geographics"),
+                  (f"{ESRI}/Reference/World_Boundaries_and_Places/MapServer/tile/{{z}}/{{y}}/{{x}}", "Labels © Esri")],
+    "Street": [(f"{ESRI}/World_Street_Map/MapServer/tile/{{z}}/{{y}}/{{x}}", "Map © Esri, HERE, Garmin, OpenStreetMap contributors")],
+}
+MAP_CSS = """<style>
+.stop-label,.route-label{white-space:nowrap;font-family:Arial,sans-serif;pointer-events:none}
+.stop-label{font-size:11px;font-weight:700;color:#fff;transform:translate(8px,-7px);
+  text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000}
+.stop-key{font-size:12px;color:#ffe066}
+.route-label{font-size:11px;font-weight:700;color:#111;background:rgba(255,255,255,.92);border:1px solid #333;
+  border-radius:4px;padding:0 4px;transform:translate(-50%,-50%)}
+.hide-stops .stop-label:not(.stop-key){display:none}
+.hide-routes .route-label{display:none}
+</style>"""
+
+
+def base_map(lat, lon, zoom=10, stop_zoom=14):
+    """Base map in the style chosen by the user. Stop names appear from zoom level `stop_zoom`."""
+    style = st.session_state.get("map_style", "Satellite")
+    m = folium.Map(location=[float(lat), float(lon)], zoom_start=zoom, tiles=None, control_scale=True)
+    if style == "Light":
+        folium.TileLayer("cartodbpositron", name="Light").add_to(m)
+    else:
+        for i, (url, attr) in enumerate(MAP_STYLES[style]):
+            folium.TileLayer(tiles=url, attr=attr, name=style if i == 0 else "Place names", max_zoom=19,
+                             overlay=i > 0).add_to(m)
+    m.get_root().header.add_child(folium.Element(MAP_CSS))
+    js = ("window.addEventListener('load',function(){var map=window['%s'];if(!map){return;}"
+          "function upd(){var z=map.getZoom(),c=map.getContainer();"
+          "c.classList.toggle('hide-stops',z<%d);c.classList.toggle('hide-routes',z<10);}"
+          "map.on('zoomend',upd);upd();if(map.attributionControl){map.attributionControl.setPrefix(false);}});"
+          % (m.get_name(), stop_zoom))
+    m.get_root().script.add_child(folium.Element(js))
+    return m
 
 
 def card_title(text):
@@ -70,30 +105,49 @@ def to_windows(hours):
     return ", ".join(f"{a:02d}:00-{b + 1:02d}:00" for a, b in out)
 
 
-def network_map(opt, res, selected=None, top_n=40):
-    """Density heatmap of stops plus route lines coloured by the suggested action."""
+def network_map(opt, res, selected=None, top_n=40, labels=True):
+    """Density heatmap of stops plus route lines coloured by the suggested action, with readable names."""
     sp, rep = res["stops"], res["rep_stops"]
-    m = base_map(sp["stop_lat"].median(), sp["stop_lon"].median(), 11)
-    HeatMap(sp[["stop_lat", "stop_lon", "n_events"]].values.tolist(), radius=9, blur=14, min_opacity=0.25).add_to(m)
     routes = (opt[opt["route_id"] == selected["route_id"]] if selected is not None
               else opt[opt["action"] != "Keep as is"].nlargest(top_n, "inefficiency_score"))
+    m = base_map(sp["stop_lat"].median(), sp["stop_lon"].median(), 11, stop_zoom=12 if selected is not None else 14)
+    HeatMap(sp[["stop_lat", "stop_lon", "n_events"]].values.tolist(), radius=9, blur=14, min_opacity=0.25).add_to(m)
     lines = dict(tuple(rep[rep["route_id"].isin(routes["route_id"])].groupby("route_id")))
-    for _, r in routes.iterrows():
+    all_pts = []
+    for n, (_, r) in enumerate(routes.iterrows()):
         pts = lines.get(r["route_id"])
         if pts is None:
             continue
-        folium.PolyLine(pts[["stop_lat", "stop_lon"]].values.tolist(), color=ACTION_COLORS.get(r["action"], "#888"),
-                        weight=6 if selected is not None else 3, opacity=0.9,
+        pts = pts.sort_values("stop_sequence")
+        coords = pts[["stop_lat", "stop_lon"]].values.tolist()
+        width = 6 if selected is not None else 3
+        folium.PolyLine(coords, color="white", weight=width + 3, opacity=0.85).add_to(m)      # white edge: visible on satellite
+        folium.PolyLine(coords, color=ACTION_COLORS.get(r["action"], "#888"), weight=width, opacity=0.95,
                         tooltip=f"{r['route_long_name']}: {r['action']}").add_to(m)
+        all_pts += coords
         if selected is not None:
-            for _, s in pts.iterrows():
-                folium.CircleMarker([s["stop_lat"], s["stop_lon"]], radius=3, color="#333", fill=True,
-                                    tooltip=str(s["stop_name"])).add_to(m)
+            last = len(pts) - 1
+            for i, s in enumerate(pts.itertuples()):
+                name = html_lib.escape(str(s.stop_name))
+                folium.CircleMarker([s.stop_lat, s.stop_lon], radius=4, color="#222", weight=1, fill=True,
+                                    fill_color="#ffffff", fill_opacity=1, tooltip=f"{i + 1}. {s.stop_name}").add_to(m)
+                if labels:
+                    key = i in (0, last) or s.stop_name == r.get("mid_stop")     # ends and split point are always named
+                    folium.Marker([s.stop_lat, s.stop_lon], icon=folium.DivIcon(
+                        html=f"<div class='stop-label{' stop-key' if key else ''}'>{i + 1}. {name}</div>",
+                        icon_size=(0, 0), icon_anchor=(0, 0))).add_to(m)
             if r["action"] == "Split" and isinstance(r.get("mid_stop"), str):
                 mid = pts[pts["stop_name"] == r["mid_stop"]]
                 if len(mid):
                     folium.Marker([mid.iloc[0]["stop_lat"], mid.iloc[0]["stop_lon"]], tooltip="Split here",
                                   icon=folium.Icon(color="red")).add_to(m)
+        elif labels and n < 20:
+            folium.Marker(coords[len(coords) // 2], icon=folium.DivIcon(
+                html=f"<div class='route-label'>{html_lib.escape(str(r['route_long_name']))}</div>",
+                icon_size=(0, 0), icon_anchor=(0, 0))).add_to(m)
+    if selected is not None and all_pts:
+        lats, lons = [p[0] for p in all_pts], [p[1] for p in all_pts]
+        m.fit_bounds([[min(lats), min(lons)], [max(lats), max(lons)]])
     rows = "".join(f"<div><span style='display:inline-block;width:12px;height:12px;background:{c};margin-right:6px'></span>{a}</div>"
                    for a, c in ACTION_COLORS.items() if a != "Keep as is")
     m.get_root().html.add_child(folium.Element(
@@ -290,11 +344,19 @@ left, right = st.columns([2, 1])
 with left:
     with st.container(border=True):
         card_title("Optimised network map")
-        show_map(network_map(opt, res, selected), height=520)
+        mc1, mc2 = st.columns([2, 1])
+        mc1.radio("Map style", ["Satellite", "Street", "Light"], horizontal=True, key="map_style")
+        mc2.checkbox("Show names", value=True, key="map_labels")
+        show_map(network_map(opt, res, selected, labels=st.session_state.get("map_labels", True)), height=560)
         if selected is not None:
-            st.caption(f"{selected['route_long_name']}: {selected['suggestion']}")
+            st.caption(f"{selected['route_long_name']}: {selected['suggestion']}. Zoom in to read every stop name.")
+            with st.expander("Stops on this route, in order"):
+                stops_in_order = res["rep_stops"][res["rep_stops"]["route_id"] == selected["route_id"]].sort_values("stop_sequence")
+                st.dataframe(stops_in_order[["stop_sequence", "stop_name"]].rename(
+                    columns={"stop_sequence": "No.", "stop_name": "Stop name"}), use_container_width=True, hide_index=True)
         else:
-            st.caption("Heat = how busy each area is. Lines = the 40 routes with the strongest suggestions, coloured by action.")
+            st.caption("Heat = how busy each area is. Lines = the 40 routes with the strongest suggestions, coloured by action. "
+                       "Pick a route in the sidebar to see all its stop names.")
 with right:
     with st.container(border=True):
         card_title("Passenger demand by hour (estimated)")
