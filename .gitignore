@@ -220,3 +220,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 dataset/
+
+/external_data/delhi_ticketing_oct2026/October-Delhi.csv
+/external_data/delhi_ticketing_oct2026/October-Delhi.csv.zip

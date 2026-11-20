@@ -1,0 +1,970 @@
+ticket_route_label,route_key,gtfs_route_id,agency_id,agency_name,route_long_name,ticket_records
+717bdown,717bdown,5737,DTC,Delhi Transport Corporation,717BDOWN,15121
+522up,522up,5211,DTC,Delhi Transport Corporation,522UP,14022
+717bup,717bup,5270,DTC,Delhi Transport Corporation,717BUP,13716
+522down,522down,5678,DTC,Delhi Transport Corporation,522DOWN,13296
+525stldown,525stldown,5684,DTC,Delhi Transport Corporation,525STLDOWN,13204
+525stlup,525stlup,5217,DTC,Delhi Transport Corporation,525STLUP,12889
+774down,774down,1042,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,774DOWN,12199
+omsdown,omsdown,5895,DTC,Delhi Transport Corporation,OMS(-)DOWN,12060
+774up,774up,840,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,774UP,11367
+omsup,omsup,5428,DTC,Delhi Transport Corporation,OMS(+)UP,9939
+473down,473down,5656,DTC,Delhi Transport Corporation,473DOWN,9677
+543aup,543aup,5229,DTC,Delhi Transport Corporation,543AUP,9444
+502down,502down,5664,DTC,Delhi Transport Corporation,502DOWN,9238
+463down,463down,5653,DTC,Delhi Transport Corporation,463DOWN,9197
+8up,8up,5000,DTC,Delhi Transport Corporation,8UP,9188
+473up,473up,5189,DTC,Delhi Transport Corporation,473UP,9083
+543adown,543adown,5696,DTC,Delhi Transport Corporation,543ADOWN,9008
+502up,502up,5197,DTC,Delhi Transport Corporation,502UP,8878
+463up,463up,5186,DTC,Delhi Transport Corporation,463UP,8301
+440down,440down,5641,DTC,Delhi Transport Corporation,440DOWN,8131
+78down,78down,5482,DTC,Delhi Transport Corporation,78DOWN,7806
+440up,440up,5174,DTC,Delhi Transport Corporation,440UP,7670
+78up,78up,5016,DTC,Delhi Transport Corporation,78UP,7612
+525down,525down,5683,DTC,Delhi Transport Corporation,525DOWN,7578
+706down,706down,720,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,706DOWN,7303
+8down,8down,5466,DTC,Delhi Transport Corporation,8DOWN,7216
+525up,525up,5216,DTC,Delhi Transport Corporation,525UP,6962
+159down,159down,5530,DTC,Delhi Transport Corporation,159DOWN,6937
+159up,159up,5064,DTC,Delhi Transport Corporation,159UP,6805
+990down,990down,5880,DTC,Delhi Transport Corporation,990DOWN,6752
+534aup,534aup,5220,DTC,Delhi Transport Corporation,534AUP,6610
+118extdown,118extdown,5508,DTC,Delhi Transport Corporation,118EXTDOWN,6131
+706up,706up,256,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,706UP,6118
+33up,33up,5007,DTC,Delhi Transport Corporation,33UP,6009
+894up,894up,5351,DTC,Delhi Transport Corporation,894UP,5978
+479down,479down,5658,DTC,Delhi Transport Corporation,479DOWN,5813
+507down,507down,5669,DTC,Delhi Transport Corporation,507DOWN,5765
+604down,604down,5710,DTC,Delhi Transport Corporation,604DOWN,5642
+604up,604up,5243,DTC,Delhi Transport Corporation,604UP,5514
+894down,894down,5818,DTC,Delhi Transport Corporation,894DOWN,5349
+479up,479up,5191,DTC,Delhi Transport Corporation,479UP,5338
+901down,901down,5819,DTC,Delhi Transport Corporation,901DOWN,5168
+534adown,534adown,5687,DTC,Delhi Transport Corporation,534ADOWN,4941
+943down,943down,5843,DTC,Delhi Transport Corporation,943DOWN,4934
+33down,33down,5473,DTC,Delhi Transport Corporation,33DOWN,4913
+990extdown,990extdown,5883,DTC,Delhi Transport Corporation,990EXTDOWN,4875
+507up,507up,5202,DTC,Delhi Transport Corporation,507UP,4830
+610down,610down,5712,DTC,Delhi Transport Corporation,610DOWN,4794
+118extup,118extup,5042,DTC,Delhi Transport Corporation,118EXTUP,4785
+990up,990up,5413,DTC,Delhi Transport Corporation,990UP,4699
+34up,34up,5010,DTC,Delhi Transport Corporation,34UP,4673
+tmsup,tmsup,5429,DTC,Delhi Transport Corporation,TMS(+)UP,4653
+181down,181down,5546,DTC,Delhi Transport Corporation,181DOWN,4563
+309down,309down,5596,DTC,Delhi Transport Corporation,309DOWN,4455
+181up,181up,5080,DTC,Delhi Transport Corporation,181UP,4423
+428down,428down,5951,DTC,Delhi Transport Corporation,428DOWN,4423
+610up,610up,5245,DTC,Delhi Transport Corporation,610UP,4357
+901up,901up,5352,DTC,Delhi Transport Corporation,901UP,4316
+442down,442down,5643,DTC,Delhi Transport Corporation,442DOWN,4246
+442up,442up,5176,DTC,Delhi Transport Corporation,442UP,4245
+211down,211down,5559,DTC,Delhi Transport Corporation,211DOWN,4218
+ml06up,ml06up,10417,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML06UP,4173
+211up,211up,5093,DTC,Delhi Transport Corporation,211UP,4112
+428up,428up,5971,DTC,Delhi Transport Corporation,428UP,4093
+990extup,990extup,5416,DTC,Delhi Transport Corporation,990EXTUP,4048
+34down,34down,5476,DTC,Delhi Transport Corporation,34DOWN,3879
+418aup,418aup,10229,DTC,Delhi Transport Corporation,418AUP,3874
+359up,359up,238,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,359UP,3873
+706aup,706aup,110,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,706AUP,3857
+410down,410down,5630,DTC,Delhi Transport Corporation,410DOWN,3784
+410up,410up,5163,DTC,Delhi Transport Corporation,410UP,3746
+706adown,706adown,379,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,706ADOWN,3718
+938aup,938aup,5370,DTC,Delhi Transport Corporation,938AUP,3674
+548down,548down,5698,DTC,Delhi Transport Corporation,548DOWN,3656
+718up,718up,5271,DTC,Delhi Transport Corporation,718UP,3621
+718down,718down,5738,DTC,Delhi Transport Corporation,718DOWN,3453
+234up,234up,5107,DTC,Delhi Transport Corporation,234UP,3450
+309up,309up,5129,DTC,Delhi Transport Corporation,309UP,3416
+548up,548up,5231,DTC,Delhi Transport Corporation,548UP,3408
+234down,234down,5574,DTC,Delhi Transport Corporation,234DOWN,3384
+822up,822up,517,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,822UP,3363
+938adown,938adown,5837,DTC,Delhi Transport Corporation,938ADOWN,3320
+429down,429down,5638,DTC,Delhi Transport Corporation,429DOWN,3311
+214down,214down,5565,DTC,Delhi Transport Corporation,214DOWN,3307
+166down,166down,5536,DTC,Delhi Transport Corporation,166DOWN,3303
+141down,141down,148,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,141DOWN,3228
+794up,794up,5302,DTC,Delhi Transport Corporation,794UP,3224
+680down,680down,5728,DTC,Delhi Transport Corporation,680DOWN,3216
+567bstlup,567bstlup,320,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,567BSTLUP,3179
+424down,424down,5981,DTC,Delhi Transport Corporation,424DOWN,3143
+192down,192down,5553,DTC,Delhi Transport Corporation,192DOWN,3102
+402down,402down,5625,DTC,Delhi Transport Corporation,402DOWN,2942
+tmsdown,tmsdown,5896,DTC,Delhi Transport Corporation,TMS(-)DOWN,2937
+192up,192up,5087,DTC,Delhi Transport Corporation,192UP,2935
+ml06down,ml06down,10559,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML06DOWN,2934
+567bstldown,567bstldown,1434,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,567BSTLDOWN,2932
+429up,429up,5171,DTC,Delhi Transport Corporation,429UP,2917
+832up,832up,5325,DTC,Delhi Transport Corporation,832UP,2883
+348down,348down,5611,DTC,Delhi Transport Corporation,348DOWN,2878
+208aup,208aup,10665,DTC,Delhi Transport Corporation,208AUP,2874
+206aup,206aup,10183,DTC,Delhi Transport Corporation,206AUP,2871
+411up,411up,5164,DTC,Delhi Transport Corporation,411UP,2858
+141up,141up,1846,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,141UP,2836
+214up,214up,5099,DTC,Delhi Transport Corporation,214UP,2809
+mc715down,mc715down,10428,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,MC715DOWN,2787
+822down,822down,951,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,822DOWN,2782
+680up,680up,5261,DTC,Delhi Transport Corporation,680UP,2774
+392up,392up,5154,DTC,Delhi Transport Corporation,392UP,2772
+206adown,206adown,10191,DTC,Delhi Transport Corporation,206ADOWN,2753
+889up,889up,5349,DTC,Delhi Transport Corporation,889UP,2751
+411down,411down,5631,DTC,Delhi Transport Corporation,411DOWN,2744
+359down,359down,1786,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,359DOWN,2722
+166up,166up,5070,DTC,Delhi Transport Corporation,166UP,2671
+423down,423down,5634,DTC,Delhi Transport Corporation,423DOWN,2670
+403down,403down,5626,DTC,Delhi Transport Corporation,403DOWN,2600
+418adown,418adown,10365,DTC,Delhi Transport Corporation,418ADOWN,2596
+mc715up,mc715up,10630,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,MC715UP,2586
+440adown,440adown,5642,DTC,Delhi Transport Corporation,440ADOWN,2560
+628stldown,628stldown,674,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628STLDOWN,2542
+392down,392down,5621,DTC,Delhi Transport Corporation,392DOWN,2538
+247down,247down,5580,DTC,Delhi Transport Corporation,247DOWN,2524
+889down,889down,5816,DTC,Delhi Transport Corporation,889DOWN,2490
+125down,125down,5513,DTC,Delhi Transport Corporation,125DOWN,2472
+424up,424up,5983,DTC,Delhi Transport Corporation,424UP,2437
+774bdown,774bdown,1532,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,774BDOWN,2424
+974down,974down,10328,DTC,Delhi Transport Corporation,974DOWN,2421
+125up,125up,5047,DTC,Delhi Transport Corporation,125UP,2410
+832down,832down,5792,DTC,Delhi Transport Corporation,832DOWN,2389
+720up,720up,5272,DTC,Delhi Transport Corporation,720UP,2372
+440aup,440aup,5175,DTC,Delhi Transport Corporation,440AUP,2367
+34adown,34adown,5477,DTC,Delhi Transport Corporation,34ADOWN,2346
+208adown,208adown,10669,DTC,Delhi Transport Corporation,208ADOWN,2318
+970down,970down,5863,DTC,Delhi Transport Corporation,970DOWN,2314
+162down,162down,5532,DTC,Delhi Transport Corporation,162DOWN,2298
+990aup,990aup,5414,DTC,Delhi Transport Corporation,990AUP,2286
+247up,247up,5113,DTC,Delhi Transport Corporation,247UP,2286
+443up,443up,5177,DTC,Delhi Transport Corporation,443UP,2285
+794down,794down,5769,DTC,Delhi Transport Corporation,794DOWN,2274
+258spldown,258spldown,5585,DTC,Delhi Transport Corporation,258SPLDOWN,2262
+741down,741down,5754,DTC,Delhi Transport Corporation,741DOWN,2250
+540down,540down,5693,DTC,Delhi Transport Corporation,540DOWN,2235
+ml96up,ml96up,10620,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML96UP,2221
+143down,143down,1518,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,143DOWN,2218
+974up,974up,10253,DTC,Delhi Transport Corporation,974UP,2212
+774bup,774bup,1216,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,774BUP,2150
+939down,939down,5839,DTC,Delhi Transport Corporation,939DOWN,2136
+185down,185down,5550,DTC,Delhi Transport Corporation,185DOWN,2101
+116down,116down,5506,DTC,Delhi Transport Corporation,116DOWN,2099
+34aup,34aup,5011,DTC,Delhi Transport Corporation,34AUP,2094
+519down,519down,5675,DTC,Delhi Transport Corporation,519DOWN,2086
+818up,818up,5314,DTC,Delhi Transport Corporation,818UP,2085
+234adown,234adown,5575,DTC,Delhi Transport Corporation,234ADOWN,2067
+403up,403up,5159,DTC,Delhi Transport Corporation,403UP,2067
+910down,910down,5821,DTC,Delhi Transport Corporation,910DOWN,2061
+611up,611up,5248,DTC,Delhi Transport Corporation,611UP,2043
+182adown,182adown,5548,DTC,Delhi Transport Corporation,182ADOWN,2035
+8aup,8aup,5001,DTC,Delhi Transport Corporation,8AUP,2030
+939up,939up,5372,DTC,Delhi Transport Corporation,939UP,2010
+ymsup,ymsup,5427,DTC,Delhi Transport Corporation,YMS(+)UP,2010
+827up,827up,5321,DTC,Delhi Transport Corporation,827UP,1967
+348up,348up,5144,DTC,Delhi Transport Corporation,348UP,1965
+ml96down,ml96down,10444,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML96DOWN,1963
+182aup,182aup,5082,DTC,Delhi Transport Corporation,182AUP,1956
+208down,208down,10309,DTC,Delhi Transport Corporation,208DOWN,1912
+818down,818down,5781,DTC,Delhi Transport Corporation,818DOWN,1908
+540up,540up,5226,DTC,Delhi Transport Corporation,540UP,1905
+ymsdown,ymsdown,5894,DTC,Delhi Transport Corporation,YMS(-)DOWN,1903
+519up,519up,5208,DTC,Delhi Transport Corporation,519UP,1892
+443down,443down,5644,DTC,Delhi Transport Corporation,443DOWN,1873
+611down,611down,5715,DTC,Delhi Transport Corporation,611DOWN,1866
+307adown,307adown,5595,DTC,Delhi Transport Corporation,307ADOWN,1851
+259down,259down,5586,DTC,Delhi Transport Corporation,259DOWN,1838
+423up,423up,5167,DTC,Delhi Transport Corporation,423UP,1824
+522bup,522bup,10499,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,522BUP,1821
+311aup,311aup,1020,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,311AUP,1804
+181adown,181adown,5547,DTC,Delhi Transport Corporation,181ADOWN,1787
+729bdown,729bdown,1092,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,729BDOWN,1782
+953down,953down,5852,DTC,Delhi Transport Corporation,953DOWN,1778
+162up,162up,5066,DTC,Delhi Transport Corporation,162UP,1776
+775edown,775edown,816,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,775EDOWN,1763
+402up,402up,5158,DTC,Delhi Transport Corporation,402UP,1745
+982up,982up,5409,DTC,Delhi Transport Corporation,982UP,1736
+259up,259up,5119,DTC,Delhi Transport Corporation,259UP,1723
+521up,521up,5210,DTC,Delhi Transport Corporation,521UP,1723
+234aup,234aup,5108,DTC,Delhi Transport Corporation,234AUP,1720
+347down,347down,5609,DTC,Delhi Transport Corporation,347DOWN,1717
+516down,516down,5673,DTC,Delhi Transport Corporation,516DOWN,1699
+215down,215down,5991,DTC,Delhi Transport Corporation,215DOWN,1693
+181aup,181aup,5081,DTC,Delhi Transport Corporation,181AUP,1678
+522bdown2,522bdown2,10547,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,522BDOWN2,1669
+8adown,8adown,5467,DTC,Delhi Transport Corporation,8ADOWN,1637
+521down,521down,5677,DTC,Delhi Transport Corporation,521DOWN,1617
+910up,910up,5354,DTC,Delhi Transport Corporation,910UP,1600
+919down,919down,5993,DTC,Delhi Transport Corporation,919DOWN,1592
+212up,212up,5096,DTC,Delhi Transport Corporation,212UP,1588
+307aup,307aup,5128,DTC,Delhi Transport Corporation,307AUP,1581
+210down,210down,5558,DTC,Delhi Transport Corporation,210DOWN,1574
+970up,970up,5396,DTC,Delhi Transport Corporation,970UP,1566
+628stlup,628stlup,593,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628STLUP,1550
+827down,827down,5788,DTC,Delhi Transport Corporation,827DOWN,1547
+835lstlup,835lstlup,1371,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,835LSTLUP,1538
+807aup,807aup,885,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,807AUP,1537
+185up,185up,5084,DTC,Delhi Transport Corporation,185UP,1524
+982down,982down,5876,DTC,Delhi Transport Corporation,982DOWN,1503
+450down,450down,5651,DTC,Delhi Transport Corporation,450DOWN,1492
+850down,850down,697,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850DOWN,1485
+968up,968up,10341,DTC,Delhi Transport Corporation,968UP,1460
+352up,352up,10199,DTC,Delhi Transport Corporation,352UP,1433
+928down,928down,5832,DTC,Delhi Transport Corporation,928DOWN,1431
+794adown2,794adown2,10394,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,794ADOWN2,1428
+985down,985down,5878,DTC,Delhi Transport Corporation,985DOWN,1425
+953up,953up,5385,DTC,Delhi Transport Corporation,953UP,1415
+433adown,433adown,5640,DTC,Delhi Transport Corporation,433ADOWN,1414
+143up,143up,1300,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,143UP,1408
+210up,210up,5092,DTC,Delhi Transport Corporation,210UP,1404
+311adown,311adown,1489,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,311ADOWN,1396
+931down,931down,10203,DTC,Delhi Transport Corporation,931DOWN,1388
+775eup,775eup,150,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,775EUP,1378
+882adown,882adown,5813,DTC,Delhi Transport Corporation,882ADOWN,1372
+237down,237down,338,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,237DOWN,1359
+445aup,445aup,10316,DTC,Delhi Transport Corporation,445AUP,1352
+850up,850up,1713,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850UP,1349
+445adown,445adown,10379,DTC,Delhi Transport Corporation,445ADOWN,1322
+990adown,990adown,5881,DTC,Delhi Transport Corporation,990ADOWN,1309
+720down,720down,5739,DTC,Delhi Transport Corporation,720DOWN,1298
+981up,981up,1251,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981UP,1294
+456up,456up,613,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,456UP,1277
+928up,928up,5365,DTC,Delhi Transport Corporation,928UP,1254
+985up,985up,5411,DTC,Delhi Transport Corporation,985UP,1248
+456down,456down,1425,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,456DOWN,1243
+873down,873down,10380,DTC,Delhi Transport Corporation,873DOWN,1239
+978stldown,978stldown,4,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,978STLDOWN,1238
+516up,516up,5206,DTC,Delhi Transport Corporation,516UP,1237
+208up,208up,10323,DTC,Delhi Transport Corporation,208UP,1231
+237up,237up,2057,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,237UP,1229
+893down,893down,554,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,893DOWN,1223
+138down,138down,5522,DTC,Delhi Transport Corporation,138DOWN,1194
+138up,138up,5056,DTC,Delhi Transport Corporation,138UP,1180
+336up,336up,5138,DTC,Delhi Transport Corporation,336UP,1170
+711aup,711aup,5266,DTC,Delhi Transport Corporation,711AUP,1168
+450up,450up,5184,DTC,Delhi Transport Corporation,450UP,1164
+33aup,33aup,5008,DTC,Delhi Transport Corporation,33AUP,1162
+804up,804up,10298,DTC,Delhi Transport Corporation,804UP,1145
+39adown,39adown,5479,DTC,Delhi Transport Corporation,39ADOWN,1144
+833adown,833adown,1785,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,833ADOWN,1138
+319up,319up,5133,DTC,Delhi Transport Corporation,319UP,1129
+723down,723down,10367,DTC,Delhi Transport Corporation,723DOWN,1125
+39aup,39aup,5013,DTC,Delhi Transport Corporation,39AUP,1123
+890down,890down,819,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,890DOWN,1123
+981down,981down,927,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981DOWN,1121
+336down,336down,5605,DTC,Delhi Transport Corporation,336DOWN,1115
+971aup,971aup,5401,DTC,Delhi Transport Corporation,971AUP,1112
+433aup,433aup,5173,DTC,Delhi Transport Corporation,433AUP,1105
+154up,154up,5062,DTC,Delhi Transport Corporation,154UP,1097
+885up,885up,993,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885UP,1088
+882aup,882aup,5346,DTC,Delhi Transport Corporation,882AUP,1051
+711adown,711adown,5733,DTC,Delhi Transport Corporation,711ADOWN,1038
+803up,803up,5305,DTC,Delhi Transport Corporation,803UP,1020
+804down,804down,10228,DTC,Delhi Transport Corporation,804DOWN,1017
+873up,873up,10256,DTC,Delhi Transport Corporation,873UP,1016
+448bdown,448bdown,5650,DTC,Delhi Transport Corporation,448BDOWN,994
+931up,931up,10296,DTC,Delhi Transport Corporation,931UP,993
+893up,893up,1346,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,893UP,990
+807adown,807adown,746,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,807ADOWN,985
+319down,319down,5600,DTC,Delhi Transport Corporation,319DOWN,982
+723up,723up,10322,DTC,Delhi Transport Corporation,723UP,979
+356up,356up,10303,DTC,Delhi Transport Corporation,356UP,973
+890up,890up,1834,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,890UP,961
+243down,243down,10668,DTC,Delhi Transport Corporation,243DOWN,954
+962adown,962adown,5857,DTC,Delhi Transport Corporation,962ADOWN,952
+408up,408up,5162,DTC,Delhi Transport Corporation,408UP,941
+803down,803down,5772,DTC,Delhi Transport Corporation,803DOWN,938
+813down,813down,5777,DTC,Delhi Transport Corporation,813DOWN,935
+335down,335down,5604,DTC,Delhi Transport Corporation,335DOWN,933
+935down,935down,5835,DTC,Delhi Transport Corporation,935DOWN,926
+255up,255up,5116,DTC,Delhi Transport Corporation,255UP,914
+154down,154down,5528,DTC,Delhi Transport Corporation,154DOWN,912
+408down,408down,5629,DTC,Delhi Transport Corporation,408DOWN,908
+971adown,971adown,5868,DTC,Delhi Transport Corporation,971ADOWN,901
+146down,146down,5525,DTC,Delhi Transport Corporation,146DOWN,899
+191down,191down,5552,DTC,Delhi Transport Corporation,191DOWN,898
+347up,347up,5142,DTC,Delhi Transport Corporation,347UP,895
+19down,19down,5469,DTC,Delhi Transport Corporation,19DOWN,890
+146up,146up,5059,DTC,Delhi Transport Corporation,146UP,889
+885down,885down,811,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885DOWN,889
+235down,235down,5576,DTC,Delhi Transport Corporation,235DOWN,884
+356down,356down,10282,DTC,Delhi Transport Corporation,356DOWN,883
+780up,780up,1895,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,780UP,874
+794aup2,794aup2,10660,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,794AUP2,865
+801aup,801aup,394,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,801AUP,864
+961up,961up,1365,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,961UP,849
+833aup,833aup,1934,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,833AUP,845
+998down,998down,1655,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,998DOWN,841
+901clup,901clup,321,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901CLUP,836
+813up,813up,5310,DTC,Delhi Transport Corporation,813UP,812
+258splup,258splup,5118,DTC,Delhi Transport Corporation,258SPLUP,811
+776up,776up,547,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,776UP,806
+236extup,236extup,5111,DTC,Delhi Transport Corporation,236EXTUP,799
+998up,998up,1304,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,998UP,798
+219down,219down,5568,DTC,Delhi Transport Corporation,219DOWN,797
+523aup,523aup,1344,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,523AUP,796
+255down,255down,5583,DTC,Delhi Transport Corporation,255DOWN,789
+243up,243up,10667,DTC,Delhi Transport Corporation,243UP,786
+978stlup,978stlup,796,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,978STLUP,782
+236extdown,236extdown,5578,DTC,Delhi Transport Corporation,236EXTDOWN,781
+352down,352down,10242,DTC,Delhi Transport Corporation,352DOWN,780
+0740nsup,0740nsup,5451,DTC,Delhi Transport Corporation,0740(NS)UP,776
+33adown,33adown,5474,DTC,Delhi Transport Corporation,33ADOWN,772
+588lstldown,588lstldown,10639,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,588LSTLDOWN,768
+801adown,801adown,661,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,801ADOWN,762
+901cldown,901cldown,428,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901CLDOWN,762
+930down,930down,10230,DTC,Delhi Transport Corporation,930DOWN,761
+806down,806down,1555,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,806DOWN,755
+241down,241down,10352,DTC,Delhi Transport Corporation,241DOWN,738
+984aup,984aup,5410,DTC,Delhi Transport Corporation,984AUP,725
+628lstldown,628lstldown,2068,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628LSTLDOWN,707
+610aup,610aup,5246,DTC,Delhi Transport Corporation,610AUP,706
+212down,212down,5562,DTC,Delhi Transport Corporation,212DOWN,704
+858down,858down,172,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,858DOWN,700
+806up,806up,900,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,806UP,685
+824up,824up,1621,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824UP,684
+113extup,113extup,5034,DTC,Delhi Transport Corporation,113EXTUP,676
+793down,793down,10320,DTC,Delhi Transport Corporation,793DOWN,675
+306down,306down,5593,DTC,Delhi Transport Corporation,306DOWN,674
+140down,140down,5523,DTC,Delhi Transport Corporation,140DOWN,671
+392bdown,392bdown,5622,DTC,Delhi Transport Corporation,392BDOWN,670
+901adown,901adown,10511,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901ADOWN,665
+306up,306up,5126,DTC,Delhi Transport Corporation,306UP,662
+102up,102up,2125,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102UP,659
+989up,989up,1040,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,989UP,659
+962aup,962aup,5390,DTC,Delhi Transport Corporation,962AUP,658
+335up,335up,5137,DTC,Delhi Transport Corporation,335UP,652
+219up,219up,5101,DTC,Delhi Transport Corporation,219UP,648
+935up,935up,5368,DTC,Delhi Transport Corporation,935UP,636
+235up,235up,5109,DTC,Delhi Transport Corporation,235UP,630
+834up,834up,1564,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,834UP,627
+834down,834down,1433,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,834DOWN,626
+621up,621up,5253,DTC,Delhi Transport Corporation,621UP,620
+848down,848down,5798,DTC,Delhi Transport Corporation,848DOWN,619
+847down,847down,1635,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,847DOWN,613
+989down,989down,1045,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,989DOWN,608
+102down,102down,1329,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102DOWN,607
+567aup,567aup,5233,DTC,Delhi Transport Corporation,567AUP,597
+543down,543down,5695,DTC,Delhi Transport Corporation,543DOWN,596
+947up,947up,5378,DTC,Delhi Transport Corporation,947UP,592
+911down,911down,10359,DTC,Delhi Transport Corporation,911DOWN,589
+244down,244down,10666,DTC,Delhi Transport Corporation,244DOWN,584
+316up,316up,10339,DTC,Delhi Transport Corporation,316UP,580
+567adown,567adown,5700,DTC,Delhi Transport Corporation,567ADOWN,574
+113extdown,113extdown,5500,DTC,Delhi Transport Corporation,113EXTDOWN,572
+140up,140up,5057,DTC,Delhi Transport Corporation,140UP,569
+244up,244up,10670,DTC,Delhi Transport Corporation,244UP,568
+821up,821up,5317,DTC,Delhi Transport Corporation,821UP,567
+930up,930up,10374,DTC,Delhi Transport Corporation,930UP,566
+207up,207up,1735,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,207UP,565
+953stlup,953stlup,876,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,953STLUP,562
+901aup,901aup,10550,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901AUP,558
+953stldown,953stldown,1983,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,953STLDOWN,558
+19up,19up,5003,DTC,Delhi Transport Corporation,19UP,557
+207down,207down,897,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,207DOWN,554
+947down,947down,5845,DTC,Delhi Transport Corporation,947DOWN,550
+465adown,465adown,5935,DTC,Delhi Transport Corporation,465ADOWN,545
+835lstldown,835lstldown,2136,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,835LSTLDOWN,544
+824down,824down,170,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824DOWN,540
+124down,124down,5512,DTC,Delhi Transport Corporation,124DOWN,539
+879bdown,879bdown,5811,DTC,Delhi Transport Corporation,879BDOWN,539
+783up,783up,1000,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,783UP,538
+847up,847up,2050,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,847UP,537
+966extup,966extup,5394,DTC,Delhi Transport Corporation,966EXTUP,535
+879bup,879bup,5344,DTC,Delhi Transport Corporation,879BUP,528
+836stldown,836stldown,1926,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,836STLDOWN,520
+106adown,106adown,5494,DTC,Delhi Transport Corporation,106ADOWN,518
+716down,716down,10383,DTC,Delhi Transport Corporation,716DOWN,513
+972extup,972extup,2103,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,972EXTUP,512
+776down,776down,1081,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,776DOWN,507
+849stlup,849stlup,29,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,849STLUP,502
+724extup,724extup,5278,DTC,Delhi Transport Corporation,724EXTUP,496
+984adown,984adown,5877,DTC,Delhi Transport Corporation,984ADOWN,493
+780down,780down,1644,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,780DOWN,492
+913down,913down,1280,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,913DOWN,492
+716up,716up,10299,DTC,Delhi Transport Corporation,716UP,490
+124up,124up,5046,DTC,Delhi Transport Corporation,124UP,487
+88adown,88adown,2151,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,88ADOWN,486
+907down,907down,10257,DTC,Delhi Transport Corporation,907DOWN,483
+88aup,88aup,1238,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,88AUP,483
+765up,765up,5294,DTC,Delhi Transport Corporation,765UP,483
+911up,911up,10204,DTC,Delhi Transport Corporation,911UP,478
+621down,621down,5720,DTC,Delhi Transport Corporation,621DOWN,478
+199down,199down,5556,DTC,Delhi Transport Corporation,199DOWN,477
+885edown,885edown,10419,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885EDOWN,476
+193aup,193aup,1478,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,193AUP,474
+465aup,465aup,5934,DTC,Delhi Transport Corporation,465AUP,471
+105down,105down,5492,DTC,Delhi Transport Corporation,105DOWN,470
+840up,840up,10219,DTC,Delhi Transport Corporation,840UP,468
+323down,323down,5602,DTC,Delhi Transport Corporation,323DOWN,467
+353down,353down,10270,DTC,Delhi Transport Corporation,353DOWN,465
+161up,161up,1018,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161UP,459
+858up,858up,202,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,858UP,456
+323up,323up,5135,DTC,Delhi Transport Corporation,323UP,456
+929edown,929edown,10540,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,929EDOWN,449
+907up,907up,10185,DTC,Delhi Transport Corporation,907UP,449
+913up,913up,647,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,913UP,449
+840down,840down,10327,DTC,Delhi Transport Corporation,840DOWN,445
+948down,948down,5847,DTC,Delhi Transport Corporation,948DOWN,444
+793up,793up,10340,DTC,Delhi Transport Corporation,793UP,436
+229down,229down,5984,DTC,Delhi Transport Corporation,229DOWN,433
+885eup,885eup,10640,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885EUP,428
+807bdown,807bdown,10661,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,807BDOWN,426
+374down,374down,5616,DTC,Delhi Transport Corporation,374DOWN,425
+842down,842down,5795,DTC,Delhi Transport Corporation,842DOWN,422
+628lstlup,628lstlup,311,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628LSTLUP,421
+825adown,825adown,5786,DTC,Delhi Transport Corporation,825ADOWN,418
+784down,784down,1297,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,784DOWN,417
+229up,229up,5974,DTC,Delhi Transport Corporation,229UP,417
+169down,169down,5537,DTC,Delhi Transport Corporation,169DOWN,417
+316down,316down,10364,DTC,Delhi Transport Corporation,316DOWN,413
+130down,130down,5516,DTC,Delhi Transport Corporation,130DOWN,412
+842up,842up,5328,DTC,Delhi Transport Corporation,842UP,411
+83down,83down,10244,DTC,Delhi Transport Corporation,83DOWN,411
+153up,153up,1264,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,153UP,407
+740adown,740adown,5751,DTC,Delhi Transport Corporation,740ADOWN,403
+857down,857down,5801,DTC,Delhi Transport Corporation,857DOWN,402
+392bup,392bup,5155,DTC,Delhi Transport Corporation,392BUP,400
+83up,83up,10338,DTC,Delhi Transport Corporation,83UP,397
+580down,580down,5707,DTC,Delhi Transport Corporation,580DOWN,396
+523adown,523adown,312,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,523ADOWN,393
+825aup,825aup,5319,DTC,Delhi Transport Corporation,825AUP,393
+947adown,947adown,5846,DTC,Delhi Transport Corporation,947ADOWN,393
+105up,105up,5026,DTC,Delhi Transport Corporation,105UP,392
+743bup,743bup,2054,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,743BUP,391
+199up,199up,5090,DTC,Delhi Transport Corporation,199UP,390
+03down,03down,10176,DTC,Delhi Transport Corporation,03DOWN,389
+500up,500up,5195,DTC,Delhi Transport Corporation,500UP,388
+129stldown,129stldown,1872,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,129STLDOWN,388
+241up,241up,10370,DTC,Delhi Transport Corporation,241UP,387
+03up,03up,10278,DTC,Delhi Transport Corporation,03UP,387
+790aup,790aup,823,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,790AUP,385
+719down,719down,1313,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,719DOWN,382
+966extdown,966extdown,5861,DTC,Delhi Transport Corporation,966EXTDOWN,381
+975down,975down,5872,DTC,Delhi Transport Corporation,975DOWN,379
+353up,353up,10287,DTC,Delhi Transport Corporation,353UP,377
+129stlup,129stlup,1752,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,129STLUP,375
+400down,400down,5624,DTC,Delhi Transport Corporation,400DOWN,373
+100adown,100adown,5489,DTC,Delhi Transport Corporation,100ADOWN,372
+113aup,113aup,684,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,113AUP,372
+517down,517down,5674,DTC,Delhi Transport Corporation,517DOWN,369
+724extdown,724extdown,5745,DTC,Delhi Transport Corporation,724EXTDOWN,368
+821down,821down,5784,DTC,Delhi Transport Corporation,821DOWN,367
+465up,465up,5187,DTC,Delhi Transport Corporation,465UP,365
+447up,447up,5180,DTC,Delhi Transport Corporation,447UP,363
+114extdown,114extdown,5504,DTC,Delhi Transport Corporation,114EXTDOWN,363
+948up,948up,5380,DTC,Delhi Transport Corporation,948UP,362
+924down,924down,5830,DTC,Delhi Transport Corporation,924DOWN,353
+448bup,448bup,5183,DTC,Delhi Transport Corporation,448BUP,351
+848up,848up,5331,DTC,Delhi Transport Corporation,848UP,347
+119up,119up,5043,DTC,Delhi Transport Corporation,119UP,346
+790adown,790adown,1693,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,790ADOWN,346
+465down,465down,5654,DTC,Delhi Transport Corporation,465DOWN,345
+950up,950up,10236,DTC,Delhi Transport Corporation,950UP,340
+975up,975up,5405,DTC,Delhi Transport Corporation,975UP,339
+193adown,193adown,1654,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,193ADOWN,339
+412down,412down,808,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,412DOWN,337
+953lstldown,953lstldown,580,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,953LSTLDOWN,335
+ml06stldown,ml06stldown,10519,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML06STLDOWN,332
+333down,333down,5603,DTC,Delhi Transport Corporation,333DOWN,329
+106aup,106aup,5028,DTC,Delhi Transport Corporation,106AUP,327
+0729nsup,0729nsup,5450,DTC,Delhi Transport Corporation,0729(NS)UP,326
+174bstldown,174bstldown,1770,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,174BSTLDOWN,325
+333up,333up,5136,DTC,Delhi Transport Corporation,333UP,324
+120edown,120edown,10348,DTC,Delhi Transport Corporation,120EDOWN,319
+344down,344down,5608,DTC,Delhi Transport Corporation,344DOWN,317
+963down,963down,5859,DTC,Delhi Transport Corporation,963DOWN,314
+939lstlup,939lstlup,10645,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,939LSTLUP,314
+925down,925down,10355,DTC,Delhi Transport Corporation,925DOWN,312
+543up,543up,5228,DTC,Delhi Transport Corporation,543UP,310
+0729nsdown,0729nsdown,5910,DTC,Delhi Transport Corporation,0729(NS)DOWN,309
+953lstlup,953lstlup,518,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,953LSTLUP,308
+320down,320down,1232,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,320DOWN,308
+961down,961down,362,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,961DOWN,307
+349down,349down,5612,DTC,Delhi Transport Corporation,349DOWN,305
+447down,447down,5647,DTC,Delhi Transport Corporation,447DOWN,302
+950down,950down,10247,DTC,Delhi Transport Corporation,950DOWN,302
+217down,217down,1651,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,217DOWN,301
+818adown,818adown,2044,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,818ADOWN,301
+628down,628down,646,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628DOWN,298
+511astldown,511astldown,548,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,511ASTLDOWN,297
+951down,951down,5851,DTC,Delhi Transport Corporation,951DOWN,296
+743bdown,743bdown,870,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,743BDOWN,291
+517up,517up,5207,DTC,Delhi Transport Corporation,517UP,286
+0740nsdown,0740nsdown,5911,DTC,Delhi Transport Corporation,0740(NS)DOWN,285
+492up,492up,5193,DTC,Delhi Transport Corporation,492UP,283
+119down,119down,5509,DTC,Delhi Transport Corporation,119DOWN,282
+161down,161down,669,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161DOWN,281
+144stlup,144stlup,665,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,144STLUP,280
+770cdown,770cdown,1164,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,770CDOWN,280
+102adown,102adown,1825,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102ADOWN,276
+951up,951up,5384,DTC,Delhi Transport Corporation,951UP,275
+536up,536up,5222,DTC,Delhi Transport Corporation,536UP,273
+19adown,19adown,5470,DTC,Delhi Transport Corporation,19ADOWN,272
+114extup,114extup,5038,DTC,Delhi Transport Corporation,114EXTUP,272
+113adown,113adown,1225,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,113ADOWN,272
+934adown,934adown,10313,DTC,Delhi Transport Corporation,934ADOWN,270
+610adown,610adown,5713,DTC,Delhi Transport Corporation,610ADOWN,270
+174bstlup,174bstlup,1419,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,174BSTLUP,269
+929eup,929eup,10563,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,929EUP,268
+620up,620up,5252,DTC,Delhi Transport Corporation,620UP,268
+134up,134up,10319,DTC,Delhi Transport Corporation,134UP,265
+123up,123up,423,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,123UP,262
+260down,260down,616,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,260DOWN,261
+182acldown,182acldown,1070,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,182ACLDOWN,260
+569extdown,569extdown,5704,DTC,Delhi Transport Corporation,569EXTDOWN,259
+344up,344up,5141,DTC,Delhi Transport Corporation,344UP,256
+160up,160up,5065,DTC,Delhi Transport Corporation,160UP,255
+620down,620down,5719,DTC,Delhi Transport Corporation,620DOWN,252
+273down,273down,5590,DTC,Delhi Transport Corporation,273DOWN,251
+784up,784up,1743,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,784UP,250
+511astlup,511astlup,1099,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,511ASTLUP,249
+740aup,740aup,5284,DTC,Delhi Transport Corporation,740AUP,248
+970bdown,970bdown,5865,DTC,Delhi Transport Corporation,970BDOWN,247
+217up,217up,1256,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,217UP,247
+728aup,728aup,598,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,728AUP,247
+536down,536down,5689,DTC,Delhi Transport Corporation,536DOWN,246
+125extup,125extup,1675,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,125EXTUP,244
+355down,355down,5614,DTC,Delhi Transport Corporation,355DOWN,244
+963up,963up,5392,DTC,Delhi Transport Corporation,963UP,244
+451adown,451adown,5931,DTC,Delhi Transport Corporation,451ADOWN,243
+412up,412up,1985,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,412UP,243
+970bup,970bup,5398,DTC,Delhi Transport Corporation,970BUP,239
+770cup,770cup,899,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,770CUP,239
+120bdown,120bdown,5511,DTC,Delhi Transport Corporation,120BDOWN,236
+374up,374up,5149,DTC,Delhi Transport Corporation,374UP,235
+349up,349up,5145,DTC,Delhi Transport Corporation,349UP,232
+816bdown,816bdown,1602,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,816BDOWN,231
+949extup,949extup,5383,DTC,Delhi Transport Corporation,949EXTUP,230
+125extdown,125extdown,1941,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,125EXTDOWN,229
+318up,318up,10356,DTC,Delhi Transport Corporation,318UP,229
+156down,156down,1066,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,156DOWN,227
+765down,765down,5761,DTC,Delhi Transport Corporation,765DOWN,225
+ml06stlup,ml06stlup,10408,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,ML06STLUP,225
+817extdown,817extdown,845,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,817EXTDOWN,224
+876up,876up,5340,DTC,Delhi Transport Corporation,876UP,221
+728adown,728adown,2098,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,728ADOWN,221
+480up,480up,10222,DTC,Delhi Transport Corporation,480UP,220
+102aup,102aup,905,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102AUP,218
+500down,500down,5662,DTC,Delhi Transport Corporation,500DOWN,215
+0543ansup,0543ansup,5448,DTC,Delhi Transport Corporation,0543A(NS)UP,214
+807bup,807bup,10537,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,807BUP,213
+939lstldown,939lstldown,10564,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,939LSTLDOWN,212
+751down,751down,1706,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,751DOWN,212
+136aup,136aup,10567,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,136AUP,210
+0753nsdown,0753nsdown,5912,DTC,Delhi Transport Corporation,0753(NS)DOWN,209
+17up,17up,5002,DTC,Delhi Transport Corporation,17UP,208
+876down,876down,5807,DTC,Delhi Transport Corporation,876DOWN,208
+445up,445up,5179,DTC,Delhi Transport Corporation,445UP,205
+183down,183down,10279,DTC,Delhi Transport Corporation,183DOWN,205
+120eup,120eup,10240,DTC,Delhi Transport Corporation,120EUP,205
+724bdown3,724bdown3,10518,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,724BDOWN3,205
+818aup,818aup,889,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,818AUP,203
+910adown,910adown,5822,DTC,Delhi Transport Corporation,910ADOWN,202
+945up,945up,5995,DTC,Delhi Transport Corporation,945UP,202
+719up,719up,1877,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,719UP,200
+100aup,100aup,5023,DTC,Delhi Transport Corporation,100AUP,200
+136adown,136adown,10636,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,136ADOWN,200
+910aup,910aup,5355,DTC,Delhi Transport Corporation,910AUP,199
+17down,17down,5468,DTC,Delhi Transport Corporation,17DOWN,197
+822stlup,822stlup,1541,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,822STLUP,197
+0543ansdown,0543ansdown,10249,DTC,Delhi Transport Corporation,0543A(NS)DOWN,197
+934aup,934aup,10295,DTC,Delhi Transport Corporation,934AUP,196
+816bup,816bup,1115,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,816BUP,195
+bypassexpressup,bypassexpressup,5433,DTC,Delhi Transport Corporation,BYPASSEXPRESSUP,192
+949extdown,949extdown,5850,DTC,Delhi Transport Corporation,949EXTDOWN,192
+156up,156up,1973,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,156UP,192
+320up,320up,789,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,320UP,190
+905down,905down,10193,DTC,Delhi Transport Corporation,905DOWN,189
+357adown,357adown,5615,DTC,Delhi Transport Corporation,357ADOWN,189
+932down,932down,10291,DTC,Delhi Transport Corporation,932DOWN,188
+145down,145down,10375,DTC,Delhi Transport Corporation,145DOWN,188
+529up,529up,10187,DTC,Delhi Transport Corporation,529UP,188
+182aclup,182aclup,1604,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,182ACLUP,187
+445down,445down,5646,DTC,Delhi Transport Corporation,445DOWN,187
+588lstlup,588lstlup,10452,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,588LSTLUP,186
+260up,260up,1460,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,260UP,186
+751up,751up,134,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,751UP,184
+398down,398down,5623,DTC,Delhi Transport Corporation,398DOWN,184
+103stlup,103stlup,5025,DTC,Delhi Transport Corporation,103STLUP,183
+580up,580up,5240,DTC,Delhi Transport Corporation,580UP,182
+160down,160down,5531,DTC,Delhi Transport Corporation,160DOWN,181
+544aup,544aup,10226,DTC,Delhi Transport Corporation,544AUP,180
+103stldown,103stldown,5491,DTC,Delhi Transport Corporation,103STLDOWN,180
+0405nsdown,0405nsdown,5906,DTC,Delhi Transport Corporation,0405(NS)DOWN,180
+942down,942down,651,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,942DOWN,179
+906down,906down,10284,DTC,Delhi Transport Corporation,906DOWN,179
+973up,973up,10276,DTC,Delhi Transport Corporation,973UP,178
+817extup,817extup,1484,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,817EXTUP,177
+905stlup,905stlup,1957,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,905STLUP,177
+925up,925up,10263,DTC,Delhi Transport Corporation,925UP,177
+544adown,544adown,10251,DTC,Delhi Transport Corporation,544ADOWN,175
+233down,233down,10197,DTC,Delhi Transport Corporation,233DOWN,175
+bypassexpressdown,bypassexpressdown,5900,DTC,Delhi Transport Corporation,BYPASSEXPRESSDOWN,174
+134down,134down,10258,DTC,Delhi Transport Corporation,134DOWN,173
+318down,318down,10283,DTC,Delhi Transport Corporation,318DOWN,173
+145up,145up,10215,DTC,Delhi Transport Corporation,145UP,173
+147stlup,147stlup,478,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,147STLUP,172
+857up,857up,5334,DTC,Delhi Transport Corporation,857UP,172
+153down,153down,1379,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,153DOWN,172
+849stldown,849stldown,1952,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,849STLDOWN,171
+973down,973down,10382,DTC,Delhi Transport Corporation,973DOWN,170
+763down,763down,2052,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,763DOWN,169
+137aup,137aup,995,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,137AUP,168
+905up,905up,10350,DTC,Delhi Transport Corporation,905UP,168
+0405nsup,0405nsup,5445,DTC,Delhi Transport Corporation,0405(NS)UP,165
+981adown,981adown,1663,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981ADOWN,165
+400up,400up,5157,DTC,Delhi Transport Corporation,400UP,164
+741adown,741adown,5755,DTC,Delhi Transport Corporation,741ADOWN,164
+319adown,319adown,5601,DTC,Delhi Transport Corporation,319ADOWN,164
+906up,906up,10274,DTC,Delhi Transport Corporation,906UP,163
+817nstldown,817nstldown,118,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,817NSTLDOWN,162
+480down,480down,10223,DTC,Delhi Transport Corporation,480DOWN,162
+0753nsup,0753nsup,5452,DTC,Delhi Transport Corporation,0753(NS)UP,161
+506stldown,506stldown,5668,DTC,Delhi Transport Corporation,506STLDOWN,159
+808down,808down,5774,DTC,Delhi Transport Corporation,808DOWN,158
+239down,239down,512,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,239DOWN,155
+932up,932up,10218,DTC,Delhi Transport Corporation,932UP,154
+863down2,863down2,10646,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,863DOWN2,153
+114astlup,114astlup,1288,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,114ASTLUP,153
+992astlup,992astlup,10613,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,992ASTLUP,153
+921down,921down,5827,DTC,Delhi Transport Corporation,921DOWN,151
+624aup,624aup,5257,DTC,Delhi Transport Corporation,624AUP,151
+19bdown,19bdown,5471,DTC,Delhi Transport Corporation,19BDOWN,151
+273up,273up,5123,DTC,Delhi Transport Corporation,273UP,151
+319aup,319aup,5134,DTC,Delhi Transport Corporation,319AUP,151
+808up,808up,5307,DTC,Delhi Transport Corporation,808UP,148
+628up,628up,528,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,628UP,147
+611adown,611adown,5716,DTC,Delhi Transport Corporation,611ADOWN,147
+611aup,611aup,5249,DTC,Delhi Transport Corporation,611AUP,145
+824lnkstlup2,824lnkstlup2,10442,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824LNKSTLUP2,143
+gl91adown,gl91adown,10116,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,GL-91ADOWN,142
+610spldown,610spldown,10250,DTC,Delhi Transport Corporation,610SPLDOWN,142
+630down,630down,5725,DTC,Delhi Transport Corporation,630DOWN,141
+142up,142up,10190,DTC,Delhi Transport Corporation,142UP,140
+0901nsup,0901nsup,5453,DTC,Delhi Transport Corporation,0901(NS)UP,140
+451aup,451aup,5930,DTC,Delhi Transport Corporation,451AUP,139
+164down,164down,10195,DTC,Delhi Transport Corporation,164DOWN,139
+19aup,19aup,5004,DTC,Delhi Transport Corporation,19AUP,138
+763up,763up,844,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,763UP,138
+0419nsup,0419nsup,5446,DTC,Delhi Transport Corporation,0419(NS)UP,137
+624adown,624adown,5724,DTC,Delhi Transport Corporation,624ADOWN,135
+370down,370down,760,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,370DOWN,134
+962spldown,962spldown,10255,DTC,Delhi Transport Corporation,962SPLDOWN,133
+380down,380down,364,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,380DOWN,131
+512up,512up,5205,DTC,Delhi Transport Corporation,512UP,130
+142down,142down,10344,DTC,Delhi Transport Corporation,142DOWN,128
+942up,942up,2016,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,942UP,127
+0502nsup,0502nsup,5447,DTC,Delhi Transport Corporation,0502(NS)UP,126
+0943nsup,0943nsup,5456,DTC,Delhi Transport Corporation,0943(NS)UP,126
+0604nsdown,0604nsdown,5909,DTC,Delhi Transport Corporation,0604(NS)DOWN,126
+506stlup,506stlup,5201,DTC,Delhi Transport Corporation,506STLUP,124
+836lnkstlup,836lnkstlup,1569,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,836LNKSTLUP,123
+171stlup,171stlup,1521,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,171STLUP,123
+631down,631down,5726,DTC,Delhi Transport Corporation,631DOWN,122
+248up,248up,10169,DTC,Delhi Transport Corporation,248UP,122
+991astldown,991astldown,10504,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,991ASTLDOWN,122
+893adown,893adown,1017,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,893ADOWN,122
+172eup,172eup,10436,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172EUP,121
+824lnkstldown2,824lnkstldown2,10422,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824LNKSTLDOWN2,120
+398up,398up,5156,DTC,Delhi Transport Corporation,398UP,120
+0943nsdown,0943nsdown,5916,DTC,Delhi Transport Corporation,0943(NS)DOWN,119
+0omsnsup,0omsnsup,5458,DTC,Delhi Transport Corporation,0OMS(+)(NS)UP,119
+863up2,863up2,10397,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,863UP2,118
+775linkstlup,775linkstlup,10407,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,775LINKSTLUP,118
+962splup,962splup,10277,DTC,Delhi Transport Corporation,962SPLUP,117
+172edown,172edown,10481,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172EDOWN,116
+915down,915down,5824,DTC,Delhi Transport Corporation,915DOWN,114
+893aup,893aup,1110,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,893AUP,114
+449down,449down,10213,DTC,Delhi Transport Corporation,449DOWN,112
+941down,941down,5842,DTC,Delhi Transport Corporation,941DOWN,111
+248down,248down,10170,DTC,Delhi Transport Corporation,248DOWN,111
+gl91aup,gl91aup,10160,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,GL-91AUP,110
+992stlup,992stlup,1349,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,992STLUP,110
+947aup,947aup,5379,DTC,Delhi Transport Corporation,947AUP,107
+172aup,172aup,1627,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172AUP,105
+924up,924up,5363,DTC,Delhi Transport Corporation,924UP,105
+171stldown,171stldown,982,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,171STLDOWN,104
+991astlup,991astlup,10390,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,991ASTLUP,104
+850ltdup,850ltdup,2101,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850LTDUP,103
+912up,912up,5356,DTC,Delhi Transport Corporation,912UP,103
+825stlup2,825stlup2,10570,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,825STLUP2,102
+183up,183up,10301,DTC,Delhi Transport Corporation,183UP,101
+0omsnsdown,0omsnsdown,5918,DTC,Delhi Transport Corporation,0OMS(-)(NS)DOWN,99
+0604nsup,0604nsup,5449,DTC,Delhi Transport Corporation,0604(NS)UP,99
+239up,239up,1117,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,239UP,99
+137adown,137adown,1914,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,137ADOWN,99
+817nstlup,817nstlup,959,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,817NSTLUP,98
+218lstlup,218lstlup,10427,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,218LSTLUP,97
+850ltddown,850ltddown,1043,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850LTDDOWN,97
+512down,512down,5672,DTC,Delhi Transport Corporation,512DOWN,96
+0502nsdown,0502nsdown,5908,DTC,Delhi Transport Corporation,0502(NS)DOWN,95
+939stlup,939stlup,750,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,939STLUP,95
+809down,809down,5775,DTC,Delhi Transport Corporation,809DOWN,94
+211bup,211bup,5095,DTC,Delhi Transport Corporation,211BUP,94
+357aup,357aup,5148,DTC,Delhi Transport Corporation,357AUP,94
+148aup,148aup,139,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,148AUP,94
+218lstldown,218lstldown,10509,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,218LSTLDOWN,93
+981aup,981aup,284,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981AUP,93
+883bltddown,883bltddown,1571,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,883BLTDDOWN,93
+763adown,763adown,960,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,763ADOWN,92
+148adown,148adown,242,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,148ADOWN,90
+492down,492down,5660,DTC,Delhi Transport Corporation,492DOWN,88
+741stlup,741stlup,421,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,741STLUP,88
+824stlup,824stlup,1700,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824STLUP,88
+978ltdup,978ltdup,217,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,978LTDUP,86
+943stldown,943stldown,686,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,943STLDOWN,86
+0926nsdown,0926nsdown,5914,DTC,Delhi Transport Corporation,0926(NS)DOWN,86
+0926nsup,0926nsup,5454,DTC,Delhi Transport Corporation,0926(NS)UP,85
+167down,167down,10289,DTC,Delhi Transport Corporation,167DOWN,85
+712down,712down,1944,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,712DOWN,84
+0gl23nsdown,0gl23nsdown,5917,DTC,Delhi Transport Corporation,0GL-23(NS)DOWN,83
+921up,921up,5360,DTC,Delhi Transport Corporation,921UP,83
+921aextup,921aextup,10617,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,921AEXTUP,82
+923adown,923adown,1580,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,923ADOWN,82
+979aup,979aup,1067,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,979AUP,82
+912down,912down,5823,DTC,Delhi Transport Corporation,912DOWN,82
+979adown,979adown,176,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,979ADOWN,81
+449up,449up,10300,DTC,Delhi Transport Corporation,449UP,80
+981stlup,981stlup,1241,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981STLUP,80
+233up,233up,10384,DTC,Delhi Transport Corporation,233UP,80
+825stldown2,825stldown2,10584,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,825STLDOWN2,80
+957bdown,957bdown,10586,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,957BDOWN,79
+0114nsup,0114nsup,5439,DTC,Delhi Transport Corporation,0114(NS)UP,78
+0118extnsup,0118extnsup,5440,DTC,Delhi Transport Corporation,0118EXT(NS)UP,78
+172bdown,172bdown,10599,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172BDOWN,76
+211bdown,211bdown,5561,DTC,Delhi Transport Corporation,211BDOWN,75
+164up,164up,10366,DTC,Delhi Transport Corporation,164UP,74
+939stldown,939stldown,1030,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,939STLDOWN,74
+915up,915up,5357,DTC,Delhi Transport Corporation,915UP,73
+147stldown,147stldown,1174,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,147STLDOWN,72
+919stldown,919stldown,2026,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,919STLDOWN,71
+0236nsup,0236nsup,5443,DTC,Delhi Transport Corporation,0236(NS)UP,70
+822stldown,822stldown,787,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,822STLDOWN,70
+167up,167up,10285,DTC,Delhi Transport Corporation,167UP,68
+109stlup,109stlup,1315,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,109STLUP,68
+131adown2,131adown2,10590,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,131ADOWN2,68
+0901nsdown,0901nsdown,5913,DTC,Delhi Transport Corporation,0901(NS)DOWN,67
+792aup,792aup,207,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,792AUP,67
+945down,945down,5964,DTC,Delhi Transport Corporation,945DOWN,67
+115down,115down,5505,DTC,Delhi Transport Corporation,115DOWN,66
+966bup,966bup,5395,DTC,Delhi Transport Corporation,966BUP,66
+979lnkstlup,979lnkstlup,10611,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,979LNKSTLUP,66
+120bup,120bup,5045,DTC,Delhi Transport Corporation,120BUP,66
+850bdown,850bdown,10524,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850BDOWN,66
+355up,355up,5147,DTC,Delhi Transport Corporation,355UP,65
+763aup,763aup,1263,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,763AUP,65
+992astldown,992astldown,10409,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,992ASTLDOWN,64
+380up,380up,254,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,380UP,64
+724bup3,724bup3,10455,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,724BUP3,63
+615down,615down,5718,DTC,Delhi Transport Corporation,615DOWN,63
+dw4stldown,dw4stldown,10057,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,DW-4STLDOWN,63
+826linkstlup,826linkstlup,316,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,826LINKSTLUP,62
+569extup,569extup,5237,DTC,Delhi Transport Corporation,569EXTUP,62
+233stldown,233stldown,10201,DTC,Delhi Transport Corporation,233STLDOWN,62
+872stlup,872stlup,1652,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,872STLUP,61
+966bdown,966bdown,5862,DTC,Delhi Transport Corporation,966BDOWN,59
+776stlup,776stlup,408,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,776STLUP,58
+993down,993down,10,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,993DOWN,57
+921aextdown,921aextdown,10494,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,921AEXTDOWN,57
+102lstlup,102lstlup,10551,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102LSTLUP,55
+161adown,161adown,1002,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161ADOWN,54
+0gl23nsup,0gl23nsup,5457,DTC,Delhi Transport Corporation,0GL-23(NS)UP,54
+529spldown,529spldown,5685,DTC,Delhi Transport Corporation,529SPLDOWN,54
+161aup,161aup,1084,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161AUP,54
+114cstlup,114cstlup,2051,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,114CSTLUP,53
+941up,941up,5375,DTC,Delhi Transport Corporation,941UP,52
+131aup2,131aup2,10437,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,131AUP2,52
+174lstlup,174lstlup,65,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,174LSTLUP,51
+809up,809up,5308,DTC,Delhi Transport Corporation,809UP,50
+114astldown,114astldown,939,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,114ASTLDOWN,50
+836lnkstldown,836lnkstldown,1340,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,836LNKSTLDOWN,49
+19bup,19bup,5005,DTC,Delhi Transport Corporation,19BUP,48
+mc137up,mc137up,10501,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,MC137UP,47
+100extdown,100extdown,5488,DTC,Delhi Transport Corporation,100EXTDOWN,47
+850bup,850bup,10585,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,850BUP,47
+172adown,172adown,1136,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172ADOWN,47
+127down,127down,5514,DTC,Delhi Transport Corporation,127DOWN,47
+109adown,109adown,350,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,109ADOWN,46
+993up,993up,562,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,993UP,46
+233stlup,233stlup,10353,DTC,Delhi Transport Corporation,233STLUP,45
+378stlup,378stlup,1171,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,378STLUP,45
+108adown,108adown,10647,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,108ADOWN,44
+108aup,108aup,10598,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,108AUP,43
+790bdown,790bdown,25,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,790BDOWN,43
+0tmsnsup,0tmsnsup,5459,DTC,Delhi Transport Corporation,0TMS(+)(NS)UP,43
+112adown,112adown,861,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,112ADOWN,43
+615up,615up,5251,DTC,Delhi Transport Corporation,615UP,42
+115up,115up,5039,DTC,Delhi Transport Corporation,115UP,42
+191stlup2,191stlup2,10625,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,191STLUP2,42
+956down,956down,1072,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,956DOWN,41
+717stldown2,717stldown2,10505,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd., 717STLDOWN2,41
+044nsup,044nsup,5437,DTC,Delhi Transport Corporation,044(NS)UP,40
+0419nsdown,0419nsdown,5907,DTC,Delhi Transport Corporation,0419(NS)DOWN,39
+792adown,792adown,917,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,792ADOWN,38
+567bup2,567bup2,10458,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,567BUP2,38
+0261nsup,0261nsup,5444,DTC,Delhi Transport Corporation,0261(NS)UP,37
+0236nsdown,0236nsdown,5904,DTC,Delhi Transport Corporation,0236(NS)DOWN,37
+0261nsdown,0261nsdown,5905,DTC,Delhi Transport Corporation,0261(NS)DOWN,37
+mc137down,mc137down,10605,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,MC137DOWN,37
+169stlup3,169stlup3,10528,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,169STLUP3,37
+128stlup,128stlup,730,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,128STLUP,37
+0131nsup,0131nsup,5441,DTC,Delhi Transport Corporation,0131(NS)UP,36
+107stlup,107stlup,1940,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,107STLUP,36
+712up,712up,1086,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,712UP,35
+193stlup,193stlup,369,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,193STLUP,35
+gurgaontouttamnagartdown,gurgaontouttamnagartdown,10262,DTC,Delhi Transport Corporation,GURGAONTOUTTAMNAGAR(T)DOWN,35
+943lstlup,943lstlup,9,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,943LSTLUP,34
+610splup,610splup,10304,DTC,Delhi Transport Corporation,610SPLUP,34
+886adown,886adown,2004,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,886ADOWN,33
+370up,370up,366,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,370UP,33
+981stldown,981stldown,1160,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,981STLDOWN,33
+631up,631up,5259,DTC,Delhi Transport Corporation,631UP,33
+923aup,923aup,996,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,923AUP,33
+gurgaontokarolbaghdown,gurgaontokarolbaghdown,10357,DTC,Delhi Transport Corporation,GURGAONTOKAROLBAGHDOWN,32
+886aup,886aup,469,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,886AUP,32
+128stldown,128stldown,265,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,128STLDOWN,31
+998stldown2,998stldown2,10555,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,998STLDOWN2,31
+567bdown2,567bdown2,10635,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,567BDOWN2,31
+61down,61down,10220,DTC,Delhi Transport Corporation,61DOWN,30
+112aup,112aup,1590,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,112AUP,30
+072nsup,072nsup,5438,DTC,Delhi Transport Corporation,072(NS)UP,29
+824stldown,824stldown,1412,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,824STLDOWN,29
+102lstldown,102lstldown,10410,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102LSTLDOWN,29
+926adown,926adown,1534,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,926ADOWN,28
+317stldown,317stldown,738,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,317STLDOWN,28
+61up,61up,10200,DTC,Delhi Transport Corporation,61UP,27
+956up,956up,377,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,956UP,27
+dw4stlup,dw4stlup,10081,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,DW-4STLUP,26
+172bup,172bup,10457,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172BUP,26
+109stldown,109stldown,1852,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,109STLDOWN,25
+957bup,957bup,10525,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,957BUP,25
+109aup,109aup,2069,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,109AUP,24
+783adown2,783adown2,10608,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,783ADOWN2,24
+783aup2,783aup2,10496,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,783AUP2,24
+0929nsdown,0929nsdown,5915,DTC,Delhi Transport Corporation,0929(NS)DOWN,23
+775linkstldown,775linkstldown,10522,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,775LINKSTLDOWN,23
+127up,127up,5048,DTC,Delhi Transport Corporation,127UP,22
+979lnkstldown,979lnkstldown,10507,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,979LNKSTLDOWN,22
+715stldown2,715stldown2,10644,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,715STLDOWN2,22
+790bup,790bup,1459,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,790BUP,21
+567astlup2,567astlup2,10594,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,567ASTLUP2,21
+307stlup,307stlup,1073,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,307STLUP,21
+715stlup2,715stlup2,10406,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,715STLUP2,20
+708stlup,708stlup,1667,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,708STLUP,20
+147lstlup,147lstlup,887,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,147LSTLUP,20
+107stldown,107stldown,1252,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,107STLDOWN,20
+717stlup2,717stlup2,10557,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,717STLUP2,20
+100extup,100extup,5022,DTC,Delhi Transport Corporation,100EXTUP,20
+0tmsnsdown,0tmsnsdown,5919,DTC,Delhi Transport Corporation,0TMS(-)(NS)DOWN,20
+39stlup,39stlup,10314,DTC,Delhi Transport Corporation,39STLUP,19
+148stldown,148stldown,1122,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,148STLDOWN,19
+144stldown,144stldown,855,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,144STLDOWN,19
+741aup,741aup,5288,DTC,Delhi Transport Corporation,741AUP,19
+998stlup2,998stlup2,10596,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,998STLUP2,18
+badarpurbordertogurgaonup,badarpurbordertogurgaonup,10181,DTC,Delhi Transport Corporation,BADARPURBORDERTOGURGAONUP,18
+838adown2,838adown2,10497,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,838ADOWN2,18
+863adown2,863adown2,10512,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,863ADOWN2,18
+0929nsup,0929nsup,5455,DTC,Delhi Transport Corporation,0929(NS)UP,17
+148stlup,148stlup,673,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,148STLUP,17
+926aup,926aup,476,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,926AUP,17
+728lnkstldown,728lnkstldown,1913,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,728LNKSTLDOWN,17
+901stldown,901stldown,10489,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901STLDOWN,16
+012nsup,012nsup,5436,DTC,Delhi Transport Corporation,012(NS)UP,16
+117down,117down,10373,DTC,Delhi Transport Corporation,117DOWN,16
+728lnkstlup,728lnkstlup,78,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,728LNKSTLUP,16
+378stldown,378stldown,2039,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,378STLDOWN,15
+922down,922down,10308,DTC,Delhi Transport Corporation,922DOWN,13
+174lstldown,174lstldown,1244,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,174LSTLDOWN,13
+434stlup,434stlup,1219,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,434STLUP,13
+gurgaontoanandviharisbtdown,gurgaontoanandviharisbtdown,10360,DTC,Delhi Transport Corporation,GURGAONTOANANDVIHARISBTDOWN,13
+uttamnagarttogurgaonup,uttamnagarttogurgaonup,10252,DTC,Delhi Transport Corporation,UTTAMNAGAR(T)TOGURGAONUP,12
+886stlup,886stlup,235,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,886STLUP,12
+872stldown,872stldown,831,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,872STLDOWN,12
+karampuraterminaltobahadurgarhup,karampuraterminaltobahadurgarhup,10377,DTC,Delhi Transport Corporation,KARAMPURATERMINALTOBAHADURGARHUP,12
+karolbaghtogurgaonup,karolbaghtogurgaonup,5924,DTC,Delhi Transport Corporation,KAROLBAGHTOGURGAONUP,11
+gurgaontobadarpurborderdown,gurgaontobadarpurborderdown,10241,DTC,Delhi Transport Corporation,GURGAONTOBADARPURBORDERDOWN,11
+922up,922up,10266,DTC,Delhi Transport Corporation,922UP,11
+161stldown,161stldown,1790,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161STLDOWN,11
+102stlup,102stlup,248,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102STLUP,11
+962bdown,962bdown,5858,DTC,Delhi Transport Corporation,962BDOWN,10
+826linkstldown,826linkstldown,348,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,826LINKSTLDOWN,10
+anandviharisbttogurgaonup,anandviharisbttogurgaonup,10368,DTC,Delhi Transport Corporation,ANANDVIHARISBTTOGURGAONUP,10
+129lstldown,129lstldown,604,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,129LSTLDOWN,10
+120stldown,120stldown,247,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,120STLDOWN,10
+117up,117up,10306,DTC,Delhi Transport Corporation,117UP,10
+102stldown,102stldown,1,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,102STLDOWN,9
+graminmudrikaup,graminmudrikaup,5431,DTC,Delhi Transport Corporation,GRAMINMUDRIKA(+)UP,9
+493up,493up,5194,DTC,Delhi Transport Corporation,493UP,9
+818bup,818bup,1993,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,818BUP,9
+863aup2,863aup2,10445,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,863AUP2,8
+944stldown,944stldown,1262,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,944STLDOWN,8
+121down,121down,10331,DTC,Delhi Transport Corporation,121DOWN,8
+349aup,349aup,5146,DTC,Delhi Transport Corporation,349AUP,8
+193stldown,193stldown,990,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,193STLDOWN,8
+112stldown,112stldown,1461,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,112STLDOWN,7
+246down,246down,5579,DTC,Delhi Transport Corporation,246DOWN,7
+838aup2,838aup2,10560,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,838AUP2,7
+113stlup,113stlup,1047,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,113STLUP,7
+886stldown,886stldown,209,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,886STLDOWN,6
+39stldown,39stldown,10310,DTC,Delhi Transport Corporation,39STLDOWN,6
+819stlup2,819stlup2,10413,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,819STLUP2,6
+centralsecretariatcircularservice,centralsecretariatcircularservice,10474,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd., CENTRALSECRETARIATCIRCULARSERVICE,6
+919stlup,919stlup,632,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,919STLUP,6
+graminmudrikadown,graminmudrikadown,5898,DTC,Delhi Transport Corporation,GRAMINMUDRIKA(-)DOWN,6
+175stldown,175stldown,1841,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,175STLDOWN,6
+121up,121up,10194,DTC,Delhi Transport Corporation,121UP,6
+317stlup,317stlup,1970,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,317STLUP,5
+885stldown,885stldown,1044,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885STLDOWN,4
+161stlup,161stlup,1403,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,161STLUP,4
+792stldown,792stldown,1964,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,792STLDOWN,4
+112stlup,112stlup,67,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,112STLUP,4
+938bstldown,938bstldown,10638,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,938BSTLDOWN,4
+434stldown,434stldown,1463,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,434STLDOWN,4
+962lstldown,962lstldown,1203,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,962LSTLDOWN,4
+137stldown,137stldown,980,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,137STLDOWN,4
+bahadurgarhtokarampuraterminaldown,bahadurgarhtokarampuraterminaldown,10332,DTC,Delhi Transport Corporation,BAHADURGARHTOKARAMPURATERMINALDOWN,4
+gl22up,gl22up,5417,DTC,Delhi Transport Corporation,GL-22UP,4
+891stlup,891stlup,955,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,891STLUP,4
+173stlup,173stlup,2066,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,173STLUP,4
+776stldown,776stldown,287,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,776STLDOWN,4
+172stldown,172stldown,2112,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172STLDOWN,3
+962bup,962bup,5391,DTC,Delhi Transport Corporation,962BUP,3
+770astlup2,770astlup2,10632,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,770ASTLUP2,3
+147lstldown,147lstldown,326,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,147LSTLDOWN,3
+136lstlup,136lstlup,1063,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,136LSTLUP,3
+493down,493down,5661,DTC,Delhi Transport Corporation,493DOWN,3
+818bdown,818bdown,1159,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,818BDOWN,2
+172estldown,172estldown,10554,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172ESTLDOWN,2
+938bstlup,938bstlup,10508,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,938BSTLUP,2
+819stldown2,819stldown2,10470,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,819STLDOWN2,2
+120stlup,120stlup,72,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,120STLUP,2
+103lstldown,103lstldown,971,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,103LSTLDOWN,2
+833stlup,833stlup,10404,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,833STLUP,2
+349adown,349adown,5613,DTC,Delhi Transport Corporation,349ADOWN,2
+770astldown2,770astldown2,10387,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,770ASTLDOWN2,2
+307stldown,307stldown,611,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,307STLDOWN,2
+891stldown,891stldown,1085,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,891STLDOWN,2
+962astldown,962astldown,10536,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,962ASTLDOWN,2
+989aup,989aup,10622,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,989AUP,2
+806stlup,806stlup,2150,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,806STLUP,1
+113stldown,113stldown,1183,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,113STLDOWN,1
+103lstlup,103lstlup,206,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,103LSTLUP,1
+891lstlup,891lstlup,10607,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,891LSTLUP,1
+246up,246up,5112,DTC,Delhi Transport Corporation,246UP,1
+119lnkstldown,119lnkstldown,45,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,119LNKSTLDOWN,1
+990stlup2,990stlup2,10431,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,990STLUP2,1
+891lstldown,891lstldown,10561,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,891LSTLDOWN,1
+772astldown,772astldown,405,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,772ASTLDOWN,1
+172lstldown,172lstldown,1457,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172LSTLDOWN,1
+885stlup,885stlup,347,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,885STLUP,1
+172estlup,172estlup,10464,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,172ESTLUP,1
+879stldown,879stldown,10566,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,879STLDOWN,1
+175stlup,175stlup,2122,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,175STLUP,1
+s1stldown,s1stldown,10014,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,S-1STLDOWN,1
+136lstldown,136lstldown,14,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,136LSTLDOWN,1
+962astlup,962astlup,10546,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,962ASTLUP,1
+879stlup,879stlup,10583,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,879STLUP,1
+989adown,989adown,10447,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,989ADOWN,1
+gl22down,gl22down,5884,DTC,Delhi Transport Corporation,GL-22DOWN,1
+990stldown2,990stldown2,10424,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,990STLDOWN2,1
+833stldown,833stldown,10451,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,833STLDOWN,1
+630up,630up,5258,DTC,Delhi Transport Corporation,630UP,1
+901stlup,901stlup,10619,DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,901STLUP,1

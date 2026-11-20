@@ -325,35 +325,88 @@ Evidence file:
 | Merge suggestions | Candidate screening and schedule validation generated |
 | Split suggestions | Structural screening and direction-aware review generated |
 | Frequency suggestions | Schedule-based review flags and 10%/20% hypothetical scenario simulation completed across qualifying patterns |
+| Schedule activity analysis | Schedule-derived activity profiles generated for all 10 GTFS datasets; not passenger counts |
+| Observed passenger-count analysis | Partial Delhi ticketing analysis completed; other datasets pending |
+| Delhi passenger-schedule comparison | Route-hour comparison generated and reconciled; limited ticket coverage |
 | Operational changes | Not implemented |
 | Schedule-level baseline vs simulated comparison | Completed for all 10 datasets; hypothetical scenarios only |
 | Actual operational before/after measurement | Not completed; requires an approved operational plan and operational data |
 
-
 ## 7. Work still required
 
-The following items remain open. They require information or decisions
-that are not contained in the current GTFS schedule datasets.
+The following items remain open. The current evidence does not establish complete real-world passenger demand or operational outcomes across the ten datasets.
 
-1. **Passenger-demand validation:** Obtain passenger ridership or occupancy
-   observations before claiming balanced or overcrowded demand classification.
-2. **Scheduled-time verification:** Check suspicious trip durations and
-   stop-time gaps against source feeds or operational records. GTFS schedule
-   values alone do not establish actual travel time.
-3. **Operational route review:** Obtain agency review of merge and split
-   candidates, including route identity, agency, direction, timetable and
-   service-calendar context. Current candidate outputs are review suggestions,
-   not approved route changes.
-4. **Operational feasibility:** Obtain vehicle, driver, recovery-time,
-   transfer and demand constraints before designing an implementable
-   proposed timetable or route plan.
-5. **Operational before/after evaluation:** This remains pending until an
-   operationally feasible plan and suitable baseline/outcome data are available.
-   The completed frequency comparison is schedule-level simulation only.
+1. **Passenger-demand validation across datasets:** Partial observed ticketing evidence is available for Delhi (DIMTS and DTC). Suitable observed passenger-count data and verified route/time mappings are still required for the other datasets. The Delhi ticketing file has limited coverage and must not be treated as total network ridership. Do not classify routes as balanced or overcrowded using schedule proxies or incomplete ticket observations alone.
+2. **Scheduled-time verification:** Check suspicious trip durations and stop-time gaps against source feeds or operational records. GTFS schedule values alone do not establish actual travel time.
+3. **Operational route review:** Obtain agency review of merge and split candidates, including route identity, agency, direction, timetable and service-calendar context. Current candidate outputs are review suggestions, not approved route changes.
+4. **Operational feasibility:** Obtain vehicle, driver, recovery-time, transfer and demand constraints before designing an implementable proposed timetable or route plan.
+5. **Operational before/after evaluation:** This remains pending until an operationally feasible plan and suitable baseline/outcome data are available. The completed frequency comparison is schedule-level simulation only.
 
-Do not present hypothetical simulations or review candidates as implemented
-service improvements.
+Do not present hypothetical simulations or review candidates as implemented service improvements.
 
 ## 8. Evidence file inventory
 
 The accompanying inventory records 19 evidence entries, including file availability and row/column counts.
+
+## Partial Observed Passenger-Count Evidence — Delhi (October 2026)
+
+### Data scope
+An October 2026 Delhi bus e-ticketing dataset was analyzed separately from the GTFS schedule-derived features. The dataset contains 2,559,899 ticket records. Its passenger_count field represents recorded passengers per ticket record.
+
+The analysis mapped ticket route labels to GTFS route_long_name values only when the mapping was unique. It did not automatically assign ambiguous or unmatched route labels.
+
+### Validated route-hour observations
+- Source ticket records: 2,559,899
+- Source recorded passengers: 2,753,606
+- Uniquely mapped ticket records: 1,044,671
+- Recorded passengers in uniquely mapped records: 1,123,642
+- Uniquely mapped GTFS routes: 969
+- Agencies represented: Delhi Integrated Multi-Modal Transit System Ltd. (DIMTS) and Delhi Transport Corporation (DTC)
+- Date range: 2026-10-01 to 2026-10-31
+- Aggregated route-hour records: 194,790
+- Aggregated route-hour profiles: 13,635
+
+The mapped records account for 40.8% of records in this supplied ticket file. This is a file-mapping rate, not network coverage. The source has limited ticket coverage and must not be interpreted as a complete count of Delhi bus passengers.
+
+### Observed hourly pattern
+The highest recorded hourly passenger totals in the uniquely mapped records were:
+- 09:00 — 154,711
+- 08:00 — 140,418
+- 18:00 — 103,702
+- 19:00 — 97,616
+- 10:00 — 87,367
+
+These are observed ticketing-record patterns only. They do not establish total network demand, overcrowding, or vehicle occupancy.
+
+### Schedule comparison
+The observed ticket counts were compared with the Delhi bus GTFS schedule-activity profiles using GTFS route ID and hour.
+
+Output:
+- `external_data/delhi_ticketing_oct2026/delhi_route_hour_passenger_schedule_comparison.csv`
+
+Validation:
+- Comparison rows: 36,676
+- Schedule and ticket observations: 10,590
+- Schedule without ticket observations: 23,041
+- Ticket observations without schedule: 3,045
+- Duplicate route-hour keys: 0
+- Missing route IDs: 0
+- Missing hours: 0
+- Ticket-record reconciliation: 1,044,671 source and comparison records
+- Recorded-passenger reconciliation: 1,123,642 source and comparison passengers
+
+Null values in either side of the outer join indicate that the corresponding source has no matching record. They must not be interpreted as zero passengers or zero scheduled activity.
+
+### Additional summary outputs
+- `external_data/delhi_ticketing_oct2026/delhi_observed_hourly_passenger_summary.csv`
+- `external_data/delhi_ticketing_oct2026/delhi_observed_daily_passenger_summary.csv`
+- `external_data/delhi_ticketing_oct2026/delhi_observed_agency_passenger_summary.csv`
+
+### Limitations and milestone status
+This is partial observed passenger-count evidence for the Delhi dataset only. It does not validate passenger demand across all ten GTFS datasets. The other datasets still require suitable observed passenger-count sources and verified route/time mappings.
+
+The comparison is contextual: GTFS schedule profiles are schedule-derived patterns, not proof that every scheduled trip operated on the observed ticketing date. The ticket records are not a complete ridership census.
+
+No operational route changes or measured before/after operational outcomes are established by this analysis. Do not use these results to claim that routes are balanced or overcrowded.
+
+**Status:** Partial Delhi passenger-count analysis completed; passenger-demand validation across all datasets remains pending.
