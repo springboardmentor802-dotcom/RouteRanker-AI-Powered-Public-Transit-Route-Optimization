@@ -1,0 +1,40 @@
+validation,status
+kmeans_model.pkl exists,PASS
+kmeans_scaler.pkl exists,PASS
+dbscan_model.pkl exists,PASS
+dbscan_scaler.pkl exists,PASS
+random_forest_model.pkl exists,PASS
+xgboost_model.pkl exists,PASS
+tuned_random_forest_model.pkl exists,PASS
+tuned_xgboost_model.pkl exists,PASS
+K-Means validation records,PASS
+K-Means three clusters,PASS
+DBSCAN route records,PASS
+DBSCAN noise records identified,PASS
+Classification training records,PASS
+Classification validation records,PASS
+No training and validation route overlap,PASS
+Both classification models evaluated,PASS
+Selected model is XGBoost,PASS
+Selected threshold matches report,PASS
+Selected model accuracy verified,PASS
+Selected model precision verified,PASS
+Selected model recall verified,PASS
+Selected model f1_score verified,PASS
+Inference record count,PASS
+Inference routes unseen during training,PASS
+Inference matches validation route-hours,PASS
+Inference predictions match trained model,PASS
+Predicted overcrowding records,PASS
+Optimization record count,PASS
+No duplicate optimization route-hours,PASS
+Estimated passenger journeys retained,PASS
+No reduction in existing service slots,PASS
+Additional trip slot calculations,PASS
+Optimized occupancy calculations,PASS
+Optimized occupancy within assumed capacity,PASS
+Baseline simulated overcrowding records,PASS
+Optimized simulated overcrowding records,PASS
+Additional active trip slots,PASS
+Affected unique routes,PASS
+Comparison report change calculations,PASS

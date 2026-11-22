@@ -1,0 +1,125 @@
+
+ROUTERANKER - MILESTONE 3 FINAL REPORT
+
+WEEK 5: MODEL SELECTION AND TRAINING
+
+1. CLUSTERING MODELS
+
+K-Means and DBSCAN models were trained using
+scheduled route activity features.
+
+K-Means validation routes: 887
+K-Means validation silhouette score: 0.602
+
+DBSCAN analyzed routes: 4434
+
+K-Means was selected for route activity grouping.
+DBSCAN was retained for exploratory outlier analysis.
+
+DBSCAN was fitted on the full dataset and its
+existing comparison is not independent validation.
+
+2. CLASSIFICATION MODELS
+
+Random Forest and XGBoost were trained using
+simulation-based passenger overcrowding labels.
+
+Training records: 25323
+Validation records: 6329
+
+Grouped cross-validation and threshold tuning
+were performed using training data.
+
+Selected model: XGBoost
+Selected threshold: 0.85
+
+Cross-validation F1: 0.4147
+Validation accuracy: 0.9826
+Validation precision: 0.7955
+Validation recall: 0.4321
+Validation F1-score: 0.5600
+
+WEEK 6: INFERENCE AND OPTIMIZATION
+
+3. MODEL INFERENCE
+
+Inference records: 6329
+Unique held-out routes: 876
+Predicted balanced records: 6241
+Predicted overcrowded records: 88
+
+Potential overcrowding candidates were identified
+and additional service recommendations generated.
+
+4. ROUTE OPTIMIZATION
+
+Estimated passenger journeys:
+3,310,000
+
+Baseline active trip slots:
+113,046
+
+Optimized active trip slots:
+113,935
+
+Additional active trip slots: 889
+Affected unique routes: 438
+
+Baseline overcrowded records: 811
+Optimized overcrowded records: 0
+
+Baseline mean occupancy proxy:
+48.48%
+
+Optimized mean occupancy proxy:
+47.49%
+
+Baseline maximum occupancy proxy:
+153.03%
+
+Optimized maximum occupancy proxy:
+99.95%
+
+Trip frequency adjustment was selected as the
+optimization strategy.
+
+5. FINAL VALIDATION
+
+Total checks: 39
+Passed checks: 39
+Failed checks: 0
+
+6. LIMITATIONS
+
+Passenger demand is estimated using historical
+ridership and scheduled transit activity.
+
+Overcrowding labels are simulated, not measured
+onboard passenger occupancy.
+
+Bus capacity is assumed to be 60 passengers.
+
+Inference uses held-out validation routes rather
+than an independent external dataset.
+
+The selected model misses some simulated
+overcrowding cases and is not operationally validated.
+
+Optimization uses estimated passenger pressure
+rather than classification predictions alone.
+
+Fleet availability, operating cost and driver
+availability constraints are not included.
+
+Additional active trip slots do not represent
+the number of additional buses required.
+
+The simulated overcrowding reduction is achieved
+by allowing sufficient additional service slots.
+It does not establish actual real-world impact.
+
+7. CONCLUSION
+
+Milestone 3 feasible prototype implementation,
+model evaluation, inference, optimization and
+implemented consistency checks are completed.

@@ -1,0 +1,150 @@
+route_long_name,route_short_name,agency_id,route_type,route_id,trip_count,route_category,passenger_scope,route_length_km,minimum_trip_length_km,maximum_trip_length_km,average_trip_length_km,trips_analyzed,estimated_daily_passengers,reference_year,data_type,route_length_status
+Anjanapura 10th  Block ⇔ Depot-44 Anjanapura,D44-ANP10BLK,1,3,6229,31,Depot named,Included,0.097,0.097,0.097,0.097,31.0,1783.405172413793,2019-20,Estimated,Short route - Review
+Anjanapura 10th Block ⇔ Depot-44 Anjanapura,D44-ANP10,1,3,1818,107,Depot named,Included,0.102,0.091,0.102,0.097,107.0,6155.624304783092,2019-20,Estimated,Short route - Review
+Attibele Bus Stand ⇔ Hebbala Bridge,V-500DH,1,3,2216,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+BEML Layout 5th stage ⇔ Depot-21 BEML Layout,D21-BEML5,1,3,1289,152,Depot named,Included,0.104,0.104,0.104,0.104,152.0,8744.4382647386,2019-20,Estimated,Short route - Review
+BTL College ⇔ Vijayanagara Bus Station,V-600K,1,3,2226,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Banashankari Bus Station ⇔ Banashankari Bus Station,V-DIVYA DARSHANA-1A,1,3,8433,1,Other routes,Included,136.412,136.412,136.412,136.412,1.0,57.52919911012236,2019-20,Estimated,Long route - Review
+Banashankari Bus Station ⇔ Depot-20 Banashankari,D20-BSK,1,3,1674,81,Depot named,Included,0.25,0.25,0.25,0.25,81.0,4659.865127919911,2019-20,Estimated,Short route - Review
+Belenus Hospital ⇔ Depot-42 Gate  Arrival,342-H D42-BLH,1,3,6166,2,Depot named,Included,0.861,0.847,0.876,0.861,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+Bettanapalya ⇔ St Clare School,230-B SCS-BTPL,1,3,5344,2,Other routes,Included,0.722,0.718,0.727,0.722,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+Byrathi Bande ⇔ Depot-48 Byrathibande,D48-BYB,1,3,6088,96,Depot named,Included,0.239,0.239,0.258,0.248,96.0,5522.803114571747,2019-20,Estimated,Short route - Review
+CS-Jnanakshi Vidyaniketan School ⇔ CS-Jnanakshi Vidyaniketan School,JNSVS-1,1,3,6430,2,Other routes,Included,0.041,0.041,0.041,0.041,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-Jnanakshi Vidyaniketan School ⇔ CS-Jnanakshi Vidyaniketan School,JNSVS-4,1,3,5838,2,Other routes,Included,0.041,0.041,0.041,0.041,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-Jnanakshi Vidyaniketan School ⇔ CS-Jnanakshi Vidyaniketan School,JNSVS-5,1,3,5578,4,Other routes,Included,0.041,0.041,0.041,0.041,4.0,230.11679644048945,2019-20,Estimated,Short route - Review
+CS-Jnanakshi Vidyaniketan School ⇔ CS-Jnanakshi Vidyaniketan School,JNSVS-6,1,3,5440,2,Other routes,Included,0.041,0.041,0.041,0.041,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-Juggath Pharma ⇔ CS-St Benidict School,ST BEN-9,1,3,7779,2,Other routes,Included,0.609,0.609,0.609,0.609,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-KPTCL Office ⇔ CS-Kempegowda Bus Station,KPTCL-01,1,3,8296,4,Other routes,Included,0.836,0.836,0.836,0.836,4.0,230.11679644048945,2019-20,Estimated,Short route - Review
+CS-Sapthagiri Vidya Mandir ⇔ CS-Shaneshwara Swamy Temple Doddakannahalli,SVM-002,1,3,9305,2,Other routes,Included,0.86,0.86,0.86,0.86,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-St Benidict School ⇔ CS-Anchepalya,ST BEN-8,1,3,4115,2,Other routes,Included,0.648,0.648,0.648,0.648,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+CS-St Benidict School ⇔ CS-SDM Hospital Anchepalya,ST BEN-10,1,3,5774,1,Other routes,Included,0.79,0.79,0.79,0.79,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Carmelram Gate ⇔ Depot-42 Gate  Arrival,D42-CRG,1,3,5718,1,Depot named,Included,0.922,0.922,0.922,0.922,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Central Silk Board ⇔ Central Silk Board,V-DIVYA DARSHANA-1B,1,3,8432,1,Other routes,Included,154.306,154.306,154.306,154.306,1.0,57.52919911012236,2019-20,Estimated,Long route - Review
+Central Silk Board ⇔ Central Silk Board,V-DIVYA DHARSHANA-5,1,3,8525,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Chandra Layout ⇔ Chandra Layout 1st Stage,61-J CLO-CLO1,1,3,9198,1,Other routes,Included,0.704,0.704,0.704,0.704,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Chandra Layout ⇔ Depot-17 Chandra Layout,D17-CLO,1,3,1378,149,Depot named,Included,0.074,0.074,0.074,0.074,149.0,8571.850667408231,2019-20,Estimated,Short route - Review
+Channammanakere Achukattu ⇔ Kempegowda Bus Station,V-45G,1,3,6514,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+DEPOT-19 Gate ⇔ Depot-19 Electronic City,D19-D19G,1,3,9166,4,Depot named,Included,0.068,0.068,0.068,0.068,4.0,230.11679644048945,2019-20,Estimated,Short route - Review
+Deepanjalinagara ⇔ Depot-16 Deepanajalinagara,D16-DPJN,1,3,1110,111,Depot named,Included,0.023,0.023,0.023,0.023,111.0,6385.741101223582,2019-20,Estimated,Short route - Review
+Depot-02 Shanthinagara ⇔ Shanthinagara Bus Station,D2-SNBS,1,3,1001,172,Depot named,Included,0.26,0.26,0.26,0.26,172.0,9895.022246941046,2019-20,Estimated,Short route - Review
+Depot-03 Shanthinagara ⇔ Shanthinagara Bus Station,D3-SNBS,1,3,994,123,Depot named,Included,0.392,0.392,0.392,0.392,123.0,7076.09149054505,2019-20,Estimated,Short route - Review
+Depot-06 Gate ⇔ Depot-06 Indiranagara,D6-D6G,1,3,1788,139,Depot named,Included,0.057,0.057,0.057,0.057,139.0,7996.558676307008,2019-20,Estimated,Short route - Review
+Depot-09 Gate ⇔ Depot-09 Peenya,D09-D09G,1,3,8015,31,Depot named,Included,0.075,0.075,0.075,0.075,31.0,1783.405172413793,2019-20,Estimated,Short route - Review
+Depot-10 Gate ⇔ Depot-10 Hennuru,D10-D10GATE,1,3,7987,72,Depot named,Included,0.088,0.088,0.088,0.088,72.0,4142.10233592881,2019-20,Estimated,Short route - Review
+Depot-10 Gate ⇔ Depot-10 Hennuru,D10-D10GT,1,3,8717,105,Depot named,Included,0.088,0.088,0.088,0.088,105.0,6040.565906562848,2019-20,Estimated,Short route - Review
+Depot-10 Gate ⇔ Depot-23 Kalyana Nagara,D23-D10G,1,3,8919,3,Depot named,Included,0.913,0.898,0.913,0.908,3.0,172.5875973303671,2019-20,Estimated,Short route - Review
+Depot-12 Gate ⇔ Depot-12 Kengeri,D12-BSN,1,3,1276,62,Depot named,Included,0.208,0.208,0.208,0.208,62.0,3566.810344827586,2019-20,Estimated,Short route - Review
+Depot-12 Kengeri ⇔ Depot-12 Gate,D12G-D12,1,3,3969,59,Depot named,Included,0.208,0.208,0.208,0.208,59.0,3394.222747497219,2019-20,Estimated,Short route - Review
+Depot-13 Kathriguppe ⇔ Kadugodi Bus Station,V-500CA	   KDG-D13G,1,3,6091,0,Depot named,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Depot-14 Gate ⇔ Depot-14 RT Nagara,D14-D14G,1,3,7066,54,Depot named,Included,0.053,0.053,0.053,0.053,54.0,3106.576751946607,2019-20,Estimated,Short route - Review
+Depot-14 RT Nagara ⇔ RT Nagara Police Station,D14-RTN GGN,1,3,5965,6,Depot named,Included,0.417,0.417,0.417,0.417,6.0,345.1751946607342,2019-20,Estimated,Short route - Review
+Depot-20 Gate ⇔ Depot-20 Banashankari,D20-D20G,1,3,8695,4,Depot named,Included,0.043,0.043,0.043,0.043,4.0,230.11679644048945,2019-20,Estimated,Short route - Review
+Depot-22 Gate ⇔ Depot-22 Peenya,D22-D22G,1,3,7808,35,Depot named,Included,0.078,0.078,0.078,0.078,35.0,2013.5219688542825,2019-20,Estimated,Short route - Review
+Depot-24 Gate ⇔ Depot-24 ITI Layout,D24-D24G,1,3,1805,106,Depot named,Included,0.23,0.23,0.23,0.23,106.0,6098.09510567297,2019-20,Estimated,Short route - Review
+Depot-24 ITI Layout ⇔ KR Pura Railway Station,D24-KRPRS,1,3,9079,3,Depot named,Included,0.742,0.742,0.742,0.742,3.0,172.5875973303671,2019-20,Estimated,Short route - Review
+Depot-25 Gate ⇔ Depot-25 HSR Layout,D25-D25G,1,3,2108,116,Depot named,Included,0.053,0.053,0.181,0.109,116.0,6673.387096774193,2019-20,Estimated,Short route - Review
+Depot-27 Gate ⇔ Depot-27 Jigani,D27-D27G,1,3,3736,139,Depot named,Included,0.018,0.01,0.018,0.014,139.0,7996.558676307008,2019-20,Estimated,Short route - Review
+Depot-31 Gate ⇔ Depot-31 Summanahalli,D31-D31G,1,3,1111,127,Depot named,Included,0.085,0.085,0.085,0.085,127.0,7306.208286985539,2019-20,Estimated,Short route - Review
+Depot-31 Summanahalli ⇔ Summanahalli,SMH-D31,1,3,1126,110,Depot named,Included,0.599,0.599,0.763,0.633,110.0,6328.21190211346,2019-20,Estimated,Short route - Review
+Depot-34 Gate ⇔ Depot-34 Kottanur,D34-D34G,1,3,1803,159,Depot named,Included,0.17,0.17,0.171,0.17,159.0,9147.142658509456,2019-20,Estimated,Short route - Review
+Depot-35 Gate ⇔ Depot-35 Kannalli,D35-D35G,1,3,1113,145,Depot named,Included,0.009,0.009,0.009,0.009,145.0,8341.733870967742,2019-20,Estimated,Short route - Review
+Depot-36 Gate ⇔ Depot-36 Bidadi,D36-D36G,1,3,1296,127,Depot named,Included,0.063,0.055,0.063,0.059,127.0,7306.208286985539,2019-20,Estimated,Short route - Review
+Depot-38 Gate ⇔ Depot-38 Chikkanagamangala,D38-D38G,1,3,1494,160,Depot named,Included,0.152,0.152,0.152,0.152,160.0,9204.671857619578,2019-20,Estimated,Short route - Review
+Depot-40 Gate ⇔ Depot-40 Dasanapura,D40-D40G,1,3,9392,137,Depot named,Included,0.059,0.054,0.059,0.057,137.0,7881.500278086763,2019-20,Estimated,Short route - Review
+Depot-41 Gate ⇔ Depot-41 Gunjuru,D41-D41G,1,3,5778,118,Depot named,Included,0.152,0.149,0.152,0.151,118.0,6788.445494994438,2019-20,Estimated,Short route - Review
+Depot-42 Gate  Arrival ⇔ Depot-42 Kodathi,D42-D42G,1,3,6824,75,Depot named,Included,0.18,0.18,0.18,0.18,75.0,4314.6899332591765,2019-20,Estimated,Short route - Review
+Depot-43 Gate ⇔ Depot-43 Shivanapura,D43-D43G,1,3,3393,127,Depot named,Included,0.095,0.095,0.095,0.095,127.0,7306.208286985539,2019-20,Estimated,Short route - Review
+Depot-45 Gate ⇔ Depot-45 MS Palya,D45-D45G,1,3,1544,140,Depot named,Included,0.149,0.149,0.149,0.149,140.0,8054.08787541713,2019-20,Estimated,Short route - Review
+Depot-47 Gate ⇔ Depot-47 Manduru,D47-D47G,1,3,5803,11,Depot named,Included,0.096,0.096,0.096,0.096,11.0,632.821190211346,2019-20,Estimated,Short route - Review
+Depot-51 Sadaramangala Arrival ⇔ Depot-51 Sadaramangala,D51-D51G,1,3,5941,84,Depot named,Included,0.091,0.081,0.091,0.086,84.0,4832.452725250279,2019-20,Estimated,Short route - Review
+Depot-52 Gate Arrival ⇔ Depot-52 Huttanahalli,D52-D52G,1,3,7456,52,Depot named,Included,0.044,0.041,0.047,0.044,52.0,2991.5183537263624,2019-20,Estimated,Short route - Review
+Devanahalli New Bus Station ⇔ Depot-50 Devanahalli,D50-DVHNBS,1,3,2611,65,Depot named,Included,0.536,0.536,0.536,0.536,65.0,3739.397942157954,2019-20,Estimated,Short route - Review
+Devanahalli Old Bus Stand ⇔ Depot-50 Devanahalli,D50-DVHOBS,1,3,3217,102,Depot named,Included,0.274,0.274,0.274,0.274,102.0,5867.978309232481,2019-20,Estimated,Short route - Review
+Electronic City 378 ⇔ Depot-19 Electronic City,D19-ELCT,1,3,6254,16,Depot named,Included,0.173,0.173,0.173,0.173,16.0,920.4671857619576,2019-20,Estimated,Short route - Review
+Electronic City Wipro Main Gate ⇔ Basaveshwaranagara New Bus Stand,EXP NICE-6E,1,3,8110,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Electronic City Wipro Main Gate ⇔ Brigade Road,V-G-3,1,3,6471,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Electronic City Wipro Main Gate ⇔ Kempegowda Bus Station,V-360B KBS-ELCW,1,3,9551,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Electronic City ⇔ Depot-19 Electronic City,D19-ELC,1,3,1493,66,Depot named,Included,0.179,0.179,0.179,0.179,66.0,3796.927141268076,2019-20,Estimated,Short route - Review
+Gaviyappa Thimayya Layout ⇔ Poornaprajna Layout,45-D PPLO-GTLO,1,3,2740,2,Other routes,Included,0.718,0.718,0.718,0.718,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+Gunjuru ⇔ Depot-41 Gunjuru,D41-GNJR,1,3,2541,7,Depot named,Included,0.766,0.766,0.766,0.766,7.0,402.7043937708565,2019-20,Estimated,Short route - Review
+Hebbala Bridge ⇔ Banashankari Bus Station,V-501A,1,3,6013,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Hebbala Bridge ⇔ Depot-28 Hebbala,D28-HBLB,1,3,5481,166,Depot named,Included,0.275,0.141,0.409,0.275,166.0,9549.84705228031,2019-20,Estimated,Short route - Review
+Hosakote Bus Stand (Old) ⇔ Banashankari Bus Station,V-500CK BSK-HSK,1,3,7129,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+ITI Colony Gate ⇔ Depot-24 ITI Layout,D24-ITIG,1,3,6993,2,Depot named,Included,0.558,0.558,0.558,0.558,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+ITPL ⇔ Vijayanagara,V-500K,1,3,2102,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Jambu Savari Dinne ⇔ Depot-34 Kottanur,D34-JSD,1,3,7530,7,Depot named,Included,0.87,0.87,0.87,0.87,7.0,402.7043937708565,2019-20,Estimated,Short route - Review
+Jayanagara 4th T Block ⇔ Depot-04 Jayanagara,D4-JBS4T,1,3,3821,2,Depot named,Included,0.207,0.192,0.221,0.207,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+KR Pura Bus Stand ⇔ Depot-29 KR Puram,D29-KRPGH,1,3,2271,165,Depot named,Included,0.407,0.407,0.407,0.407,165.0,9492.317853170189,2019-20,Estimated,Short route - Review
+KSRTC-BAGALAKOTE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-BAGALKOTE-1,1,3,9177,10,KSRTC named,Excluded,449.045,449.035,449.055,449.045,10.0,,,,Long route - Review
+KSRTC-BALLARI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-BALLARI-1,1,3,9174,8,KSRTC named,Excluded,292.203,292.184,292.222,292.203,8.0,,,,Long route - Review
+KSRTC-CHIKKAMAGALURU BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-CHIKKAMAGALURU-2,1,3,9040,4,KSRTC named,Excluded,223.002,222.999,223.006,223.002,4.0,,,,Long route - Review
+KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-DAVANAGERE-1,1,3,9173,8,KSRTC named,Excluded,249.661,249.649,249.673,249.661,8.0,,,,Long route - Review
+KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC DAVANAGERE-1,1,3,9365,14,KSRTC named,Excluded,249.661,249.649,249.673,249.661,14.0,,,,Long route - Review
+KSRTC-DHARMASTHALA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-DHARMASTHALA-1,1,3,9035,8,KSRTC named,Excluded,260.729,260.71,260.747,260.729,8.0,,,,Long route - Review
+KSRTC-GADAGA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-GADAGA-1,1,3,9176,4,KSRTC named,Excluded,410.266,410.255,410.278,410.266,4.0,,,,Long route - Review
+KSRTC-HASSANA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HASSAN-1,1,3,9170,4,KSRTC named,Excluded,170.164,170.155,170.172,170.164,4.0,,,,Long route - Review
+KSRTC-HASSANA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC HASSAN-1,1,3,9388,22,KSRTC named,Excluded,162.806,162.778,162.835,162.806,22.0,,,,Long route - Review
+KSRTC-HAVERI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HAVERI-1,1,3,9178,4,KSRTC named,Excluded,317.898,317.886,317.909,317.898,4.0,,,,Long route - Review
+KSRTC-HORANADU BUS STATION ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HORANADU-1,1,3,9362,6,KSRTC named,Excluded,266.897,266.888,266.905,266.897,6.0,,,,Long route - Review
+KSRTC-HOSADURGA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HOSADURGA-1,1,3,9169,6,KSRTC named,Excluded,185.528,185.528,185.528,185.528,6.0,,,,Long route - Review
+KSRTC-HOSAPETE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HOSAPETE-1,1,3,9172,8,KSRTC named,Excluded,312.027,312.017,312.037,312.027,8.0,,,,Long route - Review
+KSRTC-HUBBALLI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HUBBALLI-1,1,3,9029,6,KSRTC named,Excluded,389.02,389.003,389.037,389.02,6.0,,,,Long route - Review
+KSRTC-HUMNABAD BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-HUMANABAD-1,1,3,9030,2,KSRTC named,Excluded,619.491,619.482,619.5,619.491,2.0,,,,Long route - Review
+KSRTC-KALABURAGI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-KALABURAGI-1,1,3,9026,8,KSRTC named,Excluded,560.086,560.078,560.095,560.086,8.0,,,,Long route - Review
+KSRTC-KOLLEGALA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-KOLLEGALA-1,1,3,9046,4,KSRTC named,Excluded,125.664,125.663,125.665,125.664,4.0,,,,Long route - Review
+KSRTC-KOLLEGALA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-KOLLEGALA-2,1,3,9033,10,KSRTC named,Excluded,127.558,127.555,127.562,127.558,10.0,,,,Long route - Review
+KSRTC-KOPPALA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-KOPPALA-1,1,3,9028,6,KSRTC named,Excluded,338.522,338.52,338.525,338.522,6.0,,,,Long route - Review
+KSRTC-KUKKE SUBRAMANYA ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-KUKKE SUBRAMANYA-1,1,3,9036,4,KSRTC named,Excluded,250.363,250.361,250.364,250.363,4.0,,,,Long route - Review
+KSRTC-MM HILS BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-MM HILS-1,1,3,9032,4,KSRTC named,Excluded,181.972,181.971,181.973,181.972,4.0,,,,Long route - Review
+KSRTC-MM HILS BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-MM HILS-2,1,3,9034,4,KSRTC named,Excluded,176.79,176.781,176.799,176.79,4.0,,,,Long route - Review
+KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-MYSORE H EXPRESS-1,1,3,9171,8,KSRTC named,Excluded,123.646,123.625,123.668,123.646,8.0,,,,Long route - Review
+KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-MYSORE-1,1,3,9022,8,KSRTC named,Excluded,128.591,128.59,128.592,128.591,8.0,,,,Long route - Review
+KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC MYSORE EXP-1,1,3,9389,14,KSRTC named,Excluded,123.646,123.625,123.668,123.646,14.0,,,,Long route - Review
+KSRTC-PAVAGADA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-PAVAGADA-1,1,3,9038,8,KSRTC named,Excluded,145.34,145.314,145.366,145.34,8.0,,,,Long route - Review
+KSRTC-RAICHUR BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-RAICHUR-1,1,3,9175,4,KSRTC named,Excluded,446.918,446.808,447.027,446.918,4.0,,,,Long route - Review
+KSRTC-SHIVAMOGGA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-SHIVAMOGGA-1,1,3,9185,4,KSRTC named,Excluded,261.972,261.955,261.989,261.972,4.0,,,,Long route - Review
+KSRTC-SHIVAMOGGA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC SHIVAMOGGA-1 (ASK),1,3,9391,22,KSRTC named,Excluded,261.249,261.226,261.272,261.249,22.0,,,,Long route - Review
+KSRTC-SHIVAMOGGA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC SHIVAMOGGA-2 (CTA),1,3,9390,22,KSRTC named,Excluded,290.599,290.582,290.617,290.599,22.0,,,,Long route - Review
+KSRTC-SHRUNGERI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-SHRUNGERI-1,1,3,9360,4,KSRTC named,Excluded,289.273,289.249,289.297,289.273,4.0,,,,Long route - Review
+KSRTC-SOMAVARAPETE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-SOMAVARAPETE-1,1,3,9037,8,KSRTC named,Excluded,208.967,208.958,208.977,208.967,8.0,,,,Long route - Review
+KSRTC-T NARASIPURA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-T NARASIPURA-1,1,3,9183,4,KSRTC named,Excluded,125.466,125.461,125.471,125.466,4.0,,,,Long route - Review
+KSRTC-TALIKOTE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-TALIKOTE-1,1,3,9358,4,KSRTC named,Excluded,461.554,461.551,461.556,461.554,4.0,,,,Long route - Review
+KSRTC-TURUVEKERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-TURUVEKERE-1,1,3,9039,8,KSRTC named,Excluded,112.315,112.269,112.361,112.315,8.0,,,,Long route - Review
+KSRTC-VIJAYAPURA BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-VIJAYAPURA-1,1,3,9024,12,KSRTC named,Excluded,501.936,501.88,501.992,501.936,12.0,,,,Long route - Review
+KSRTC-YADGIRI BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-YADGIRI-1,1,3,9027,4,KSRTC named,Excluded,515.472,515.463,515.481,515.472,4.0,,,,Long route - Review
+Kadugodi Bus Station ⇔ Kempegowda Bus Station,V-333E,1,3,2248,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kadugodi Bus Station ⇔ Mysore Road Bus Station,V-500KS,1,3,2205,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kalyananagara 302 ⇔ Depot-10 Hennuru,D10G-KLN 302,1,3,6562,8,Depot named,Included,0.517,0.517,0.517,0.517,8.0,460.2335928809789,2019-20,Estimated,Short route - Review
+Kalyananagara 80 feet Road ⇔ Depot-23 Kalyana Nagara,KLN-80FTRD,1,3,8098,1,Depot named,Included,0.317,0.317,0.317,0.317,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Kalyananagara ⇔ Depot-23 Kalyana Nagara,D23-KLN,1,3,1717,104,Depot named,Included,0.224,0.224,0.224,0.224,104.0,5983.036707452725,2019-20,Estimated,Short route - Review
+Kamakya Talkies ⇔ Depot-13 Kathriguppe,D13-KMK,1,3,2101,188,Depot named,Included,0.131,0.131,0.131,0.131,187.0,10815.489432703003,2019-20,Estimated,Short route - Review
+Kamakya Talkies ⇔ Shivajinagara Bus Station,V-13 SBS-D13G,1,3,2185,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kempegowda Bus Station ⇔ Depot-07 Subhashnagara,D7-KBS,1,3,1099,170,Depot named,Included,0.134,0.134,0.134,0.134,170.0,9779.9638487208,2019-20,Estimated,Short route - Review
+Kempegowda Bus Station ⇔ Kempegowda Bus Station,V-DIVYA DARSHANA-1,1,3,7309,1,Other routes,Included,118.534,118.534,118.534,118.534,1.0,57.52919911012236,2019-20,Estimated,Long route - Review
+Kempegowda Bus Station ⇔ Kempegowda Bus Station,V-DIVYA DARSHANA-2,1,3,8431,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kempegowda Bus Station ⇔ Kempegowda Bus Station,V-DIVYA DHARSHANA-5A,1,3,8798,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kempegowda International Airport ⇔ White Field Bus Station (Vydehi Hospital),KIA-6W,1,3,1700,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Kengeri Bus Station ⇔ Depot-37 Kengeri,D37-KGR,1,3,1119,135,Depot named,Included,0.098,0.098,0.098,0.098,135.0,7766.441879866518,2019-20,Estimated,Short route - Review
+Koramangala Bus Station ⇔ Depot-15 Koramangala,D15-KRM,1,3,1551,148,Depot named,Included,0.061,0.061,0.061,0.061,148.0,8514.321468298109,2019-20,Estimated,Short route - Review
+MS Palya ⇔ Depot-45 MS Palya,D45-MSP,1,3,6158,3,Depot named,Included,0.353,0.353,0.353,0.353,3.0,172.5875973303671,2019-20,Estimated,Short route - Review
+Mallasandra Bus Stand (Charging Point) ⇔ Bone Mill,253-J MLS-BNM,1,3,8069,1,Other routes,Included,0.562,0.562,0.562,0.562,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Mandur ⇔ Depot-47 Manduru,D47-MDR,1,3,2476,88,Depot named,Included,0.858,0.858,0.863,0.86,88.0,5062.569521690768,2019-20,Estimated,Short route - Review
+Mayohall ⇔ Army Public School Kamaraja Road,APS-MYH,1,3,7292,2,Other routes,Included,0.583,0.569,0.597,0.583,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+Mysore Road Bus Station ⇔ Deepanjalinagara,DPJN-MCTC,1,3,6929,3,Other routes,Included,0.824,0.817,0.824,0.822,3.0,172.5875973303671,2019-20,Estimated,Short route - Review
+Patalamma Temple ⇔ Depot-46 Sadenahalli,D46-PTML,1,3,2470,107,Depot named,Included,0.34,0.34,0.34,0.34,107.0,6155.624304783092,2019-20,Estimated,Short route - Review
+Poornaprajna Layout ⇔ Depot-33 Poornapragna layout,D33-PPLO,1,3,1575,171,Depot named,Included,0.109,0.105,0.109,0.107,171.0,9837.493047830923,2019-20,Estimated,Short route - Review
+Puttenahalli ⇔ Depot-11 Puttenahalli,D11-PTH,1,3,1188,134,Depot named,Included,0.109,0.097,0.109,0.104,134.0,7708.912680756395,2019-20,Estimated,Short route - Review
+Puttenahalli ⇔ Depot-30 Puttenahalli,D30-PTN,1,3,1556,132,Depot named,Included,0.282,0.282,0.284,0.283,132.0,7593.854282536151,2019-20,Estimated,Short route - Review
+RT Nagara Police Station ⇔ Depot-14 RT Nagara,D14-RTN,1,3,1568,92,Depot named,Included,0.337,0.337,0.415,0.372,92.0,5292.686318131257,2019-20,Estimated,Short route - Review
+Sanjay Gandhi Hospital ⇔ Depot-04 Jayanagara,D4-SGH,1,3,1675,138,Depot named,Included,0.243,0.24,0.246,0.243,138.0,7939.029477196885,2019-20,Estimated,Short route - Review
+Sanjay Gandhi Hospital ⇔ Jayanagara 9th Block (40th Cross),J9THB-SGH,1,3,8796,1,Other routes,Included,0.829,0.829,0.829,0.829,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Surya Nagara ⇔ Depot-32 Suryacity,D32-SRN,1,3,1497,148,Depot named,Included,0.114,0.114,0.114,0.114,148.0,8514.321468298109,2019-20,Estimated,Short route - Review
+Vinayaka Nagara Cross ⇔ Depot-43 Shivanapura,D43-VNC,1,3,7884,2,Depot named,Included,0.37,0.367,0.372,0.37,2.0,115.05839822024473,2019-20,Estimated,Short route - Review
+White Field Bus Station (Vydehi Hospital) ⇔ Depot-18 White Field,D18-WFTTMC,1,3,1692,118,Depot named,Included,0.121,0.121,0.121,0.121,118.0,6788.445494994438,2019-20,Estimated,Short route - Review
+White Field Bus Station (Vydehi Hospital) ⇔ White Field Bus Station (Vydehi Hospital),V-DIVYA DHARSHANA-1D,1,3,8522,0,Other routes,Included,,,,,,0.0,2019-20,Estimated,Length unavailable
+Yelahanka 5th Phase ⇔ Puttenahalli,PTH-YSTF5,1,3,7796,4,Other routes,Included,0.963,0.963,0.979,0.967,4.0,230.11679644048945,2019-20,Estimated,Short route - Review
+Yeshawanthapura Bus Station ⇔ Depot-08 Yeshawanthapura,D8-YBS,1,3,1655,157,Depot named,Included,0.114,0.106,0.114,0.111,157.0,9032.08426028921,2019-20,Estimated,Short route - Review
+Yeshawanthapura Bus Station ⇔ Depot-26 Yeshawanthapura,D26-YBS,1,3,1552,149,Depot named,Included,0.163,0.15,0.163,0.157,149.0,8571.850667408231,2019-20,Estimated,Short route - Review
+Yeshawanthapura Bus Station ⇔ Phoenix One Bengaluru West Apartment,YBS-POWA,1,3,8380,1,Other routes,Included,0.984,0.984,0.984,0.984,1.0,57.52919911012236,2019-20,Estimated,Short route - Review
+Yeshawanthapura New Railway Station ⇔ Yeshawanthapura Bus Station,YTTMC-YPRS,1,3,6313,5,Other routes,Included,0.924,0.924,0.98,0.935,5.0,287.6459955506118,2019-20,Estimated,Short route - Review
+Yeshawanthapura Railway Station ⇔ Yeshawanthapura Bus Station,90-E YBS-YRS,1,3,6676,31,Other routes,Included,0.709,0.709,0.722,0.715,31.0,1783.405172413793,2019-20,Estimated,Short route - Review

@@ -1,0 +1,22 @@
+validation,status
+Total clustering records,PASS
+No duplicate route IDs,PASS
+Clustering features are finite,PASS
+Clustering split record count,PASS
+No clustering route overlap,PASS
+All clustering routes retained,PASS
+Total classification records,PASS
+No duplicate route-hour records,PASS
+Classification features are finite,PASS
+Valid encoded labels,PASS
+Classification split record count,PASS
+No classification route overlap,PASS
+Both classes available in training,PASS
+Both classes available in validation,PASS
+All classification route-hours retained,PASS
+No KSRTC-named routes in passenger dataset,PASS
+route_density_heatmap.png exists,PASS
+hourly_ridership_curve.png exists,PASS
+overcrowding_distribution.png exists,PASS
+top_overcrowded_routes.png exists,PASS
+overcrowding_heatmap.png exists,PASS

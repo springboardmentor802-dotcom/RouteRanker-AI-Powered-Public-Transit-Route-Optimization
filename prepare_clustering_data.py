@@ -1,6 +1,6 @@
+
 import pandas as pd
 from pathlib import Path
-from sklearn.preprocessing import StandardScaler
 
 PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "data" / "processed"
@@ -9,11 +9,16 @@ REPORT_DIR = PROJECT_DIR / "reports"
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Load datasets
-route_df = pd.read_csv(DATA_DIR / "route_profile.csv")
-hourly_df = pd.read_csv(DATA_DIR / "hourly_route_profile.csv")
+routes = pd.read_csv(DATA_DIR / "route_profile.csv")
+hourly = pd.read_csv(DATA_DIR / "hourly_route_profile.csv")
 
-# Aggregate hourly activity for each route
-hourly_features = hourly_df.groupby("route_id").agg(
+# Prepare route information
+routes = routes.groupby("route_id", as_index=False).agg(
+    trip_count=("trip_count", "max")
+)
+
+# Aggregate hourly features
+hourly_features = hourly.groupby("route_id").agg(
     total_stop_events=("stop_event_count", "sum"),
     peak_hourly_events=("stop_event_count", "max"),
     average_hourly_events=("stop_event_count", "mean"),
@@ -21,16 +26,13 @@ hourly_features = hourly_df.groupby("route_id").agg(
 ).reset_index()
 
 # Merge route and hourly features
-feature_df = route_df[
-    ["route_id", "trip_count"]
-].merge(
+df = routes.merge(
     hourly_features,
     on="route_id",
     how="left"
 )
 
-# Fill missing hourly values
-feature_columns = [
+features = [
     "trip_count",
     "total_stop_events",
     "peak_hourly_events",
@@ -38,27 +40,22 @@ feature_columns = [
     "active_hours"
 ]
 
-feature_df[feature_columns] = feature_df[feature_columns].fillna(0)
+# Handle missing values
+df[features] = df[features].fillna(0)
 
-# Scale numerical features
-scaler = StandardScaler()
-scaled_values = scaler.fit_transform(feature_df[feature_columns])
+# Keep route ID as an identifier
+df = df[["route_id"] + features]
 
-scaled_df = pd.DataFrame(
-    scaled_values,
-    columns=feature_columns
+# Save features before scaling
+# Scaling is handled during model training
+df.to_csv(
+    REPORT_DIR / "clustering_prepared_data.csv",
+    index=False
 )
 
-# Keep route ID for identification, not as a model feature
-scaled_df.insert(0, "route_id", feature_df["route_id"])
-
-# Save prepared dataset
-output_file = REPORT_DIR / "clustering_prepared_data.csv"
-scaled_df.to_csv(output_file, index=False)
-
 print("Clustering dataset preparation completed!")
-print("Dataset shape:", scaled_df.shape)
-print("\nPrepared dataset:")
-print(scaled_df.head())
-print("\nFeature columns:", feature_columns)
-print("\nSaved to:", output_file)
+print("Dataset shape:", df.shape)
+print("Duplicate route IDs:", df["route_id"].duplicated().sum())
+print("Missing feature values:", df[features].isna().sum().sum())
+print("Raw numerical features saved successfully!")
+print(df.head())

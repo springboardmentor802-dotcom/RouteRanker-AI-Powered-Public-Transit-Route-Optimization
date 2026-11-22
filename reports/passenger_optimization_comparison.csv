@@ -1,0 +1,8 @@
+metric,baseline,optimized,change
+total_route_hour_records,31652.0,31652.0,0.0
+estimated_passenger_journeys,3310000.0,3310000.0,0.0
+active_trip_slots,113046.0,113935.0,889.0
+overcrowded_records,811.0,0.0,-811.0
+balanced_records,30841.0,31652.0,811.0
+mean_occupancy_proxy_percent,48.48468976259251,47.494375996848795,-0.9903137657437142
+maximum_occupancy_proxy_percent,153.02595745438057,99.95420694808905,-53.07175050629152
