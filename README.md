@@ -504,7 +504,7 @@ maxUploadSize = 500
 The configured upload limit is **500 MB**. Actual upload and processing
 limits may also depend on the deployment environment.
 
-## ⚠️ Important Notes and Limitations
+## ⚠️ Important Notes 
 
 -   GTFS primarily describes scheduled public-transit service; it does
     not by itself provide passenger counts or actual vehicle occupancy.
@@ -547,8 +547,5 @@ This makes the icon lookup independent of the original developer's
 computer.
 
 ------------------------------------------------------------------------
-
-::: {align="center"}
 **RouteRanker --- Understand routes. Analyze patterns. Explore better
 transit networks.**
-:::
