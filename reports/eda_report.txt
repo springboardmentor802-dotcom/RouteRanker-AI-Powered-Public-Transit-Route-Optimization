@@ -1,0 +1,47 @@
+RouteRanker - EDA Report
+========================
+
+Total routes analysed: 4434
+Routes with scheduled trips: 4416
+
+Top 10 routes by scheduled trip count:
+ route_id  trip_count
+     1576         398
+     1086         328
+     1100         318
+     1659         316
+     1133         310
+     1508         295
+     3451         290
+     1621         283
+     1101         279
+     1324         270
+
+Hourly stop-event totals:
+hour
+0        472
+1       1135
+2       1186
+3       1766
+4       9685
+5      44118
+6      78255
+7      94255
+8     112327
+9     113769
+10    100310
+11     98514
+12     85719
+13     73732
+14     84165
+15     99042
+16    104006
+17    103929
+18     96143
+19     79380
+20     71193
+21     57244
+22     25754
+23      4587
+
+Note: Stop events represent scheduled transit activity, not passenger counts.

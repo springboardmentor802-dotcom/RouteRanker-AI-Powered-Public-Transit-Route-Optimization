@@ -1,0 +1,62 @@
+
+ROUTERANKER - MILESTONE 2 FINAL REPORT
+
+1. EXPLORATORY DATA ANALYSIS
+
+Total routes: 4434
+Passenger route-hour records: 31652
+Estimated peak service hour: 8
+
+Simulated balanced records: 30841
+Simulated overcrowded records: 811
+
+2. DATA PREPROCESSING
+
+Clustering features: 5
+Classification features: 3
+
+Route IDs are retained as identifiers instead of
+numerical model features.
+
+K-Means scaling is fitted using training data only.
+Classification labels are encoded as 0 and 1.
+Tree-based classifiers do not require feature scaling.
+
+3. DATASET SPLITTING
+
+Clustering training records: 3547
+Clustering validation records: 887
+
+Classification training records: 25323
+Classification validation records: 6329
+
+Classification datasets are split by route to
+prevent route overlap.
+
+4. VALIDATION
+
+Total checks: 21
+Passed checks: 21
+Failed checks: 0
+
+5. LIMITATIONS
+
+Passenger estimates are based on historical BMTC
+ridership and scheduled transit activity.
+
+Overcrowding labels are simulated using an assumed
+bus capacity of 60 passengers.
+
+KSRTC-named routes are excluded from passenger
+estimation using a name-based screening method.
+
+Actual passenger demand and onboard occupancy
+have not been independently validated.
+
+DBSCAN was fitted on the full dataset, so its
+existing comparison is not independent validation.
+
+6. CONCLUSION
+
+Milestone 2 feasible prototype implementation and
+dataset consistency validation are completed.

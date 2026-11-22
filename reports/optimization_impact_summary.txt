@@ -1,0 +1,20 @@
+ROUTERANKER - HYPOTHETICAL OPTIMIZATION SCENARIO
+=======================================================
+
+Scenario assumptions:
+- High activity routes: 10% scheduled trip increase
+- Low activity routes: 10% scheduled trip reduction
+- Minimum one scheduled trip per route
+- Medium activity routes: no change
+
+Comparison:
+                 metric   baseline  proposed_scenario  change
+           total_routes    4434.00             4434.0    0.00
+        scheduled_trips   57836.00            57200.0 -636.00
+  estimated_stop_events 1540686.00          1539858.0 -828.00
+average_trips_per_route      13.04               12.9   -0.14
+
+Routes with changed trip counts: 2310
+Routes with unchanged trip counts: 2124
+
+IMPORTANT: This is a hypothetical schedule-based scenario. It does not establish actual passenger demand, overcrowding, service quality improvement, or real-world optimization impact.

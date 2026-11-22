@@ -1,0 +1,20 @@
+validation,status
+Total route count matches,PASS
+Original route IDs retained,PASS
+No duplicate route IDs,PASS
+Scheduled trip count matches,PASS
+No negative trip counts,PASS
+No duplicate route-hour records,PASS
+No missing hourly passenger estimates,PASS
+No negative hourly passenger estimates,PASS
+Included routes have valid estimates,PASS
+Excluded routes have no passenger estimates,PASS
+Excluded routes absent from hourly data,PASS
+All eligible active routes have hourly estimates,PASS
+Daily total matches historical reference,PASS
+Hourly total matches daily total,PASS
+Individual route passenger totals match,PASS
+Calculated route lengths are positive,PASS
+Missing route lengths correctly flagged,PASS
+Short route lengths correctly flagged,PASS
+Long route lengths correctly flagged,PASS

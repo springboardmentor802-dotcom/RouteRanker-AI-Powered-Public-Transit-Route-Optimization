@@ -1,0 +1,415 @@
+ROUTERANKER - FINAL ROUTE OVERLAP ANALYSIS
+=======================================================
+
+Total candidate route pairs: 27
+
+IMPORTANT DATA LIMITATION:
+This analysis uses scheduled GTFS trips and stop sequences. It does not contain passenger counts or actual overcrowding data.
+
+The results identify potential overlapping route variants. They do not confirm duplicate routes.
+
+-------------------------------------------------------
+Route pair: 2405 - 2408
+Route A: Arehalli ⇔ Kempegowda Bus Station (304-H)
+Route B: Arehalli ⇔ Kempegowda Bus Station (304-X)
+Shared stops: 95
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 4
+Route B scheduled trips: 3
+Route A departure windows: Direction 0: 07:35:00 - 21:20:00; Direction 1: 05:45:00 - 18:30:00
+Route B departure windows: Direction 0: 10:40:00 - 10:40:00; Direction 1: 08:00:00 - 12:55:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1098 - 995
+Route A: Attibele Bus Stand ⇔ Kempegowda Bus Station (V-360B)
+Route B: Attibele Bus Stand ⇔ Kempegowda Bus Station (KBS-3A)
+Shared stops: 90
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 87.445%
+Route A scheduled trips: 93
+Route B scheduled trips: 269
+Route A departure windows: Direction 0: 04:20:00 - 21:50:00; Direction 1: 05:30:00 - 22:30:00
+Route B departure windows: Direction 0: 02:45:00 - 23:15:00; Direction 1: 04:00:00 - 21:50:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1014 - 1019
+Route A: Kadugodi Bus Station ⇔ Kempegowda Bus Station (335-E)
+Route B: Kadugodi Bus Station ⇔ Kempegowda Bus Station (KBS-1I)
+Shared stops: 89
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 4
+Route B scheduled trips: 129
+Route A departure windows: Direction 0: 14:40:00 - 15:30:00; Direction 1: 09:55:00 - 11:10:00
+Route B departure windows: Direction 0: 04:30:00 - 21:40:00; Direction 1: 04:20:00 - 21:20:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 2703 - 5174
+Route A: Huskur ⇔ KR Market (Kalasipalya) (349)
+Route B: Huskur ⇔ KR Market (Kalasipalya) (349-D)
+Shared stops: 66
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 98.485%
+Route A scheduled trips: 6
+Route B scheduled trips: 6
+Route A departure windows: Direction 0: 09:35:00 - 16:35:00; Direction 1: 07:20:00 - 15:00:00
+Route B departure windows: Direction 0: 06:15:00 - 21:15:00; Direction 1: 05:00:00 - 19:05:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1013 - 2153
+Route A: Sarjapura ⇔ Kempegowda Bus Station (342-F)
+Route B: Sarjapura ⇔ Kempegowda Bus Station (V-342F)
+Shared stops: 86
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 88.08%
+Route A scheduled trips: 107
+Route B scheduled trips: 55
+Route A departure windows: Direction 0: 04:00:00 - 21:25:00; Direction 1: 04:15:00 - 22:35:00
+Route B departure windows: Direction 0: 05:00:00 - 18:50:00; Direction 1: 06:35:00 - 20:55:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1023 - 992
+Route A: Kadugodi Bus Station ⇔ Kempegowda Bus Station (KBS-1K)
+Route B: Kadugodi Bus Station ⇔ Kempegowda Bus Station (333-E)
+Shared stops: 75
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 76.27%
+Route A scheduled trips: 147
+Route B scheduled trips: 8
+Route A departure windows: Direction 0: 04:00:00 - 23:00:00; Direction 1: 04:00:00 - 23:00:00
+Route B departure windows: Direction 0: 06:50:00 - 18:00:00; Direction 1: 08:35:00 - 19:45:00
+Classification: Potential route variant - further review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1024 - 2261
+Route A: Kadugodi Bus Station ⇔ Central Silk Board (500-F)
+Route B: Kadugodi Bus Station ⇔ Central Silk Board (V-500F)
+Shared stops: 73
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 88.16%
+Route A scheduled trips: 114
+Route B scheduled trips: 204
+Route A departure windows: Direction 0: 05:35:00 - 21:40:00; Direction 1: 05:00:00 - 20:50:00
+Route B departure windows: Direction 0: 05:10:00 - 22:25:00; Direction 1: 05:00:00 - 23:10:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1460 - 1465
+Route A: Ullala Satelite Town ⇔ Kempegowda Bus Station (234-E)
+Route B: Ullala Satelite Town ⇔ Kempegowda Bus Station (234-EC)
+Shared stops: 51
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 62
+Route B scheduled trips: 12
+Route A departure windows: Direction 0: 05:25:00 - 21:30:00; Direction 1: 04:30:00 - 19:35:00
+Route B departure windows: Direction 0: 05:25:00 - 20:05:00; Direction 1: 06:15:00 - 21:05:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1299 - 6012
+Route A: Yelahanka 5th Phase ⇔ Kempegowda Bus Station (402-B)
+Route B: Yelahanka 5th Phase ⇔ Kempegowda Bus Station (402-D)
+Shared stops: 53
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 149
+Route B scheduled trips: 2
+Route A departure windows: Direction 0: 04:30:00 - 22:25:00; Direction 1: 04:55:00 - 21:15:00
+Route B departure windows: Direction 0: 20:45:00 - 20:45:00; Direction 1: 05:15:00 - 05:15:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1127 - 5801
+Route A: Malleshpalya New Bus Station(Vignananagar) ⇔ Kempegowda Bus Station (314-D)
+Route B: Malleshpalya New Bus Station(Vignananagar) ⇔ Kempegowda Bus Station (314-H)
+Shared stops: 50
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 98.0%
+Route A scheduled trips: 37
+Route B scheduled trips: 19
+Route A departure windows: Direction 0: 05:30:00 - 20:55:00; Direction 1: 05:45:00 - 21:30:00
+Route B departure windows: Direction 0: 06:35:00 - 21:30:00; Direction 1: 05:40:00 - 20:15:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1258 - 2849
+Route A: Kalyananagara 302 ⇔ KR Market (302-D)
+Route B: Kalyananagara 302 ⇔ KR Market (303-C)
+Shared stops: 49
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 98.97999999999999%
+Route A scheduled trips: 32
+Route B scheduled trips: 2
+Route A departure windows: Direction 0: 05:15:00 - 20:30:00; Direction 1: 05:15:00 - 21:00:00
+Route B departure windows: Direction 0: 11:45:00 - 11:45:00; Direction 1: 14:03:00 - 14:03:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1006 - 9215
+Route A: Shanthinagara Bus Station ⇔ KR Market (Kalasipalya) (KMT-SNBS)
+Route B: Shanthinagara Bus Station ⇔ KR Market (Kalasipalya) (SNBS-JBC-KMT)
+Shared stops: 6
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 20.0%
+Route A scheduled trips: 16
+Route B scheduled trips: 1
+Route A departure windows: Direction 0: 10:40:00 - 18:55:00; Direction 1: 06:30:00 - 14:15:00
+Route B departure windows: Direction 0: 10:35:00 - 10:35:00
+Classification: Potential route variant - further review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 4394 - 8295
+Route A: Byatarayana Doddy ⇔ Kempegowda Bus Station (365-E KBS-BTD)
+Route B: Byatarayana Doddy ⇔ Kempegowda Bus Station (365-DB)
+Shared stops: 41
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 1
+Route B scheduled trips: 10
+Route A departure windows: Direction 0: 06:15:00 - 06:15:00
+Route B departure windows: Direction 0: 06:00:00 - 20:10:00; Direction 1: 04:40:00 - 18:10:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 2262 - 4441
+Route A: Kuvempunagara Bus station (BTM Layout) ⇔ Kempegowda Bus Station (V-25A)
+Route B: Kuvempunagara Bus station (BTM Layout) ⇔ Kempegowda Bus Station (25)
+Shared stops: 41
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 2
+Route B scheduled trips: 10
+Route A departure windows: Direction 0: 15:10:00 - 15:10:00; Direction 1: 08:45:00 - 08:45:00
+Route B departure windows: Direction 0: 07:23:00 - 16:20:00; Direction 1: 10:05:00 - 17:25:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1072 - 2943
+Route A: Shri Vidhyanagara ⇔ Kempegowda Bus Station (43-E)
+Route B: Shri Vidhyanagara ⇔ Kempegowda Bus Station (43)
+Shared stops: 36
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 9
+Route B scheduled trips: 11
+Route A departure windows: Direction 0: 09:40:00 - 15:55:00; Direction 1: 08:50:00 - 16:50:00
+Route B departure windows: Direction 0: 07:10:00 - 18:20:00; Direction 1: 08:05:00 - 19:45:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1734 - 5796
+Route A: Attibele Bus Stand ⇔ Depot-41 Gate (328-H D41G-ATB)
+Route B: Depot-41 Gate ⇔ Attibele Bus Stand (328-H ATB-D41G)
+Shared stops: 31
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 6.45%
+Route A scheduled trips: 8
+Route B scheduled trips: 1
+Route A departure windows: Direction 0: 07:26:00 - 14:06:00; Direction 1: 17:10:00 - 17:10:00
+Route B departure windows: Direction 1: 08:31:00 - 08:31:00
+Classification: Potential route variant - further review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 2610 - 9148
+Route A: KR Market ⇔ Depot-45 Gate (266 D45G-MSP-KMT)
+Route B: KR Market ⇔ Depot-45 Gate (266-C D45G-KMT)
+Shared stops: 31
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 12
+Route B scheduled trips: 1
+Route A departure windows: Direction 0: 06:01:00 - 14:31:00; Direction 1: 10:30:00 - 18:35:00
+Route B departure windows: Direction 1: 10:30:00 - 10:30:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 8500 - 9495
+Route A: Doddaballapura Bus Stand ⇔ Kempegowda Bus Station (O EXP-285M)
+Route B: Doddaballapura Bus Stand ⇔ Kempegowda Bus Station (EXP Test AFCS)
+Shared stops: 15
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 61
+Route B scheduled trips: 2
+Route A departure windows: Direction 0: 06:00:00 - 20:15:00; Direction 1: 06:00:00 - 19:30:00
+Route B departure windows: Direction 0: 01:25:00 - 01:25:00; Direction 1: 01:32:00 - 01:32:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 2725 - 6545
+Route A: Sir M Visvesvaraya Terminal ⇔ Kempegowda Bus Station (300-MV)
+Route B: Sir M Visvesvaraya Terminal ⇔ Kempegowda Bus Station (V-300MV)
+Shared stops: 30
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 88.89%
+Route A scheduled trips: 227
+Route B scheduled trips: 167
+Route A departure windows: Direction 0: 04:15:00 - 23:45:00; Direction 1: 03:30:00 - 23:05:00
+Route B departure windows: Direction 0: 05:00:00 - 22:40:00; Direction 1: 05:15:00 - 23:20:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 9171 - 9389
+Route A: KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION (KSRTC-MYSORE H EXPRESS-1)
+Route B: KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION (V-KSRTC MYSORE EXP-1)
+Shared stops: 5
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 8
+Route B scheduled trips: 14
+Route A departure windows: Direction 0: 14:45:00 - 15:50:00; Direction 1: 14:55:00 - 16:00:00
+Route B departure windows: Direction 0: 05:50:00 - 06:25:00; Direction 1: 07:05:00 - 07:40:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 4153 - 5725
+Route A: BEL Layout Dasanapura ⇔ Nelamangala Bus Station (255-B NLM-BELT)
+Route B: BEL Layout Dasanapura ⇔ Nelamangala Bus Station (258-CB NMG-BEL LT)
+Shared stops: 8
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 1
+Route B scheduled trips: 4
+Route A departure windows: Direction 0: 08:55:00 - 08:55:00
+Route B departure windows: Direction 0: 08:45:00 - 15:45:00; Direction 1: 09:05:00 - 16:40:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 9173 - 9365
+Route A: KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION (KSRTC-DAVANAGERE-1)
+Route B: KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION (V-KSRTC DAVANAGERE-1)
+Shared stops: 14
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 8
+Route B scheduled trips: 14
+Route A departure windows: Direction 0: 15:25:00 - 16:30:00; Direction 1: 15:35:00 - 16:40:00
+Route B departure windows: Direction 0: 05:30:00 - 06:05:00; Direction 1: 05:40:00 - 06:15:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1138 - 5993
+Route A: Kempegowda Bus Station ⇔ Deepanjalinagara (KBS-DPJN)
+Route B: Deepanjalinagara ⇔ Kempegowda Bus Station (222-A KBS-DPJN)
+Shared stops: 10
+Stop overlap: 100.0%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 100.0%
+Route A scheduled trips: 2
+Route B scheduled trips: 4
+Route A departure windows: Direction 0: 12:25:00 - 18:00:00
+Route B departure windows: Direction 0: 11:55:00 - 11:55:00; Direction 1: 07:46:00 - 14:46:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 6146 - 6608
+Route A: Central Silk Board ⇔ Yeshawanthapura Bus Station (500-QD YBS-CSB)
+Route B: Central Silk Board ⇔ Yeshawanthapura Bus Station (500-BC YTTMC-MTK-CSB)
+Shared stops: 90
+Stop overlap: 98.9%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 98.91499999999999%
+Route A scheduled trips: 5
+Route B scheduled trips: 4
+Route A departure windows: Direction 0: 13:20:00 - 13:50:00; Direction 1: 09:50:00 - 11:10:00
+Route B departure windows: Direction 0: 06:51:00 - 14:15:00; Direction 1: 12:00:00 - 19:35:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 1741 - 9125
+Route A: Jeevanbheema Nagara ⇔ Central Silk Board (201-Q)
+Route B: Central Silk Board ⇔ Jeevanbheema Nagara (201-G CSB-JBN)
+Shared stops: 44
+Stop overlap: 97.78%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 97.825%
+Route A scheduled trips: 28
+Route B scheduled trips: 27
+Route A departure windows: Direction 0: 06:45:00 - 20:20:00; Direction 1: 07:30:00 - 19:55:00
+Route B departure windows: Direction 0: 09:20:00 - 19:35:00; Direction 1: 08:25:00 - 20:40:00
+Classification: High-priority overlap candidate - manual review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 2696 - 5638
+Route A: Kalyananagara Bus Stand ⇔ Shivajinagara Bus Station (293 SBS-LGP-KLN)
+Route B: Shivajinagara Bus Station ⇔ Kalyananagara Bus Stand (293 KLN-LGP-SBS)
+Shared stops: 30
+Stop overlap: 96.77%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 5.97%
+Route A scheduled trips: 5
+Route B scheduled trips: 17
+Route A departure windows: Direction 0: 12:05:00 - 20:35:00; Direction 1: 08:16:00 - 14:07:00
+Route B departure windows: Direction 0: 06:06:00 - 14:16:00; Direction 1: 06:45:00 - 20:50:00
+Classification: Potential route variant - further review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+
+-------------------------------------------------------
+Route pair: 5907 - 5928
+Route A: Kadugodi Bus Station ⇔ Depot-51 Sadaramangala Arrival (D51-KDG)
+Route B: Kadugodi Bus Station ⇔ Depot-51 Sadaramangala Arrival (D51G-KDG)
+Shared stops: 25
+Stop overlap: 96.15%
+Best sequence similarity: 100.0%
+Average multiple-trip similarity: 93.47999999999999%
+Route A scheduled trips: 53
+Route B scheduled trips: 32
+Route A departure windows: Direction 0: 07:41:00 - 15:42:00; Direction 1: 10:40:00 - 19:20:00
+Route B departure windows: Direction 0: 07:06:00 - 15:26:00; Direction 1: 11:20:00 - 19:05:00
+Classification: Potential route variant - further review
+Recommendation: Review stop sequences, timings, service details and route operations. Do not merge automatically.
+

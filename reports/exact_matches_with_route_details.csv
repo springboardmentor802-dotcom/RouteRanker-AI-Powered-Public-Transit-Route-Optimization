@@ -1,0 +1,28 @@
+route_a,route_b,shared_stops,overlap_percentage,forward_sequence_similarity,reverse_sequence_similarity,best_sequence_similarity,route_a_name,route_a_short_name,route_a_trip_count,route_b_name,route_b_short_name,route_b_trip_count
+2405,2408,95,100.0,100.0,2.08,100.0,Arehalli ⇔ Kempegowda Bus Station,304-H,4,Arehalli ⇔ Kempegowda Bus Station,304-X,3
+1098,995,90,100.0,100.0,2.13,100.0,Attibele Bus Stand ⇔ Kempegowda Bus Station,V-360B,93,Attibele Bus Stand ⇔ Kempegowda Bus Station,KBS-3A,269
+6146,6608,90,98.9,100.0,2.17,100.0,Central Silk Board ⇔ Yeshawanthapura Bus Station,500-QD YBS-CSB,5,Central Silk Board ⇔ Yeshawanthapura Bus Station,500-BC YTTMC-MTK-CSB,4
+1014,1019,89,100.0,100.0,2.13,100.0,Kadugodi Bus Station ⇔ Kempegowda Bus Station,335-E,4,Kadugodi Bus Station ⇔ Kempegowda Bus Station,KBS-1I,129
+1013,2153,86,100.0,100.0,2.27,100.0,Sarjapura ⇔ Kempegowda Bus Station,342-F,107,Sarjapura ⇔ Kempegowda Bus Station,V-342F,55
+1023,992,75,100.0,100.0,2.5,100.0,Kadugodi Bus Station ⇔ Kempegowda Bus Station,KBS-1K,147,Kadugodi Bus Station ⇔ Kempegowda Bus Station,333-E,8
+1024,2261,73,100.0,100.0,2.63,100.0,Kadugodi Bus Station ⇔ Central Silk Board,500-F,114,Kadugodi Bus Station ⇔ Central Silk Board,V-500F,204
+2703,5174,66,100.0,100.0,2.78,100.0,Huskur ⇔ KR Market (Kalasipalya),349,6,Huskur ⇔ KR Market (Kalasipalya),349-D,6
+1299,6012,53,100.0,100.0,3.57,100.0,Yelahanka 5th Phase ⇔ Kempegowda Bus Station,402-B,149,Yelahanka 5th Phase ⇔ Kempegowda Bus Station,402-D,2
+1460,1465,51,100.0,100.0,3.45,100.0,Ullala Satelite Town ⇔ Kempegowda Bus Station,234-E,62,Ullala Satelite Town ⇔ Kempegowda Bus Station,234-EC,12
+1127,5801,50,100.0,100.0,3.85,100.0,Malleshpalya New Bus Station(Vignananagar) ⇔ Kempegowda Bus Station,314-D,37,Malleshpalya New Bus Station(Vignananagar) ⇔ Kempegowda Bus Station,314-H,19
+1258,2849,49,100.0,100.0,3.7,100.0,Kalyananagara 302 ⇔ KR Market,302-D,32,Kalyananagara 302 ⇔ KR Market,303-C,2
+1741,9125,44,97.78,100.0,4.35,100.0,Jeevanbheema Nagara ⇔ Central Silk Board,201-Q,28,Central Silk Board ⇔ Jeevanbheema Nagara,201-G CSB-JBN,27
+4394,8295,41,100.0,100.0,2.44,100.0,Byatarayana Doddy ⇔ Kempegowda Bus Station,365-E KBS-BTD,1,Byatarayana Doddy ⇔ Kempegowda Bus Station,365-DB,10
+2262,4441,41,100.0,100.0,4.55,100.0,Kuvempunagara Bus station (BTM Layout) ⇔ Kempegowda Bus Station,V-25A,2,Kuvempunagara Bus station (BTM Layout) ⇔ Kempegowda Bus Station,25,10
+1072,2943,36,100.0,100.0,5.0,100.0,Shri Vidhyanagara ⇔ Kempegowda Bus Station,43-E,9,Shri Vidhyanagara ⇔ Kempegowda Bus Station,43,11
+2610,9148,31,100.0,100.0,3.23,100.0,KR Market ⇔ Depot-45 Gate,266 D45G-MSP-KMT,12,KR Market ⇔ Depot-45 Gate,266-C D45G-KMT,1
+1734,5796,31,100.0,100.0,3.23,100.0,Attibele Bus Stand ⇔ Depot-41 Gate,328-H D41G-ATB,8,Depot-41 Gate ⇔ Attibele Bus Stand,328-H ATB-D41G,1
+2696,5638,30,96.77,100.0,5.56,100.0,Kalyananagara Bus Stand ⇔ Shivajinagara Bus Station,293 SBS-LGP-KLN,5,Shivajinagara Bus Station ⇔ Kalyananagara Bus Stand,293 KLN-LGP-SBS,17
+2725,6545,30,100.0,100.0,5.88,100.0,Sir M Visvesvaraya Terminal ⇔ Kempegowda Bus Station,300-MV,227,Sir M Visvesvaraya Terminal ⇔ Kempegowda Bus Station,V-300MV,167
+5907,5928,25,96.15,100.0,6.25,100.0,Kadugodi Bus Station ⇔ Depot-51 Sadaramangala Arrival,D51-KDG,53,Kadugodi Bus Station ⇔ Depot-51 Sadaramangala Arrival,D51G-KDG,32
+8500,9495,15,100.0,100.0,12.5,100.0,Doddaballapura Bus Stand ⇔ Kempegowda Bus Station,O EXP-285M,61,Doddaballapura Bus Stand ⇔ Kempegowda Bus Station,EXP Test AFCS,2
+9173,9365,14,100.0,100.0,11.11,100.0,KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-DAVANAGERE-1,8,KSRTC-DAVANAGERE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC DAVANAGERE-1,14
+1138,5993,10,100.0,100.0,10.0,100.0,Kempegowda Bus Station ⇔ Deepanjalinagara,KBS-DPJN,2,Deepanjalinagara ⇔ Kempegowda Bus Station,222-A KBS-DPJN,4
+4153,5725,8,100.0,100.0,12.5,100.0,BEL Layout Dasanapura ⇔ Nelamangala Bus Station,255-B NLM-BELT,1,BEL Layout Dasanapura ⇔ Nelamangala Bus Station,258-CB NMG-BEL LT,4
+1006,9215,6,100.0,100.0,16.67,100.0,Shanthinagara Bus Station ⇔ KR Market (Kalasipalya),KMT-SNBS,16,Shanthinagara Bus Station ⇔ KR Market (Kalasipalya),SNBS-JBC-KMT,1
+9171,9389,5,100.0,100.0,33.33,100.0,KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,KSRTC-MYSORE H EXPRESS-1,8,KSRTC-MYSORE BUS STAND ⇔ KSRTC-BENGALURU BUS STATION,V-KSRTC MYSORE EXP-1,14
