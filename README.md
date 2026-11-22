@@ -1,4 +1,3 @@
-::: {align="center"}
 # RouteRanker
 
 ### AI-Powered Public Transit Route Optimization
