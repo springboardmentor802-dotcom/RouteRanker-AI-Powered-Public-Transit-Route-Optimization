@@ -108,9 +108,9 @@ Random Forest     3
 telangana_opendata_gtfs_tgsrtc_08_february_2026                   EVALUATED              207.0             207.0                      0.0            7.0  4.0  19.666667  0.714976  0.691724
 ```
 
-Saved-model inference smoke-test rows: **3,173**.
+Validation prediction rows: **3,173** across nine eligible datasets. All 3,173 validation route IDs had predictions. After joining predictions to raw, unscaled target values, **2,981** routes were evaluable; **192** were excluded because their raw target values were missing.
 
-Inference scope limitation: Ahmedabad's new-route prediction file contains holdout routes only. The other eight full-dataset prediction files include both training and validation routes; their training-route predictions are in-sample and must not be described as unseen-route generalization.
+Inference scope limitation: Ahmedabad's prediction file contains 128 validation routes only. The other eight full-dataset prediction files contain both training and validation routes. Across all nine files, 15,341 prediction rows are present; predictions for training routes are in-sample and must not be described as unseen-route generalization. Model validation metrics are based only on validation routes with usable raw targets.
 
 ## 3. Optimization screening
 
@@ -326,8 +326,9 @@ Evidence file:
 | Split suggestions | Structural screening and direction-aware review generated |
 | Frequency suggestions | Schedule-based review flags and 10%/20% hypothetical scenario simulation completed across qualifying patterns |
 | Schedule activity analysis | Schedule-derived activity profiles generated for all 10 GTFS datasets; not passenger counts |
-| Observed passenger-count analysis | Delhi ticketing analysis completed for 969 uniquely mapped routes in the `bus` feed; other nine datasets were not passenger-validated and are outside the current passenger-analysis scope |
-| Delhi passenger-schedule comparison | Route-hour comparison generated and reconciled; limited ticket coverage |
+| Original-source passenger-count audit | No actual passenger-count field identified in the original GTFS source files across the 10 datasets; passenger-demand validation is unavailable under the current source-only scope |
+| Supplemental Delhi ticketing comparison | Separately sourced ticketing analysis retained as supplemental evidence; not passenger data contained in the original GTFS feed and not part of the current source-only analysis |
+| Supplemental Delhi passenger-demand modelling | Chronological route-hour prediction experiment evaluated using recorded ticket passengers; Delhi only, supplemental external data |
 | Operational changes | Not implemented |
 | Schedule-level baseline vs simulated comparison | Completed for all 10 datasets; hypothetical scenarios only |
 | Actual operational before/after measurement | Not completed; requires an approved operational plan and operational data |
@@ -336,7 +337,7 @@ Evidence file:
 
 The following items remain open. The current evidence does not establish complete real-world passenger demand or operational outcomes across the ten datasets.
 
-1. **Passenger-demand validation across datasets:** Observed ticketing evidence is available for 969 uniquely mapped Delhi `bus` routes (DIMTS and DTC). Passenger validation for the other nine datasets has not been performed and is outside the current scope. The Delhi ticketing file has limited coverage and must not be treated as total network ridership. Do not classify routes as balanced or overcrowded using schedule proxies or incomplete ticket observations alone.
+1. **Passenger-demand validation:** The audit of the original source files across all 10 GTFS datasets did not identify actual passenger-count fields. The `wheelchair_boarding` field in Kochi is accessibility information, not passenger counts. A separately sourced October 2026 Delhi ticketing dataset has now been analyzed as supplemental evidence. It must not be represented as data contained in the original GTFS feed. Passenger-count validation from the original GTFS sources remains unavailable for all 10 datasets, and equivalent observed passenger data has not yet been established for the other nine datasets.
 2. **Scheduled-time verification:** Check suspicious trip durations and stop-time gaps against source feeds or operational records. GTFS schedule values alone do not establish actual travel time.
 3. **Operational route review:** Obtain agency review of merge and split candidates, including route identity, agency, direction, timetable and service-calendar context. Current candidate outputs are review suggestions, not approved route changes.
 4. **Operational feasibility:** Obtain vehicle, driver, recovery-time, transfer and demand constraints before designing an implementable proposed timetable or route plan.
@@ -346,13 +347,13 @@ Do not present hypothetical simulations or review candidates as implemented serv
 
 ## 8. Evidence file inventory
 
-The accompanying inventory records 23 evidence entries, including file availability and row/column counts.
+The accompanying inventory records 30 evidence entries, including file availability and row/column counts.
 
-## Partial Observed Passenger-Count Evidence â€” Delhi (October 2026)
+## Supplemental External-Data Analysis: Delhi Ticketing (October 2026)
 
 ### Data scope and dataset identity
 
-An October 2026 Delhi bus e-ticketing dataset was analyzed separately from GTFS schedule-derived features. The supplied source contains 2,559,899 ticket records. Its `passenger_count` field represents recorded passengers per ticket record.
+**Scope clarification:** This is a supplemental analysis of a separately supplied external ticketing file. It is not passenger-count data contained in the original GTFS source datasets and does not satisfy the original-source passenger-count requirement. The October 2026 Delhi bus e-ticketing source contains 2,559,899 ticket records. Its `passenger_count` field represents recorded passengers per ticket record.
 
 The relevant GTFS feed is the `bus` dataset. Its `agency.txt` identifies two agencies: Delhi Integrated Multi-Modal Transit System Ltd. (DIMTS) and Delhi Transport Corporation (DTC). This feed is distinct from the separately maintained `delhi-dtc-20feb19` GTFS dataset.
 
@@ -372,7 +373,7 @@ Ticket route labels were mapped to GTFS `route_long_name` values only when the m
 
 The uniquely mapped records account for 40.8% of records in the supplied ticket file. This is a file-mapping rate, not a measure of network coverage. The source has limited ticket coverage and must not be interpreted as a complete count of Delhi bus passengers.
 
-### Route-level observed ticketing features â€” v3
+### Route-level observed ticketing features - v3
 
 The validated route-level feature file contains 969 route profiles and 16 columns:
 
@@ -381,11 +382,11 @@ The validated route-level feature file contains 969 route profiles and 16 column
 It includes recorded passenger and ticket totals, observed service days, mean/median/maximum passengers per observed day, observed route-date-hour record counts, mean passengers per observed route-date-hour record, distinct observed clock hours, and the busiest observed clock hour.
 
 Observed-day coverage across the 969 route profiles:
-- 1â€“5 observed days: 64 routes
-- 6â€“10 observed days: 32 routes
-- 11â€“20 observed days: 73 routes
-- 21â€“24 observed days: 49 routes
-- 25â€“31 observed days: 751 routes
+- 1-5 observed days: 64 routes
+- 6-10 observed days: 32 routes
+- 11-20 observed days: 73 routes
+- 21-24 observed days: 49 routes
+- 25-31 observed days: 751 routes
 - Mean observed days per route: approximately 26.22
 - Median observed days per route: 31
 
@@ -393,7 +394,7 @@ These coverage categories describe days with records, not complete hourly or tri
 
 The v3 file corrects the route-date-hour record count to count actual observed route-date-hour rows. It should be used instead of the earlier v2 feature file.
 
-### GTFS and observed ticketing feature merge â€” v3
+### GTFS and observed ticketing feature merge - v3
 
 The merged feature file is:
 
@@ -411,11 +412,11 @@ This is a feature-enrichment output, not evidence that all 2,403 routes have obs
 ### Observed hourly pattern
 
 The highest recorded hourly passenger totals in the uniquely mapped records were:
-- 09:00 â€” 154,711
-- 08:00 â€” 140,418
-- 18:00 â€” 103,702
-- 19:00 â€” 97,616
-- 10:00 â€” 87,367
+- 09:00 - 154,711
+- 08:00 - 140,418
+- 18:00 - 103,702
+- 19:00 - 97,616
+- 10:00 - 87,367
 
 These are observed ticketing-record patterns only. They do not establish total network demand, overcrowding, or vehicle occupancy.
 
@@ -479,6 +480,57 @@ These are exploratory observational associations, not causal effects. They do no
 
 The existing classifier remains schedule-based. Passenger observations were not added to its training target or used to claim passenger-demand prediction performance.
 
+### Supplemental Delhi route-hour passenger-demand modelling
+
+A separate supervised regression experiment was performed using the date-aware Delhi route-hour ticketing and GTFS schedule comparison file:
+
+- Input: `external_data/delhi_ticketing_oct2026/delhi_date_aware_route_hour_schedule_passenger_comparison_oct2026.csv`
+- Target: `recorded_passengers`
+- Training period: 2026-10-01 to 2026-10-24
+- Test period: 2026-10-25 to 2026-10-31
+- Training observations: 149,726
+- Test observations: 45,064
+- Training routes: 961
+- Test routes: 927
+- Test observations for routes unseen during training: 9 observations across 8 unique routes
+
+Only rows with an observed ticketing record were used as supervised target observations. Missing ticket observations were not converted to zero. `ticket_records`, the target itself, and date-related leakage fields were excluded from the predictors. Schedule-unavailable observations were retained with an explicit availability indicator.
+
+#### Test-set model comparison
+
+| Model | Test rows | MAE | RMSE | R-squared |
+|---|---:|---:|---:|---:|
+| Route-hour historical baseline | 45,064 | 2.4599 | 4.3484 | 0.7587 |
+| Random Forest | 45,064 | 3.0990 | 5.3999 | 0.6279 |
+| XGBoost | 45,064 | 3.3480 | 6.4774 | 0.4646 |
+
+The route-hour historical baseline performed best overall on this chronological test period. It uses historical training-period averages with route-hour, route, hour, and global fallback levels. The Random Forest and XGBoost models did not outperform this baseline on the full test set. The ML models are therefore retained as experimental comparisons, not selected as the best-performing predictor.
+
+#### Random Forest feature-ablation experiment
+
+A controlled feature-ablation comparison used the same chronological training and test periods and the same Random Forest configuration. Model A used route identity, agency, hour, day of week, and weekend status. Model B added GTFS schedule activity and schedule-availability features.
+
+| Random Forest feature set | MAE | RMSE | R-squared |
+|---|---:|---:|---:|
+| Route + time + calendar | 3.7535 | 6.8231 | 0.4059 |
+| Route + time + calendar + GTFS schedule | 3.1000 | 5.4149 | 0.6258 |
+
+Adding GTFS schedule features reduced MAE by approximately 17.4% and RMSE by approximately 20.6% in this ablation experiment, while increasing R-squared. This indicates incremental predictive value from schedule features for this Random Forest experiment. It does not establish causation, and it does not change the overall model selection: the historical route-hour baseline still had lower test error.
+
+#### Evaluation caveats and saved outputs
+
+The unseen-route subset contains only 9 test observations across 8 unique routes. Its small size and very negative R-squared values make it unsuitable for a reliable generalization claim. Results for this subset should be treated as descriptive only.
+
+Saved outputs:
+
+- `processed_data/delhi_passenger_demand/passenger_model_metadata.json`
+- `processed_data/delhi_passenger_demand/passenger_model_evaluation_metrics.csv`
+- `processed_data/delhi_passenger_demand/passenger_model_test_predictions.csv`
+- `processed_data/delhi_passenger_demand/saved_models/random_forest_passenger_model.joblib`
+- `processed_data/delhi_passenger_demand/saved_models/xgboost_passenger_model.joblib`
+
+These results concern recorded passengers in the supplied Delhi ticketing observations, not necessarily all passenger boardings. They do not establish complete network demand, occupancy, overcrowding, or passenger-demand model performance for the other nine datasets. The original schedule-intensity classifier remains unchanged and is not a passenger-demand classifier.
+
 ### Additional summary outputs
 
 - `external_data/delhi_ticketing_oct2026/delhi_observed_hourly_passenger_summary.csv`
@@ -487,10 +539,10 @@ The existing classifier remains schedule-based. Passenger observations were not 
 
 ### Limitations and milestone status
 
-Observed passenger-count analysis in this milestone is limited to the Delhi `bus` feed (DIMTS and DTC). The other nine datasets have not been passenger-validated; no all-ten-dataset passenger-demand claim is made.
+This supplemental external-data analysis covers uniquely mapped ticket records associated with the Delhi `bus` GTFS feed (DIMTS and DTC). It is separate from the audit of the original source datasets. The original-source audit did not identify actual passenger-count fields in any of the 10 GTFS datasets. Therefore, passenger-count validation using the original datasets remains unavailable.
 
 The ticket file has limited coverage and is not a complete ridership census. Route-label mapping is based on unique `route_long_name` matches, not a universal exact source-ID mapping. The schedule comparison is contextual and does not establish actual operated service, passenger load, occupancy, or overcrowding.
 
 No operational route changes or measured before/after operational outcomes are established by this analysis. These results must not be used to claim that routes are balanced or overcrowded.
 
-**Status:** Delhi observed ticketing analysis, route-level feature integration, and exploratory schedule-to-passenger correlation analysis completed for 969 uniquely mapped routes. Passenger validation of the other nine datasets is outside the current scope. Operational implementation and actual before/after evaluation remain pending.
+**Supplemental analysis status:** Delhi external ticketing analysis, route-level feature integration, and exploratory schedule-to-passenger correlation analysis completed for 969 uniquely mapped routes. This analysis is not part of the original-source passenger-count audit and is not evidence of passenger counts in the original GTFS files. Operational implementation and actual before/after evaluation remain pending.

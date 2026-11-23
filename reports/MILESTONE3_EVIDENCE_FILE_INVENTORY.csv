@@ -23,3 +23,9 @@ Delhi passenger-ticket and schedule comparison,external_data\delhi_ticketing_oct
 Delhi route-level observed ticketing features v3,processed_data\passenger_demand\delhi_route_observed_ticketing_features_oct2026_v3.csv,969,16,Found
 Delhi GTFS routes merged with observed ticketing features v3,processed_data\passenger_demand\delhi_bus_route_features_with_observed_ticketing_oct2026_v3.csv,2403,77,Found
 Delhi schedule-to-passenger correlation summary,processed_data\passenger_demand\delhi_schedule_passenger_correlation_summary_oct2026.csv,4,13,Found
+Delhi date-aware route-hour passenger and schedule comparison,external_data\delhi_ticketing_oct2026\delhi_date_aware_route_hour_schedule_passenger_comparison_oct2026.csv,442233,13,Found
+Delhi passenger-demand model metadata,processed_data\delhi_passenger_demand\passenger_model_metadata.json,1,19,Found
+Delhi passenger-demand model evaluation metrics,processed_data\delhi_passenger_demand\passenger_model_evaluation_metrics.csv,12,6,Found
+Delhi passenger-demand test predictions,processed_data\delhi_passenger_demand\passenger_model_test_predictions.csv,45064,10,Found
+Delhi Random Forest passenger-demand model,processed_data\delhi_passenger_demand\saved_models\random_forest_passenger_model.joblib,N/A,N/A,Found
+Delhi XGBoost passenger-demand model,processed_data\delhi_passenger_demand\saved_models\xgboost_passenger_model.joblib,N/A,N/A,Found
