@@ -43,9 +43,15 @@ The dashboard asks for a login. The first time it runs, it asks you to create th
 | Viewer | Look at the results of the dataset a planner loaded. Cannot load data, use Custom settings or download |
 
 - Passwords are stored only as salted PBKDF2 hashes in `users.json` (never in plain text). A password needs 8+ characters with a letter and a digit.
+- Anyone can register from the **Create account** tab, but self-registered accounts are always **Viewers**. A planner can promote an account in **Manage users**.
+- To require a code for registration, set the environment variable `ROUTERANKER_SIGNUP_CODE` before starting the app. Sign-ups are also limited to 20 per hour.
 - An account is locked for 60 seconds after 5 wrong passwords.
 - `users.json` and `active_dataset.json` are listed in `.gitignore`. Never commit them.
 - This is a demo-level login. A real deployment also needs HTTPS and a proper user database.
+
+## Pages
+Use **Navigate** in the sidebar: Home, Executive Dashboard, Data Audit, Route Explorer, Model Intelligence, Route Clustering,
+Overlap Analysis, Timetable Intelligence, Optimization Simulator, Recommendation Center and Reports & Docs.
 
 ## Use it
 1. Sign in as a planner. In the sidebar open **Data**, choose **Upload GTFS files** (routes, trips, stop_times, stops, calendar) or **Local folder** and type the folder path.

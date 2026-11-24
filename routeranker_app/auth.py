@@ -3,6 +3,7 @@
 Roles
 - planner: loads data, changes any setting, downloads results, manages users
 - viewer:  looks at the results of the dataset a planner has loaded (read-only)
+Anyone can register, but self-registered accounts are always viewers. Only a planner can create or promote a planner.
 
 Passwords are never stored. Only salted PBKDF2-SHA256 hashes are saved in users.json.
 This is a demo-level login: a real deployment also needs HTTPS and a proper user database.
@@ -22,7 +23,10 @@ ACTIVE_FILE = Path(os.environ.get("ROUTERANKER_ACTIVE_FILE", HERE / "active_data
 ROLES = ("planner", "viewer")
 ITERATIONS = 200_000
 MAX_FAILS, LOCK_SECONDS = 5, 60
+MAX_SIGNUPS_PER_HOUR = 20
+SIGNUP_CODE = os.environ.get("ROUTERANKER_SIGNUP_CODE", "")     # optional: when set, sign-up needs this code
 _fails = {}                                  # username -> (count, time of last failure)
+_signups = []                                # times of recent self-registrations
 
 
 # ----------------------------------------------------------------------------- passwords
@@ -92,6 +96,38 @@ def delete_user(username, acting_user):
     del users[username]
     _write(USERS_FILE, users)
     return None
+
+
+def set_role(username, role):
+    """Return an error message, or None when the role was changed."""
+    users = _read(USERS_FILE)
+    if username not in users:
+        return "User not found."
+    if role not in ROLES:
+        return "Role must be planner or viewer."
+    if users[username]["role"] == "planner" and role != "planner" and sum(v["role"] == "planner" for v in users.values()) <= 1:
+        return "At least one planner must remain."
+    users[username]["role"] = role
+    _write(USERS_FILE, users)
+    return None
+
+
+def signup_code_required():
+    return bool(SIGNUP_CODE)
+
+
+def register(username, password, code=""):
+    """Self-registration. New accounts are always viewers. Return an error message, or None on success."""
+    if SIGNUP_CODE and not hmac.compare_digest(str(code or ""), SIGNUP_CODE):
+        return "Wrong registration code."
+    now = time.monotonic()
+    _signups[:] = [t for t in _signups if now - t < 3600]
+    if len(_signups) >= MAX_SIGNUPS_PER_HOUR:
+        return "Too many new accounts were created recently. Try again later."
+    err = add_user(username, password, "viewer")
+    if err is None:
+        _signups.append(now)
+    return err
 
 
 # ----------------------------------------------------------------------------- sign-in

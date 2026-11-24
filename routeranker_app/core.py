@@ -44,12 +44,77 @@ def load_gtfs(folder):
     missing = [f for f in REQUIRED if not (folder / f"{f}.txt").exists()]
     if missing:
         raise FileNotFoundError("Missing GTFS files: " + ", ".join(m + ".txt" for m in missing))
-    gtfs = {}
+    gtfs, info = {}, {}
     for name in REQUIRED:
         df = pd.read_csv(folder / f"{name}.txt", low_memory=False)
         df.columns = df.columns.str.strip()
+        info[name] = dict(rows=len(df), empty_columns=[c for c in df.columns if df[c].isna().all()],
+                          duplicates=int(df.duplicated().sum()))
         gtfs[name] = df.dropna(axis=1, how="all").drop_duplicates()
+    gtfs["_info"] = info                      # what the data audit page reports
     return gtfs
+
+
+def audit_gtfs(gtfs):
+    """Data quality checks on the loaded GTFS files. Returns a table: Check, Result, Status."""
+    info = gtfs["_info"]
+    routes, trips, stops, st, cal = (gtfs[k] for k in ["routes", "trips", "stops", "stop_times", "calendar"])
+    rows = []
+
+    def add(check, result, ok, warn=False):
+        rows.append({"Check": check, "Result": result, "Status": "Pass" if ok else ("Warning" if warn else "Fail")})
+
+    add("Required files present", ", ".join(f"{k}.txt" for k in REQUIRED), True)
+    add("Rows loaded", "; ".join(f"{k} {v['rows']:,}" for k, v in info.items()), True)
+    empties = {k: v["empty_columns"] for k, v in info.items() if v["empty_columns"]}
+    add("Empty columns (dropped)", "; ".join(f"{k}: {', '.join(v)}" for k, v in empties.items()) or "none", not empties, warn=True)
+    dups = {k: v["duplicates"] for k, v in info.items() if v["duplicates"]}
+    add("Duplicate rows (removed)", "; ".join(f"{k} {v:,}" for k, v in dups.items()) or "none", not dups, warn=True)
+    n = int((~trips["route_id"].isin(routes["route_id"])).sum())
+    add("Trips pointing to a missing route", f"{n:,}", n == 0)
+    n = int((~st["trip_id"].isin(trips["trip_id"])).sum())
+    add("Stop times pointing to a missing trip", f"{n:,}", n == 0)
+    n = int((~st["stop_id"].isin(stops["stop_id"])).sum())
+    add("Stop times pointing to a missing stop", f"{n:,}", n == 0)
+    if "service_id" in trips.columns and "service_id" in cal.columns:
+        n = int((~trips["service_id"].isin(cal["service_id"])).sum())
+        add("Trips pointing to a missing calendar service", f"{n:,}", n == 0)
+    n = int((~(stops["stop_lat"].between(8, 37) & stops["stop_lon"].between(68, 98))).sum())
+    add("Stops outside India's bounds", f"{n:,}", n == 0)
+    pattern = r"^\d{1,3}:\d{2}:\d{2}$"
+    n = int((~(st["arrival_time"].astype(str).str.match(pattern) & st["departure_time"].astype(str).str.match(pattern))).sum())
+    add("Stop times with a bad time format", f"{n:,}", n == 0)
+    n = int((st.groupby("trip_id")["stop_id"].transform("size") < 2).sum())
+    add("Trips with fewer than 2 stops", f"{n:,}", n == 0)
+    n = int((~stops["stop_id"].isin(st["stop_id"])).sum())
+    add("Stops never served by a bus", f"{n:,}", n == 0, warn=True)
+    days = [d for d in ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] if d in cal.columns]
+    if days:
+        active = int(cal[days].max().sum())
+        add("Calendar: days of the week with service", f"{active} of 7", active > 0)
+        add("Calendar: weekday and weekend differ", "no (same service every day)" if cal[days].nunique().max() <= 1 and len(cal) == 1
+            else "yes", len(cal) > 1, warn=True)
+    return pd.DataFrame(rows)
+
+
+def peak_headway(route_hour, peak_hours):
+    """Approximate wait between buses in the busy hours: 60 divided by buses per hour."""
+    ph = route_hour[route_hour["hour"].isin(peak_hours)]
+    return (60 / ph.groupby("route_id")["n_buses"].mean()).rename("peak_headway_min").reset_index()
+
+
+def explain_route(pipe, X_all, idx):
+    """Why did the model predict this class? Replace each feature by its typical value and see how much the probability drops."""
+    row = X_all.loc[[idx]]
+    p = pipe.predict_proba(row)[0]
+    cls = int(p.argmax())
+    med = X_all.median()
+    out = []
+    for f in X_all.columns:
+        alt = row.copy()
+        alt[f] = med[f]
+        out.append({"feature": f, "impact": float(p[cls] - pipe.predict_proba(alt)[0][cls])})
+    return ORDER[cls], dict(zip(ORDER, p)), pd.DataFrame(out).sort_values("impact")
 
 
 def _to_seconds(s):
@@ -301,7 +366,7 @@ def run_models(df, conf=0.5):
         f1_3=f1_score(y[va], pv, average="macro"), auc3=roc_auc_score(y[va], proba_va, multi_class="ovr"),
         oof_acc3=float((df["predicted_class"] == df["performance"]).mean()), confusion=cm, importance=imp,
         comparison=comparison, acc2=accuracy_score(y2[va2], pred2), f1_2=f1_score(y2[va2], pred2, average="macro"),
-        clear_share=len(clear) / len(df), n_val=len(va))
+        clear_share=len(clear) / len(df), n_val=len(va), model3=pipe)
     return df, metrics
 
 
@@ -394,8 +459,11 @@ def optimize(df, pairs, max_up=2.0, max_down=0.5, merge_overlap=0.8, long_quanti
 
 
 def run_analysis(folder, city="City", conf=0.5):
-    parts = build_features(load_gtfs(folder), city)
+    gtfs = load_gtfs(folder)
+    audit = audit_gtfs(gtfs)
+    parts = build_features(gtfs, city)
     df, metrics = run_models(parts["route_df"], conf)
     parts["route_df"] = df
     parts["metrics"] = metrics
+    parts["audit"] = audit
     return parts
