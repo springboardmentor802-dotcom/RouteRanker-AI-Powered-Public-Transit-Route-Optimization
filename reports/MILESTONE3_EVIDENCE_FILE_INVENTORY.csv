@@ -29,3 +29,15 @@ Delhi passenger-demand model evaluation metrics,processed_data\delhi_passenger_d
 Delhi passenger-demand test predictions,processed_data\delhi_passenger_demand\passenger_model_test_predictions.csv,45064,10,Found
 Delhi Random Forest passenger-demand model,processed_data\delhi_passenger_demand\saved_models\random_forest_passenger_model.joblib,N/A,N/A,Found
 Delhi XGBoost passenger-demand model,processed_data\delhi_passenger_demand\saved_models\xgboost_passenger_model.joblib,N/A,N/A,Found
+Delhi date-matched passenger comparisons,processed_data\passenger_demand\delhi_date_matched_candidate_passenger_comparisons.csv,1111,13,Available - supplemental Delhi ticketing analysis
+Delhi date-matched hourly summary,processed_data\passenger_demand\delhi_date_matched_candidate_hourly_summary.csv,81,12,Available - supplemental Delhi ticketing analysis
+Delhi date-matched daily summary,processed_data\passenger_demand\delhi_date_matched_candidate_daily_summary.csv,62,7,Available - supplemental Delhi ticketing analysis
+Delhi date-matched overall summary,processed_data\passenger_demand\delhi_date_matched_candidate_overall_summary.csv,4,7,Available - supplemental Delhi ticketing analysis
+Delhi date-matched statistical sensitivity tests,processed_data\passenger_demand\delhi_date_matched_statistical_sensitivity_tests.csv,8,15,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour route summary - two-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_route_summary_at_least_2_candidates.csv,68,14,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour agency summary - two-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_agency_summary_at_least_2_candidates.csv,2,10,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour observations - two-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_observations_at_least_2_candidates.csv,7896,14,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour route summary - one-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_route_summary_at_least_1_candidate.csv,68,14,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour agency summary - one-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_agency_summary_at_least_1_candidate.csv,2,10,Available - supplemental Delhi ticketing analysis
+Delhi exact date-hour observations - one-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_observations_at_least_1_candidate.csv,8071,14,Available - supplemental Delhi ticketing analysis
+Delhi route-level exact binomial tests,processed_data\passenger_demand\delhi_route_level_binomial_tests.csv,12,9,Available - supplemental Delhi ticketing analysis

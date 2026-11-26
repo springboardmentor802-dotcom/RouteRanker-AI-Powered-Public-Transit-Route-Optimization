@@ -347,7 +347,7 @@ Do not present hypothetical simulations or review candidates as implemented serv
 
 ## 8. Evidence file inventory
 
-The accompanying inventory records 30 evidence entries, including file availability and row/column counts.
+The accompanying inventory records 42 evidence entries, including file availability and row/column counts. Twelve entries cover the supplemental Delhi date-matched and exact date-hour ticketing validation outputs.
 
 ## Supplemental External-Data Analysis: Delhi Ticketing (October 2026)
 
@@ -537,6 +537,51 @@ These results concern recorded passengers in the supplied Delhi ticketing observ
 - `external_data/delhi_ticketing_oct2026/delhi_observed_daily_passenger_summary.csv`
 - `external_data/delhi_ticketing_oct2026/delhi_observed_agency_passenger_summary.csv`
 
+### Exact date-hour candidate validation
+
+A further validation compared schedule-based review candidates with non-candidate routes using the same agency, calendar date, and clock hour. Only records with actual ticket observations were included. Missing ticket observations were not converted to zero.
+
+Two comparison-support thresholds were evaluated:
+- At least one candidate route and at least ten non-candidate routes in a date-hour cell: 1,111 eligible date-hour cells.
+- At least two candidate routes and at least ten non-candidate routes in a date-hour cell: 936 eligible date-hour cells.
+
+For each eligible date-hour cell, candidate-route passenger observations were compared with the corresponding non-candidate route group. Daily comparisons were calculated by averaging eligible hourly differences within each agency and calendar date.
+
+Across all 31 observed dates, the candidate group had a lower daily average in every agency/day-type combination:
+- DIMTS weekdays: 22 of 22 dates lower; mean daily difference -1.6865.
+- DIMTS weekends: 9 of 9 dates lower; mean daily difference -1.2549.
+- DTC weekdays: 22 of 22 dates lower; mean daily difference -3.5931.
+- DTC weekends: 9 of 9 dates lower; mean daily difference -2.6201.
+
+A stricter route-level analysis compared each candidate route's recorded passenger count with the median of non-candidate routes in the same agency/date/hour cell. Routes had to meet the analysis coverage requirement before inclusion.
+
+Under the stricter two-candidate support threshold, 63 routes qualified:
+- DTC: 46 of 47 routes (97.9%) were below the comparison median in at least 50% of matched cells; 37 of 47 (78.7%) were below it in at least 70% of cells. All 47 had a negative mean route-level difference.
+- DIMTS: 10 of 16 routes (62.5%) were below the comparison median in at least 50% of matched cells; 3 of 16 (18.8%) were below it in at least 70% of cells. Eight of 16 had a negative mean route-level difference.
+
+The less restrictive one-candidate threshold produced a similar pattern:
+- DTC: 46 of 48 routes (95.8%) met the 50% criterion; 37 of 48 (77.1%) met the 70% criterion.
+- DIMTS: 9 of 16 routes (56.3%) met the 50% criterion; 3 of 16 (18.8%) met the 70% criterion.
+
+Exploratory one-sided exact binomial tests assessed whether more than half of evaluated routes met each directional criterion. For DTC, the stricter-threshold results were statistically significant for the 50% criterion, the 70% criterion, and negative mean route-level differences (all p < 0.001). DIMTS results were not statistically significant.
+
+The DTC pattern is consistent across the two support thresholds. DIMTS results are mixed and do not establish an equivalent route-level pattern. These are exploratory tests: routes share comparison groups and dates, so independence is not guaranteed. The support thresholds overlap and are sensitivity analyses, not independent replications. The tests are one-sided and should not be interpreted as confirmatory evidence.
+
+These comparisons measure recorded ticketing activity relative to contemporaneous routes, not complete passenger demand. They do not establish operational inefficiency, actual passenger load, overcrowding, or a justification for reducing service.
+
+Saved outputs:
+- `processed_data/passenger_demand/delhi_date_matched_candidate_passenger_comparisons.csv`
+- `processed_data/passenger_demand/delhi_date_matched_candidate_hourly_summary.csv`
+- `processed_data/passenger_demand/delhi_date_matched_candidate_daily_summary.csv`
+- `processed_data/passenger_demand/delhi_date_matched_candidate_overall_summary.csv`
+- `processed_data/passenger_demand/delhi_date_matched_statistical_sensitivity_tests.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_route_summary_at_least_2_candidates.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_agency_summary_at_least_2_candidates.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_observations_at_least_2_candidates.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_route_summary_at_least_1_candidate.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_agency_summary_at_least_1_candidate.csv`
+- `processed_data/passenger_demand/delhi_exact_date_hour_observations_at_least_1_candidate.csv`
+- `processed_data/passenger_demand/delhi_route_level_binomial_tests.csv`
 ### Limitations and milestone status
 
 This supplemental external-data analysis covers uniquely mapped ticket records associated with the Delhi `bus` GTFS feed (DIMTS and DTC). It is separate from the audit of the original source datasets. The original-source audit did not identify actual passenger-count fields in any of the 10 GTFS datasets. Therefore, passenger-count validation using the original datasets remains unavailable.
@@ -545,4 +590,4 @@ The ticket file has limited coverage and is not a complete ridership census. Rou
 
 No operational route changes or measured before/after operational outcomes are established by this analysis. These results must not be used to claim that routes are balanced or overcrowded.
 
-**Supplemental analysis status:** Delhi external ticketing analysis, route-level feature integration, and exploratory schedule-to-passenger correlation analysis completed for 969 uniquely mapped routes. This analysis is not part of the original-source passenger-count audit and is not evidence of passenger counts in the original GTFS files. Operational implementation and actual before/after evaluation remain pending.
+**Supplemental analysis status:** Delhi external ticketing analysis, route-level feature integration, exploratory schedule-to-passenger correlation, date-matched candidate comparisons, and exact date-hour route-level validation completed using October 2026 ticket observations for 969 uniquely mapped routes. The route-level consistency pattern is strong for DTC and mixed for DIMTS. These are supplemental ticketing observations, not complete passenger demand and not passenger counts contained in the original GTFS files. The original-source passenger-count audit remains unavailable across the 10 GTFS datasets. Operational implementation and actual before/after evaluation remain pending.
