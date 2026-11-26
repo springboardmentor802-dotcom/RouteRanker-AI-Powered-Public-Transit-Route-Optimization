@@ -887,6 +887,140 @@ def save_combined_reports(
             )
 
 
+
+# ============================================================
+# 5A. DELHI OBSERVED PASSENGER-DEMAND EDA
+# ============================================================
+
+def analyze_delhi_observed_passenger_demand():
+    """
+    Analyze observed Delhi ticketing passenger counts.
+
+    This is external ticketing evidence for uniquely mapped
+    Delhi DTC/DIMTS routes. It is not GTFS scheduled demand
+    and does not represent all passengers or occupancy.
+    """
+
+    source_file = (
+        BASE_DIR
+        / "external_data"
+        / "delhi_ticketing_oct2026"
+        / "delhi_observed_hourly_passenger_summary.csv"
+    )
+
+    output_folder = OUTPUT_DIR / "delhi_observed_passenger_demand"
+    output_folder.mkdir(parents=True, exist_ok=True)
+
+    required = [
+        "hour",
+        "route_hours",
+        "ticket_records",
+        "recorded_passengers"
+    ]
+
+    df = read_csv_required(source_file, required)
+
+    if len(df) != 24:
+        raise ValueError(
+            f"Expected 24 hourly rows, found {len(df)}."
+        )
+
+    for column in required:
+        df[column] = pd.to_numeric(df[column], errors="coerce")
+
+        if df[column].isna().any():
+            raise ValueError(
+                f"Invalid or missing numeric values in {column}."
+            )
+
+        if (df[column] < 0).any():
+            raise ValueError(
+                f"Negative values found in {column}."
+            )
+
+    if not (df["hour"] % 1 == 0).all():
+        raise ValueError("Hour values must be whole numbers.")
+
+    df["hour"] = df["hour"].astype(int)
+
+    if sorted(df["hour"].tolist()) != list(range(24)):
+        raise ValueError(
+            "Hourly summary must contain each hour from 0 to 23 exactly once."
+        )
+
+    df = df.sort_values("hour").reset_index(drop=True)
+
+    passenger_total = int(df["recorded_passengers"].sum())
+    ticket_total = int(df["ticket_records"].sum())
+    route_hour_total = int(df["route_hours"].sum())
+
+    peak_row = df.loc[df["recorded_passengers"].idxmax()]
+
+    summary = pd.DataFrame([{
+        "source_file": source_file.name,
+        "hours_covered": int(df["hour"].nunique()),
+        "total_route_hours": route_hour_total,
+        "total_ticket_records": ticket_total,
+        "total_recorded_passengers": passenger_total,
+        "peak_hour": int(peak_row["hour"]),
+        "peak_hour_recorded_passengers": int(
+            peak_row["recorded_passengers"]
+        ),
+        "mean_recorded_passengers_per_hour": round(
+            float(df["recorded_passengers"].mean()), 2
+        ),
+        "interpretation": (
+            "Observed recorded ticketing passengers for uniquely "
+            "mapped Delhi DTC/DIMTS routes; not total network ridership "
+            "or vehicle occupancy."
+        )
+    }])
+
+    df.to_csv(
+        output_folder / "delhi_observed_hourly_passenger_profile.csv",
+        index=False
+    )
+
+    summary.to_csv(
+        output_folder / "delhi_observed_passenger_eda_summary.csv",
+        index=False
+    )
+
+    plt.figure(figsize=(11, 5))
+    plt.plot(
+        df["hour"],
+        df["recorded_passengers"],
+        marker="o"
+    )
+    plt.title(
+        "Delhi: Hourly Observed Recorded Passengers "
+        "(October 2026, Mapped Routes)"
+    )
+    plt.xlabel("Hour of day")
+    plt.ylabel("Recorded passengers")
+    plt.xticks(range(24))
+    plt.grid(True, alpha=0.3)
+
+    save_chart(
+        output_folder / "delhi_observed_hourly_passengers.png"
+    )
+
+    print("\n" + "=" * 70)
+    print("DELHI OBSERVED PASSENGER-DEMAND EDA")
+    print("=" * 70)
+    print(f"Hours validated: {df['hour'].nunique()} / 24")
+    print(f"Ticket records: {ticket_total:,}")
+    print(f"Recorded passengers: {passenger_total:,}")
+    print(f"Peak hour: {int(peak_row['hour']):02d}:00")
+    print(
+        "Peak-hour recorded passengers: "
+        f"{int(peak_row['recorded_passengers']):,}"
+    )
+    print(f"Outputs: {output_folder.resolve()}")
+
+    return summary.iloc[0].to_dict()
+
+
 # ============================================================
 # 6. MAIN EXECUTION
 # ============================================================
@@ -977,6 +1111,23 @@ def main():
                 f"\nFAILED GTFS analysis: {folder.name}"
                 f"\nReason: {error}"
             )
+
+    # Delhi observed passenger-demand EDA
+    try:
+        delhi_passenger_summary = analyze_delhi_observed_passenger_demand()
+        pd.DataFrame([delhi_passenger_summary]).to_csv(
+            OUTPUT_DIR / "delhi_observed_passenger_eda_summary.csv",
+            index=False
+        )
+    except Exception as error:
+        errors.append({
+            "stage": "delhi_observed_passenger_eda",
+            "dataset": "Delhi DTC/DIMTS observed ticketing",
+            "error": str(error)
+        })
+        print(
+            f"FAILED Delhi passenger EDA: {error}"
+        )
 
     # Save reports even if one dataset fails, so failures
     # and partial results remain available for inspection.

@@ -1,0 +1,2 @@
+source_file,hours_covered,total_route_hours,total_ticket_records,total_recorded_passengers,peak_hour,peak_hour_recorded_passengers,mean_recorded_passengers_per_hour,interpretation
+delhi_observed_hourly_passenger_summary.csv,24,194790,1044671,1123642,9,154711,46818.42,Observed recorded ticketing passengers for uniquely mapped Delhi DTC/DIMTS routes; not total network ridership or vehicle occupancy.

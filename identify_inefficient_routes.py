@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 from pathlib import Path
 
 
@@ -194,6 +194,149 @@ def main():
         )
 
     audit_df = pd.concat(all_audits, ignore_index=True)
+    # ---------------------------------------------------------
+    # PASSENGER EVIDENCE INTEGRATION
+    # Only join the passenger observations to the matching
+    # bus GTFS dataset. Missing observations are not zero.
+    # ---------------------------------------------------------
+
+    passenger_path = (
+        DATA_DIR / "bus_route_features_with_observed_passengers.csv"
+    )
+
+    passenger_columns = [
+        "observed_ticket_dates",
+        "observed_route_hour_rows",
+        "observed_ticket_hours",
+        "total_ticket_records",
+        "total_recorded_passengers",
+        "mean_passengers_per_observed_route_hour",
+        "median_passengers_per_observed_route_hour",
+        "agency_name",
+        "peak_observed_hour",
+        "peak_hour_recorded_passengers",
+        "has_observed_passenger_data",
+    ]
+
+    if not passenger_path.exists():
+        raise FileNotFoundError(
+            f"Passenger evidence file not found: {passenger_path}"
+        )
+
+    passenger_df = pd.read_csv(
+        passenger_path,
+        dtype={"route_id": "string"},
+    )
+
+    required_passenger_columns = {
+        "route_id",
+        *passenger_columns,
+    }
+
+    missing_passenger_columns = (
+        required_passenger_columns - set(passenger_df.columns)
+    )
+
+    if missing_passenger_columns:
+        raise ValueError(
+            "Passenger file is missing columns: "
+            f"{sorted(missing_passenger_columns)}"
+        )
+
+    if passenger_df["route_id"].isna().any():
+        raise ValueError(
+            "Passenger feature file contains missing route IDs."
+        )
+
+    if passenger_df["route_id"].duplicated().any():
+        raise ValueError(
+            "Passenger feature file contains duplicate route IDs. "
+            "Resolve duplicates before merging."
+        )
+
+    # Normalize route IDs consistently as strings.
+    audit_df["route_id"] = audit_df["route_id"].astype("string")
+
+    # Preserve original row positions during the merge.
+    bus_mask = audit_df["dataset"].eq("bus")
+    bus_audit = audit_df.loc[bus_mask].copy()
+    bus_audit["_audit_row_id"] = bus_audit.index
+
+    bus_audit = bus_audit.merge(
+        passenger_df[["route_id", *passenger_columns]],
+        on="route_id",
+        how="left",
+        validate="many_to_one",
+        indicator=True,
+        sort=False,
+    )
+
+    # Determine whether a route has observed ticketing data.
+    has_observation = (
+        bus_audit["has_observed_passenger_data"]
+        .fillna(False)
+        .astype(bool)
+    )
+
+    bus_audit["passenger_data_status"] = (
+        "no_route_match_in_passenger_file"
+    )
+
+    matched = bus_audit["_merge"].eq("both")
+
+    bus_audit.loc[
+        matched & ~has_observation,
+        "passenger_data_status"
+    ] = "no_observed_ticketing_data"
+
+    bus_audit.loc[
+        matched & has_observation,
+        "passenger_data_status"
+    ] = "observed_ticketing_data_available"
+
+    # Add passenger columns to the full audit table.
+    for column in passenger_columns:
+        audit_df[column] = pd.NA
+
+    audit_df["passenger_data_status"] = (
+        "not_available_for_dataset"
+    )
+
+    # Restore enriched rows using their original row positions.
+    bus_audit = bus_audit.set_index("_audit_row_id")
+
+    for column in passenger_columns:
+        audit_df.loc[bus_audit.index, column] = (
+            bus_audit[column].reindex(bus_audit.index)
+        )
+
+    audit_df.loc[
+        bus_audit.index,
+        "passenger_data_status"
+    ] = bus_audit["passenger_data_status"]
+
+    print("\nPASSENGER EVIDENCE MATCH SUMMARY")
+    print(
+        audit_df.loc[
+            audit_df["dataset"].eq("bus"),
+            "passenger_data_status"
+        ]
+        .value_counts(dropna=False)
+        .to_string()
+    )
+
+    print(
+        "\nObserved passenger routes among bus review candidates:",
+        int(
+            (
+                audit_df["dataset"].eq("bus")
+                & audit_df["review_candidate"]
+                & audit_df["passenger_data_status"].eq(
+                    "observed_ticketing_data_available"
+                )
+            ).sum()
+        ),
+    )
     summary_df = pd.DataFrame(all_summaries)
 
     candidate_df = audit_df[

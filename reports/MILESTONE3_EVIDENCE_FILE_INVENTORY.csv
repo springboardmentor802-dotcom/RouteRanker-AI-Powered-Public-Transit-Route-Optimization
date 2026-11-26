@@ -4,7 +4,7 @@ KMeans vs DBSCAN fair comparison,processed_data\clustering_results\kmeans_dbscan
 XGBoost and Random Forest comparison,processed_data\classification_evaluation\xgboost_random_forest_comparison.csv,18,10,Found
 Saved-model validation summary,processed_data\classification_evaluation\all_datasets_saved_model_validation_summary.csv,10,10,Found
 Saved-model inference smoke test,processed_data\classification_evaluation\saved_model_inference_smoke_test.csv,3173,7,Found
-Inefficient-route screening,processed_data\optimization\inefficient_route_candidates_all_datasets.csv,1802,77,Found
+Inefficient-route screening,processed_data\optimization\inefficient_route_candidates_all_datasets.csv,1802,89,Found
 Frequency review,processed_data\optimization\frequency_adjustment_review_all_datasets.csv,15301,65,Found
 Completed merge schedule validation,processed_data\optimization\route_merge_schedule_validation_completed_all_datasets.csv,20597,27,Found
 Merge recommendations,processed_data\optimization\route_merge_recommendations_all_datasets.csv,21,19,Found
@@ -41,3 +41,8 @@ Delhi exact date-hour route summary - one-candidate threshold,processed_data\pas
 Delhi exact date-hour agency summary - one-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_agency_summary_at_least_1_candidate.csv,2,10,Available - supplemental Delhi ticketing analysis
 Delhi exact date-hour observations - one-candidate threshold,processed_data\passenger_demand\delhi_exact_date_hour_observations_at_least_1_candidate.csv,8071,14,Available - supplemental Delhi ticketing analysis
 Delhi route-level exact binomial tests,processed_data\passenger_demand\delhi_route_level_binomial_tests.csv,12,9,Available - supplemental Delhi ticketing analysis
+Delhi bus GTFS route features enriched with observed ticketing,processed_data/bus_route_features_with_observed_passengers.csv,2403,71,Found
+Delhi observed hourly passenger EDA profile,processed_data/eda/delhi_observed_passenger_demand/delhi_observed_hourly_passenger_profile.csv,24,4,Found
+Delhi observed passenger EDA summary,processed_data/eda/delhi_observed_passenger_demand/delhi_observed_passenger_eda_summary.csv,1,9,Found
+Delhi observed hourly passenger EDA chart,processed_data/eda/delhi_observed_passenger_demand/delhi_observed_hourly_passengers.png,N/A,N/A,Found - visualization
+Delhi observed passenger EDA summary - combined output,processed_data/eda/delhi_observed_passenger_eda_summary.csv,1,9,Found

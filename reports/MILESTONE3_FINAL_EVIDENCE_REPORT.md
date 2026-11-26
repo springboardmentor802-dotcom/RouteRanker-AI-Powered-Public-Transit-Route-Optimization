@@ -347,7 +347,7 @@ Do not present hypothetical simulations or review candidates as implemented serv
 
 ## 8. Evidence file inventory
 
-The accompanying inventory records 42 evidence entries, including file availability and row/column counts. Twelve entries cover the supplemental Delhi date-matched and exact date-hour ticketing validation outputs.
+The accompanying inventory records 47 evidence entries, including file availability and row/column counts. Twelve entries cover the supplemental Delhi date-matched and exact date-hour ticketing validation outputs.
 
 ## Supplemental External-Data Analysis: Delhi Ticketing (October 2026)
 
@@ -582,6 +582,45 @@ Saved outputs:
 - `processed_data/passenger_demand/delhi_exact_date_hour_agency_summary_at_least_1_candidate.csv`
 - `processed_data/passenger_demand/delhi_exact_date_hour_observations_at_least_1_candidate.csv`
 - `processed_data/passenger_demand/delhi_route_level_binomial_tests.csv`
+### Candidate-level Delhi ticketing enrichment and hourly EDA
+
+The existing 1,802 inefficient-route review candidates were enriched
+with separately sourced Delhi ticketing features where a route match
+was available. The original candidate membership was preserved:
+1,802 rows remain, with zero candidates added or removed. The output
+contains 89 columns, including 12 passenger-evidence fields.
+
+The enrichment is restricted to the `bus` GTFS dataset, which contains
+the DTC and DIMTS agencies. Candidate-level matching results:
+
+- 200 candidates belong to the `bus` dataset.
+- 68 bus candidates have matched observed ticketing data.
+- 132 bus candidates have no observed ticketing data in the matched
+  passenger feature file.
+- The other 1,602 candidates belong to datasets for which this Delhi
+  ticketing source is not applicable.
+
+The 68 matched candidate routes account for 20,478 recorded passengers
+across their available observation periods. This is a sum of recorded
+ticketing observations for those candidate routes, not a complete
+passenger count or a measure of occupancy. Missing observations were
+not converted to zero. These ticketing features were not used to alter
+the existing schedule-derived classification target or candidate
+screening membership.
+
+A separate hourly EDA profile was generated from the uniquely mapped
+Delhi DTC/DIMTS ticketing summary. It validates all 24 clock hours and
+contains 194,790 observed route-hour rows, 1,044,671 ticket records,
+and 1,123,642 recorded passengers. The highest recorded hourly total
+was 154,711 at 09:00. These totals describe the mapped ticketing file;
+they are not a complete network ridership census.
+
+The EDA outputs include an hourly profile CSV, a one-row summary CSV,
+and an hourly visualization. The original-source audit remains
+unchanged: actual passenger-count fields were not identified in the
+original GTFS source files across the ten datasets. Delhi ticketing
+remains supplemental external evidence, not GTFS passenger data.
+
 ### Limitations and milestone status
 
 This supplemental external-data analysis covers uniquely mapped ticket records associated with the Delhi `bus` GTFS feed (DIMTS and DTC). It is separate from the audit of the original source datasets. The original-source audit did not identify actual passenger-count fields in any of the 10 GTFS datasets. Therefore, passenger-count validation using the original datasets remains unavailable.
