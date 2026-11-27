@@ -177,7 +177,7 @@ def network_map(opt, res, selected=None, top_n=40, labels=True):
 # ----------------------------------------------------------------------------- sign-in
 def login_screen():
     """Show the sign-in form (or first-time setup) and stop the script until someone is signed in."""
-    st.title("🚌 RouteRanker")
+    st.title("RouteRanker")
     if not auth.has_users():
         st.subheader("First-time setup: create the Planner account")
         st.caption("The planner loads data, changes settings, downloads results and manages other users.")
@@ -405,14 +405,14 @@ if is_planner:
                 st.rerun()
 
 if page != "Home" and res is None:
-    st.title(f"🚌 {page}")
+    st.title(f"{page}")
     st.info("No data has been loaded yet. " + ("Open **Data** in the sidebar, choose the GTFS folder and click **Run analysis**."
                                                 if is_planner else "Ask a planner to load a dataset, then refresh this page."))
     st.stop()
 
 # ============================================================================= HOME
 if page == "Home":
-    st.title("🚌 RouteRanker")
+    st.title("RouteRanker")
     st.subheader("AI-powered public transit route optimisation")
     with st.container(border=True):
         st.markdown("**Project briefing.** RouteRanker reads a city's GTFS timetable data, checks its quality, builds a profile for "
@@ -455,7 +455,7 @@ elif page == "Executive Dashboard":
         choice = st.selectbox("Route", list(labels))
     selected = None if labels[choice] is None else opt[opt["route_uid"] == labels[choice]].iloc[0]
 
-    st.title("🚌 Executive Dashboard")
+    st.title("Executive Dashboard")
     rh = res["route_hour"].assign(headway=lambda d: 60 / d["n_buses"])
     net_headway = rh.groupby("hour")["headway"].mean().reset_index()
     window_headway = net_headway[net_headway["hour"].between(h0, h1)]["headway"].mean()
@@ -522,7 +522,7 @@ elif page == "Executive Dashboard":
 
 # ============================================================================= DATA AUDIT
 elif page == "Data Audit":
-    st.title("🧪 Data Audit")
+    st.title("Data Audit")
     audit = res["audit"]
     k = st.columns(4)
     kpi(k[0], "Checks run", len(audit))
@@ -541,7 +541,7 @@ elif page == "Data Audit":
 
 # ============================================================================= ROUTE EXPLORER
 elif page == "Route Explorer":
-    st.title("🔎 Route Explorer")
+    st.title("Route Explorer")
     ranked = opt.sort_values("inefficiency_score", ascending=False)
     options = {f"{r.route_long_name} | {r.route_uid}": r.route_uid for r in ranked.itertuples()}
     pick = st.selectbox("Search or choose a route", list(options))
@@ -595,7 +595,7 @@ elif page == "Route Explorer":
 
 # ============================================================================= MODEL INTELLIGENCE
 elif page == "Model Intelligence":
-    st.title("🧠 Model Intelligence")
+    st.title("Model Intelligence")
     k = st.columns(5)
     kpi(k[0], "Accuracy (3 classes)", f"{mt['acc3']:.1%}")
     kpi(k[1], "Macro F1", f"{mt['f1_3']:.2f}")
@@ -631,7 +631,7 @@ elif page == "Model Intelligence":
 
 # ============================================================================= ROUTE CLUSTERING
 elif page == "Route Clustering":
-    st.title("🧩 Route Clustering")
+    st.title("Route Clustering")
     st.write(f"KMeans found **{mt['best_k']} route groups** (silhouette {mt['kmeans_silhouette']:.2f}). "
              f"DBSCAN marks **{mt['dbscan_outliers']} routes as outliers** that fit no group.")
     prof = df.groupby("cluster_name").agg(routes=("route_uid", "size"), trips_per_hr=("trips_per_hr", "mean"),
@@ -661,7 +661,7 @@ elif page == "Route Clustering":
 
 # ============================================================================= OVERLAP ANALYSIS
 elif page == "Overlap Analysis":
-    st.title("🔀 Overlap Analysis")
+    st.title("Overlap Analysis")
     st.write("Two routes overlap when they share most of their stops. Heavy overlap with low use points to routes that could be merged.")
     pairs = res["overlap_pairs"].copy()
     pairs["same_route"] = core._family(pairs["name_a"]) == core._family(pairs["name_b"])
@@ -691,7 +691,7 @@ elif page == "Overlap Analysis":
 
 # ============================================================================= TIMETABLE INTELLIGENCE
 elif page == "Timetable Intelligence":
-    st.title("⏱️ Timetable Intelligence")
+    st.title("Timetable Intelligence")
     st.write(f"High-traffic hours: **{to_windows(res['peak_hours'])}**")
     c1, c2 = st.columns(2)
     hourly = res["hourly"].assign(window=lambda d: np.where(d["hour"].isin(res["peak_hours"]), "High traffic", "Normal"))
@@ -729,7 +729,7 @@ elif page == "Timetable Intelligence":
 
 # ============================================================================= OPTIMIZATION SIMULATOR
 elif page == "Optimization Simulator":
-    st.title("🎛️ Optimization Simulator")
+    st.title("Optimization Simulator")
     st.write("Choose an objective in the sidebar (or Custom, for planners) and watch the network change.")
     k = st.columns(4)
     kpi(k[0], "Overcrowded routes", int(row.iloc[1]["after"]), f"{row.iloc[1]['change_%']:.0f}%")
@@ -767,7 +767,7 @@ elif page == "Optimization Simulator":
 
 # ============================================================================= RECOMMENDATION CENTER
 elif page == "Recommendation Center":
-    st.title("✅ Recommendation Center")
+    st.title("Recommendation Center")
     st.info("These suggestions support a decision. A planner must review each one, and savings are not guaranteed: "
             "demand is estimated and the impact is simulated.")
     c1, c2, c3 = st.columns([2, 1, 2])
@@ -796,7 +796,7 @@ elif page == "Recommendation Center":
 
 # ============================================================================= REPORTS & DOCS
 elif page == "Reports & Docs":
-    st.title("📄 Reports & Docs")
+    st.title("Reports & Docs")
     st.subheader("System architecture")
     st.graphviz_chart(ARCH_DOT)
     st.markdown("""
