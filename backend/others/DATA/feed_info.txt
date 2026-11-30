@@ -1,0 +1,5 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url,source_dataset
+P. Radha Krishna,https://github.com/Neo2308,en,20260830,20260930,2026-08-30-15-24-10,pradha.krishna.cse17@itbhu.ac.in,,andhrapradesh
+BLRTransit,https://blrtransit.com,en,20260819,20270215,,,https://blrtransit.com,mumbai
+BLRTransit,https://blrtransit.com,en,20261007,20270405,,,https://blrtransit.com,pune
+Open Data Telangana,https://data.telangana.gov.in/,en,20260201,20310201,20260201,,,telangana

@@ -1,0 +1,10 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email,cemv_support,source_dataset
+1,APSRTC,https://www.apsrtconline.in/,Asia/Kolkata,en,,,,1,andhrapradesh
+DIMTS,Delhi Integrated Multi-Modal Transit System Ltd.,https://www.dimts.in/,Asia/Kolkata,en,,,,,delhi
+DTC,Delhi Transport Corporation,http://dtc.delhi.gov.in/,Asia/Kolkata,en,,,,,delhi
+KDMT,Kalyan Dombivali Municipal Transport,https://kdmc.gov.in,Asia/Kolkata,,+91 02512202132,,kalyandombivlitransport@gmail.com,,mumbai
+TMT,Thane Municipal Transport,https://www.thanecity.gov.in,Asia/Kolkata,,+91 02225394922,,,,mumbai
+BEST,Brihanmumbai Electric Supply and Transport,https://www.bestundertaking.com,Asia/Kolkata,,+91 1800227550,,transport@bestundertaking.com,,mumbai
+VVMT,Vasai-Virar Municipal Transport,https://vvcmc.in,Asia/Kolkata,,,,,,mumbai
+PMPML,Pune Mahanagar Parivahan Mahamandal Limited,https://www.pmpml.org,Asia/Kolkata,,+91 02024545454,,complaints@pmpml.org,,pune
+TGSRTC,Telangana State Road Transport Corporation,https://tgsrtc.telangana.gov.in/,Asia/Kolkata,en,,,,,telangana
