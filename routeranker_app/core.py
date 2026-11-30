@@ -50,7 +50,13 @@ def load_gtfs(folder):
         df.columns = df.columns.str.strip()
         info[name] = dict(rows=len(df), empty_columns=[c for c in df.columns if df[c].isna().all()],
                           duplicates=int(df.duplicated().sum()))
-        gtfs[name] = df.dropna(axis=1, how="all").drop_duplicates()
+        df = df.dropna(axis=1, how="all").drop_duplicates()
+        key = {"routes": "route_id", "trips": "trip_id", "stops": "stop_id"}.get(name)
+        info[name]["duplicate_ids"] = 0
+        if key and key in df.columns:                                   # the same id twice would multiply every join
+            info[name]["duplicate_ids"] = int(df.duplicated(key).sum())
+            df = df.drop_duplicates(key, keep="first")
+        gtfs[name] = df
     gtfs["_info"] = info                      # what the data audit page reports
     return gtfs
 
@@ -70,6 +76,9 @@ def audit_gtfs(gtfs):
     add("Empty columns (dropped)", "; ".join(f"{k}: {', '.join(v)}" for k, v in empties.items()) or "none", not empties, warn=True)
     dups = {k: v["duplicates"] for k, v in info.items() if v["duplicates"]}
     add("Duplicate rows (removed)", "; ".join(f"{k} {v:,}" for k, v in dups.items()) or "none", not dups, warn=True)
+    dup_ids = {k: v["duplicate_ids"] for k, v in info.items() if v.get("duplicate_ids")}
+    add("Duplicate IDs in routes, trips or stops (first kept)", "; ".join(f"{k} {v:,}" for k, v in dup_ids.items()) or "none",
+        not dup_ids, warn=True)
     n = int((~trips["route_id"].isin(routes["route_id"])).sum())
     add("Trips pointing to a missing route", f"{n:,}", n == 0)
     n = int((~st["trip_id"].isin(trips["trip_id"])).sum())
@@ -146,12 +155,13 @@ def build_features(gtfs, city="City"):
     st = st[ok][["trip_id", "stop_id", "stop_sequence", "arrival_time", "departure_time"]].copy()
     n_stops = st.groupby("trip_id")["stop_id"].transform("size")
     st = st[n_stops >= 2]
+    if st.empty:
+        raise ValueError("No valid stop times found after cleaning. Check that route_id, trip_id and stop_id use the same "
+                         "format in every file, that times look like 08:30:00, and that stop coordinates are inside India.")
     st["dep_sec"] = _to_seconds(st["departure_time"])
     st["arr_sec"] = _to_seconds(st["arrival_time"])
     st["hour"] = ((st["dep_sec"] // 3600) % 24).astype("int8")
     st = st.drop(columns=["arrival_time", "departure_time"]).merge(trips[["trip_id", "route_id"]], on="trip_id")
-    if st.empty:
-        raise ValueError("No valid stop times found after cleaning.")
 
     # stop usage (demand proxy: busier stop = more passengers)
     stop_events = st.groupby("stop_id").size().rename("n_events")
@@ -226,6 +236,7 @@ def build_features(gtfs, city="City"):
     df["stops_per_km"] = df["n_unique_stops"] / df["route_km"].clip(lower=0.5)
     df["load_ratio"] = df["demand_proxy"] / df["trips_per_hr"]      # demand relative to supply
     df["agency_DTC"] = (df["agency_id"] == "DTC").astype(int)
+    df["route_long_name"] = df["route_long_name"].fillna(df["route_id"].astype(str)).astype(str)     # a blank name falls back to the id
     df["route_family"] = _family(df["route_long_name"])
     df.insert(0, "city", city)
     df.insert(1, "route_uid", city + "_" + df["route_id"].astype(str))
@@ -411,8 +422,10 @@ def optimize(df, pairs, max_up=2.0, max_down=0.5, merge_overlap=0.8, long_quanti
 
     need = r["demand_proxy"] / r.groupby("city")["load_ratio"].transform("median")
     r["new_trips_per_hr"] = r["trips_per_hr"]
-    m = r["action"] == "Increase frequency"; r.loc[m, "new_trips_per_hr"] = np.minimum(need[m], r.loc[m, "trips_per_hr"] * max_up)
-    m = r["action"] == "Reduce frequency";   r.loc[m, "new_trips_per_hr"] = np.maximum(need[m], r.loc[m, "trips_per_hr"] * max_down)
+    m = r["action"] == "Increase frequency"
+    r.loc[m, "new_trips_per_hr"] = np.maximum(r.loc[m, "trips_per_hr"], np.minimum(need[m], r.loc[m, "trips_per_hr"] * max_up))
+    m = r["action"] == "Reduce frequency"
+    r.loc[m, "new_trips_per_hr"] = np.minimum(r.loc[m, "trips_per_hr"], np.maximum(need[m], r.loc[m, "trips_per_hr"] * max_down))
     m = r["action"] == "Split";              r.loc[m, "new_trips_per_hr"] = r.loc[m, "trips_per_hr"] * 2
     m = r["action"] == "Absorb merged route"; r.loc[m, "new_trips_per_hr"] = r.loc[m, "trips_per_hr"] + r.loc[m, "absorbed_tph"]
     retired = (r["action"] == "Merge").to_numpy()
