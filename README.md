@@ -1,279 +1,471 @@
 # RouteRanker
 
-## AI-Powered Public Transit Route Optimization
 
-RouteRanker explores public-transit schedule data in **General Transit
-Feed Specification (GTFS)** format. The project uses data analysis and
-Python-based tools to inspect transit routes, trips, stops, stop times,
-and scheduled service patterns across multiple city feeds.
 
-The current work focuses on building a reliable data-analysis pipeline
-and testing schedule-based route search. The project is still under
-development; results should be interpreted as analysis of published
-schedules, not as live traffic predictions.
+## AI-Powered Public Transit Route Analysis and Optimization
 
-## Project goals
 
--   Load and inspect GTFS datasets from multiple transit feeds.
--   Validate key identifiers and relationships between routes, trips,
-    stops, and stop times.
--   Perform exploratory data analysis (EDA) to understand data coverage
-    and scheduled service patterns.
--   Engineer route-level and trip-level features for comparison.
--   Explore route clustering as a way to group routes with similar
-    characteristics.
--   Test route-search logic using stop sequences and scheduled
-    arrival/departure times.
 
-## Current progress
+RouteRanker is a Python-based public-transit analysis project using General Transit Feed Specification (GTFS) schedule data and supplementary observed bus ticketing records.
 
--   **Dataset validation:** Validation scripts check dataset folders and
-    common GTFS relationships, including missing references and
-    duplicate identifiers.
--   **EDA:** Scripts generate dataset summaries and visualizations for
-    scheduled activity, distance, duration, and route features.
--   **Feature engineering:** Route-feature tables and prepared feature
-    outputs have been generated for multiple feeds.
--   **Clustering:** Route-clustering scripts and outputs are available
-    for multiple datasets.
--   **Route search:** A Telangana route-search test was run using
-    scheduled stop times. One tested example was Charminar to City
-    College, where a direct scheduled trip was found with a four-minute
-    timetable interval.
--   **Still to validate:** Travel-time calculations need further checks,
-    and the same end-to-end route-search validation has not yet been
-    established for every city dataset.
 
-## Data sources and coverage
 
-The working data includes multiple GTFS feeds, with folders and
-processed outputs associated with datasets such as:
+**Current project scope: Delhi only.**
 
--   Ahmedabad
--   Bengaluru
--   Chennai
--   Delhi
--   Kochi
--   Mumbai
--   Pune
--   Rajkot
--   Telangana
--   Other feed folders present in the local dataset collection
 
-Dataset names may reflect the original downloaded feed or folder name.
-Feed coverage and available files can differ between datasets.
 
-**Raw GTFS files are not included in this repository commit.** They are
-excluded to avoid committing large source datasets. Obtain the
-appropriate datasets from their original providers and place them in the
-expected local `dataset/` directory before running scripts that require
-raw data. Always follow the source provider's terms and attribution
-requirements.
+The project combines Delhi Transport Corporation (DTC) and Delhi Integrated Multi-Modal Transit System (DIMTS) GTFS data with October 2026 ticketing records. It examines scheduled service patterns, observed ticketing activity, passenger-count prediction, route characteristics, and potential schedule improvements.
 
-## Repository structure
 
-``` text
+
+RouteRanker is an analytical decision-support prototype. It does not claim that proposed schedule changes have been implemented or that operational improvements have been measured.
+
+
+
+## Project objectives
+
+
+
+\- Validate Delhi GTFS routes, trips, stops, service calendars, and stop-time relationships.
+
+\- Generate route-level features from scheduled service data.
+
+\- Match observed ticketing route labels to GTFS route patterns.
+
+\- Analyse ticketing activity by route, date, and hour.
+
+\- Evaluate passenger-count prediction using observed ticketing records.
+
+\- Classify routes by GTFS-derived scheduled-service intensity.
+
+\- Identify low-frequency routes for further investigation.
+
+\- Explore hypothetical schedule adjustments and route-pattern relationships.
+
+\- Present findings through an interactive Streamlit dashboard.
+
+
+
+## 1. Dataset overview
+
+
+
+### Delhi GTFS data
+
+
+
+The primary bus feed combines DTC and DIMTS records.
+
+
+
+| Component | Validated count |
+
+|---|---:|
+
+| Routes | 2,403 |
+
+| Trips | 89,393 |
+
+| Stops | 10,559 |
+
+| Stop-time events | 3,724,320 |
+
+| Service calendar entries | 1 service ID |
+
+
+
+The audited feed contains `calendar.txt`. The files `calendar\_dates.txt` and `shapes.txt` were not present.
+
+
+
+GTFS represents published scheduled service. It does not independently prove that every scheduled trip operated.
+
+
+
+### Observed ticketing data
+
+
+
+Source: `external\_data/delhi\_ticketing\_oct2026/October-Delhi.csv`
+
+
+
+Coverage: 1–31 October 2026.
+
+
+
+| Measure | Count |
+
+|---|---:|
+
+| Raw ticket records | 2,559,899 |
+
+| Raw recorded passengers | 2,753,606 |
+
+| Uniquely mapped ticket records | 1,044,671 |
+
+| Passengers in uniquely mapped records | 1,123,642 |
+
+| Uniquely mapped GTFS route patterns | 969 |
+
+| Unmatched route-label rows | 885 |
+
+| Ambiguous route-label rows | 405 |
+
+
+
+Approximately **40.8% of source ticket records** were uniquely mapped to GTFS route patterns. The mapping includes 573 DTC and 396 DIMTS routes.
+
+
+
+These figures describe the mapping process, not complete network-wide passenger coverage. Unmatched and ambiguous records are not treated as confirmed route matches.
+
+
+
+Ticketing records represent recorded transactions and passenger counts in the supplied source. They should not be interpreted as a complete census of passenger boardings, vehicle occupancy, or overcrowding.
+
+
+
+## 2. Passenger-count modelling
+
+
+
+The passenger-count modelling workflow is implemented in:
+
+
+
+`scripts/train\_delhi\_passenger\_demand.py`
+
+
+
+The prediction target is `recorded\_passengers`, using rows with observed ticketing data.
+
+
+
+The model uses a time-based split:
+
+
+
+| Split | Period | Rows |
+
+|---|---|---:|
+
+| Training | October 1–24, 2026 | 149,726 |
+
+| Testing | October 25–31, 2026 | 45,064 |
+
+
+
+Only 9 test observations from 8 routes were unseen during training. This is too small to establish reliable generalization to unseen routes.
+
+
+
+### Model evaluation
+
+
+
+| Model | MAE | RMSE | R² |
+
+|---|---:|---:|---:|
+
+| Route-hour baseline | 2.4599 | 4.3484 | 0.7587 |
+
+| Weekday-weekend calendar baseline | 2.3366 | 3.9829 | 0.7976 |
+
+| Random Forest | 3.0990 | 5.3999 | 0.6279 |
+
+| XGBoost | 3.3480 | 6.4774 | 0.4646 |
+
+
+
+The weekday-weekend calendar baseline performed best among the evaluated approaches. The tested machine-learning models did not outperform that baseline on the reported test split.
+
+
+
+The results indicate that historical route, hour, and weekday/weekend patterns provide a useful baseline for predicting recorded passenger counts in the observed ticketing data. They do not establish complete passenger demand across Delhi or predict actual vehicle occupancy.
+
+
+
+## 3. Scheduled-service intensity classification
+
+
+
+A separate classification experiment groups routes by **scheduled-service intensity**, not passenger demand.
+
+
+
+The target variable is:
+
+
+
+`mean\_scheduled\_trips\_per\_active\_service\_day`
+
+
+
+The Low, Medium, and High class boundaries were derived from training-data quantiles.
+
+
+
+| Boundary | Value |
+
+|---|---:|
+
+| 33rd percentile | 14 scheduled trips |
+
+| 67th percentile | 38 scheduled trips |
+
+
+
+### XGBoost classification results
+
+
+
+| Metric | Result |
+
+|---|---:|
+
+| Accuracy | 53.01% |
+
+| Balanced accuracy | 52.52% |
+
+| Macro F1 | 52.28% |
+
+
+
+This is an exploratory classification result. The classes describe a GTFS-derived measure of scheduled-service intensity. They must not be interpreted as passenger-demand categories or proof of actual operating frequency.
+
+
+
+## 4. Route screening and schedule simulation
+
+
+
+The Delhi route-screening workflow identified 200 low-frequency candidate routes for further investigation.
+
+
+
+A schedule-only simulation evaluated 169 candidates by adding one hypothetical scheduled departure per day. Thirty-one candidates were excluded because they had only one scheduled departure and could not be evaluated using the simulation method.
+
+
+
+For the 169 simulatable candidates, the median maximum scheduled gap changed from 280 minutes to 175 minutes in the hypothetical scenario.
+
+
+
+This is a timetable simulation, not an operational intervention. It does not demonstrate that additional buses or drivers are available, that the changes are operationally feasible, or that passengers experienced shorter waits.
+
+
+
+Route merge and split investigations are analytical reviews of route patterns. They do not represent approved or implemented service changes.
+
+
+
+## 5. Ticketing and schedule comparison
+
+
+
+The date-aware route-hour comparison contains 442,233 rows.
+
+
+
+| Comparison category | Rows |
+
+|---|---:|
+
+| Schedule and ticketing both available | 166,655 |
+
+| Schedule available only | 247,443 |
+
+| Ticketing available, schedule unavailable | 28,135 |
+
+
+
+The ticketing-without-schedule category covers 694 routes, 101,556 ticket records, and 109,332 recorded passengers.
+
+
+
+These records are retained as a distinct evidence category rather than being treated as matched scheduled departures.
+
+
+
+## 6. Streamlit dashboard
+
+
+
+The dashboard in `app.py` presents the Delhi analysis, including:
+
+
+
+\- GTFS and ticketing coverage
+
+\- Route-level ticketing summaries
+
+\- Passenger-count model evaluation
+
+\- Scheduled-service intensity classification
+
+\- Route clustering and route screening
+
+\- Hypothetical additional-departure simulation
+
+\- Route merge/split analytical review
+
+\- Methodology and interpretation notes
+
+
+
+### Launching the dashboard
+
+
+
+From the repository root, activate the project environment and run:
+
+
+
+```powershell
+
+streamlit run .\\app.py
+
+```
+
+
+
+The dashboard reads local project data and processed outputs. Ensure the expected input files are available before launching it.
+
+
+
+## 7. Repository structure
+
+
+
+```text
+
 RouteRanker-Team/
-├── dataset/                         # Local raw GTFS feeds (not committed)
-├── processed_data/
-│   ├── *_route_features.csv         # Generated route-feature tables
-│   ├── *_prepared_features.csv      # Prepared feature data, where available
-│   ├── clustering_results/          # Cluster assignments, profiles, and plots
-│   └── eda_charts/                  # EDA charts and review outputs
-├── check_gtfs_quality.py            # GTFS quality checks
-├── check_trip_durations.py          # Trip-duration inspection
-├── cluster_routes.py                # Route clustering
-├── eda_dataset.py                   # Dataset-level EDA
-├── eda_features.py                  # Feature-level EDA
-├── feature_engineering.py           # Feature generation
-├── find_direct_routes.py            # Direct-route search utilities
-├── inspect_gtfs_times.py            # GTFS time inspection
-├── inspect_one_trip.py              # Inspect a selected trip
-├── inspect_suspicious_trips.py      # Investigate suspicious trip records
-├── preprocess_data.py               # Data preprocessing
-├── route_search.py                  # Route-search test
-├── route_search_telangana_backup.py # Backup of Telangana route search
-├── validate_dataset.py              # Dataset inventory/validation
-├── validate_stop_times.py           # Stop-time validation
+
+├── app.py
+
+├── dataset/
+
+│   └── bus/                         # Delhi DTC + DIMTS GTFS feed
+
+├── external\_data/
+
+│   └── delhi\_ticketing\_oct2026/     # October 2026 ticketing source
+
+├── processed\_data/
+
+│   ├── delhi\_passenger\_demand/
+
+│   ├── eda/
+
+│   └── bus\_route\_features\_with\_observed\_passengers.csv
+
+├── reports/
+
+│   └── DELHI\_FINAL\_PROJECT\_REPORT.md
+
+├── scripts/
+
+│   └── train\_delhi\_passenger\_demand.py
+
+├── docs/
+
+├── identify\_inefficient\_routes.py
+
 └── README.md
+
 ```
 
-The exact local folder contents may vary as development continues.
-Generated files in `processed_data/` are analysis outputs, not original
-GTFS source files.
 
-## GTFS files used
 
-The scripts may work with the following standard GTFS tables when they
-are present in a feed:
+This is a high-level view of the main project components. Additional scripts, intermediate outputs, and documentation are present in the repository.
 
-  -----------------------------------------------------------------------
-  File                                Purpose
-  ----------------------------------- -----------------------------------
-  `agency.txt`                        Transit agency information and time
-                                      zone
 
-  `calendar.txt`                      Regular service days and validity
-                                      dates
 
-  `calendar_dates.txt`                Added or removed service dates,
-                                      when provided
+### Important input and output files
 
-  `routes.txt`                        Route and agency identifiers and
-                                      route types
 
-  `trips.txt`                         Trips associated with routes and
-                                      service IDs
 
-  `stops.txt`                         Stop identifiers, names, and
-                                      coordinates
+| File or directory | Purpose |
 
-  `stop_times.txt`                    Scheduled arrivals, departures, and
-                                      stop sequence
+|---|---|
 
-  `shapes.txt`                        Geographic path points, when
-                                      provided
+| `dataset/bus/` | Combined Delhi DTC and DIMTS GTFS data |
 
-  `fare_attributes.txt`,              Fare information, when provided
-  `fare_rules.txt`                    
+| `external\_data/delhi\_ticketing\_oct2026/October-Delhi.csv` | October 2026 ticketing source |
 
-  `feed_info.txt`                     Feed publisher and version details,
-                                      when provided
-  -----------------------------------------------------------------------
+| `processed\_data/bus\_route\_features\_with\_observed\_passengers.csv` | Route-level GTFS and observed-ticketing features |
 
-Not every feed contains every optional file. The presence and
-completeness of a file should be checked before using it in an analysis.
+| `processed\_data/delhi\_passenger\_demand/` | Passenger-count model outputs and evaluation |
 
-## Telangana dataset snapshot
+| `external\_data/delhi\_ticketing\_oct2026/delhi\_date\_aware\_route\_hour\_schedule\_passenger\_comparison\_oct2026.csv` | Date-aware schedule and ticketing comparison |
 
-The initial EDA for the Telangana TGSRTC feed recorded:
+| `reports/DELHI\_FINAL\_PROJECT\_REPORT.md` | Detailed Delhi project evidence report |
 
-  Item                      Count
-  ------------------- -----------
-  Stops                     5,028
-  Routes                    1,031
-  Trips                    44,892
-  Stop-time records     1,132,807
 
-The reviewed Telangana feed used route type `3` for its 1,031 route
-records. The dataset's service calendar covered all seven days of the
-week for the recorded validity period. These are feed-level observations
-and should be rechecked if the source data is updated.
 
-## Data validation
+Raw GTFS and ticketing files may be subject to provider terms and data-sharing restrictions. Check source-provider requirements before redistributing source data.
 
-The validation workflow checks for common structural problems,
-including:
 
--   Duplicate stop, route, or trip identifiers.
--   Missing references between trips and routes.
--   Missing references between stop-time records and trips or stops.
--   Missing stop coordinates.
--   Trips without associated stop-time records.
--   Dataset inventory and calendar coverage.
 
-For the Telangana feed reviewed during development, the quality checks
-reported no duplicate stop, route, or trip IDs, no unknown references in
-the tested relationships, no missing stop coordinates, and no trips
-without stop-time records. These findings apply to the checked feed and
-are not a guarantee that every dataset is error-free.
+## 8. Reproducibility
 
-When combining multiple feeds, retain the source-feed identifier in
-joins and grouping where possible. IDs from different feeds may overlap
-and should not automatically be treated as globally unique.
 
-## Feature engineering and exploratory analysis
 
-The current processed outputs include route-level feature tables,
-prepared Telangana features, route-cluster assignments, cluster
-profiles, and EDA charts. These outputs support investigation of:
+1\. Use the project Python environment and install the dependencies required by the relevant scripts.
 
--   Scheduled trip and stop patterns.
--   Route-level comparisons.
--   Trip duration and distance distributions where those values can be
-    derived.
--   Scheduled stop activity by hour.
--   Route clusters and their feature profiles.
--   Records that may need additional quality review.
+2\. Ensure the Delhi GTFS feed is available under `dataset/bus/`.
 
-Feature definitions and assumptions should be checked in the relevant
-Python script before interpreting a generated column. A feature or chart
-is useful for exploration, but does not by itself establish service
-quality or passenger demand.
+3\. Ensure the October 2026 ticketing source is available at the expected `external\_data/` path.
 
-## Route search and travel-time interpretation
+4\. Run the relevant validation and processing scripts from the repository root.
 
-The Telangana route-search test examined scheduled trips between
-selected stops. For example, a direct scheduled trip was found from
-Charminar to City College with a timetable interval of approximately
-four minutes.
+5\. Review script input paths and configuration before execution.
 
-This is a **scheduled timetable result**, not a measurement of actual
-journey time. GTFS schedules do not by themselves provide real-time
-traffic, delays, passenger counts, or observed travel times. Stop names
-can also occur more than once, so searches should use stop IDs and
-verify the selected stop.
+6\. Launch the dashboard using `streamlit run .\\app.py`.
 
-Further validation should compare calculated durations with the source
-stop times, account for GTFS times that extend beyond `24:00:00`, check
-stop sequence ordering, and test multiple routes and datasets.
 
-## Running the project
 
-1.  Install Python and create a virtual environment.
-2.  Install the Python packages imported by the script you intend to
-    run.
-3.  Download the relevant GTFS feed and place its extracted files under
-    the expected local `dataset/` directory.
-4.  Check the script's configured input path before running it.
-5.  Run the appropriate script from the repository root.
+Some scripts depend on previously generated intermediate files. Run the required upstream processing steps before downstream analysis. Consult each script and the final report for its specific inputs and assumptions.
 
-Example commands in PowerShell:
 
-``` powershell
-python validate_dataset.py
-python check_gtfs_quality.py
-python eda_dataset.py
-python feature_engineering.py
-python cluster_routes.py
-python route_search.py
-```
 
-These scripts may have dataset-specific paths or assumptions. Review the
-configuration at the top of a script and adjust it for the feed you want
-to analyze. Run validation before relying on generated features or
-route-search results.
+## 9. Limitations and interpretation
 
-## Limitations
 
--   The analysis primarily uses scheduled GTFS data.
--   Real-time traffic, delays, passenger counts, and observed journey
-    times have not been established by the current findings.
--   GTFS feeds differ in completeness, naming, time formats, and
-    service-calendar structure.
--   A high number of shared stops does not prove two routes are
-    duplicates or inefficient.
--   A low scheduled trip count does not prove low passenger demand.
--   Stop density does not directly measure accessibility or service
-    quality.
--   Clustering results depend on selected features, preprocessing, and
-    parameter choices; they require interpretation and validation.
--   Multi-city support and travel-time validation are ongoing tasks.
-- **Delhi GTFS data:** 7,904 out of 16,562 trips (47.72%) have no corresponding stop-time records. These trips cannot be used for analyses requiring stop-level information.
-- **Passenger data:** Passenger counts are not available in the collected GTFS feeds. Scheduled departures represent service frequency, not actual passenger demand.
 
-## Next steps
+\- **Scheduled versus operated service:** GTFS represents published schedules. It does not prove that scheduled trips actually operated.
 
--   Complete travel-time validation against GTFS stop-time sequences.
--   Test route search consistently across the available city feeds.
--   Document script inputs, outputs, and required dependencies.
--   Review clustering quality and feature assumptions.
--   Improve reproducibility by centralizing dataset paths and
-    configuration.
+\- **Ticketing coverage:** Approximately 40.8% of source ticket records were uniquely mapped to GTFS route patterns. Unmatched and ambiguous records limit coverage.
 
-## Project status
+\- **Recorded passengers:** Ticketing passenger counts are observations from the supplied transaction source, not a complete census of boardings or vehicle occupancy.
 
-RouteRanker is an active development project. The repository currently
-contains analysis and validation scripts plus processed outputs. Results
-should be treated as exploratory until the remaining validation steps
-are completed.
+\- **No occupancy evidence:** The project does not establish overcrowding, load factors, or passenger capacity utilization.
+
+\- **Prediction scope:** Passenger-count models are evaluated on observed ticketing rows. The small number of unseen-route test observations does not support strong claims about new-route generalization.
+
+\- **Classification scope:** Low, Medium, and High classes describe GTFS-derived scheduled-service intensity, not passenger demand.
+
+\- **Simulation scope:** Additional departures are hypothetical schedule changes. No operational implementation or before-and-after impact measurement has been performed.
+
+\- **Route-pattern interpretation:** Shared stops or similar stop sequences do not by themselves prove that routes are duplicates or should be merged.
+
+\- **Data availability:** The audited feed did not contain `calendar\_dates.txt` or `shapes.txt`. Analyses requiring those files or geographic route geometry are constrained accordingly.
+
+\- **No real-time evidence:** The current analysis does not establish real-time traffic, delays, vehicle locations, or observed journey times.
+
+
+
+## 10. Project status
+
+
+
+The current completed scope is the Delhi end-to-end analysis using the available GTFS schedule feed and October 2026 observed ticketing data.
+
+
+
+The dashboard and final evidence report present the resulting analyses with their data-coverage and methodology limitations.
+
+
+
+RouteRanker should be interpreted as a reproducible analytical and decision-support prototype, not as a deployed transit optimization system or a measured operational improvement.

@@ -72,7 +72,13 @@ st.markdown(
     html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {{
         background:{BG} !important; color:{TEXT} !important;
     }}
-    .block-container {{ max-width:1500px; padding-top:1.25rem; padding-bottom:2.5rem; }}
+    .block-container {{
+        width:100%; max-width:1500px; box-sizing:border-box;
+        padding:1.25rem clamp(1rem, 3vw, 2rem) 2.5rem;
+    }}
+    [data-testid="stHeader"], [data-testid="stToolbar"] {{
+        background:{BG} !important;
+    }}
     [data-testid="stMarkdownContainer"], [data-testid="stMarkdownContainer"] p,
     [data-testid="stMarkdownContainer"] li, [data-testid="stCaptionContainer"] p {{
         color:{TEXT};
@@ -219,8 +225,12 @@ def header(title: str, subtitle: str) -> None:
 
 def note(text: str, warning: bool = False) -> None:
     css = "rr-callout rr-warning" if warning else "rr-callout"
-    # Callers supply fixed, authored explanatory text and simple Markdown emphasis.
-    st.markdown(f'<div class="{css}">{text}</div>', unsafe_allow_html=True)
+    parts = text.split("**")
+    formatted = "".join(
+        part if index % 2 == 0 else f"<strong>{part}</strong>"
+        for index, part in enumerate(parts)
+    )
+    st.markdown(f'<div class="{css}">{formatted}</div>', unsafe_allow_html=True)
 
 
 def missing(label: str, key: str) -> None:

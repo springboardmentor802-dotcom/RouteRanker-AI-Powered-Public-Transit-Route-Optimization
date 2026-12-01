@@ -1,106 +1,134 @@
-# RouteRanker — Week 3 Documentation
-## Exploratory Data Analysis and Route Analysis
+﻿# RouteRanker – Week 3 Documentation
+
+## Delhi Exploratory Data Analysis and Route Analysis
 
 ### 1. Overview
-Week 3 focused on Exploratory Data Analysis (EDA) of public transit GTFS datasets for RouteRanker, an AI-powered public transit route optimization project.
 
-The objective was to understand transit service patterns, analyze scheduled departures, visualize stop locations, and identify routes that may need further investigation.
+Week 3 focused on exploratory data analysis (EDA) of the combined Delhi DTC/DIMTS bus GTFS feed. The objective was to understand scheduled service patterns, examine route and stop distributions, identify low-service candidates and investigate potential route overlaps.
+
+The current project scope is Delhi only.
 
 ### 2. Objectives
-- Analyze the available GTFS datasets.
-- Study scheduled trip and departure patterns.
-- Identify peak scheduled departure hours.
-- Generate stop-density heatmaps.
-- Identify candidate low-service routes.
-- Detect potentially overlapping routes and matching stop sequences.
-- Prepare outputs for subsequent travel-time validation and route optimization.
 
-### 3. Datasets
-EDA was performed across 10 dataset folders:
+- Analyze Delhi route and trip characteristics.
+- Examine scheduled departures by hour.
+- Study route and stop distributions.
+- Identify low scheduled-service candidates for review.
+- Examine shared-stop overlap and ordered stop-sequence matches.
+- Identify schedule records that warrant further investigation.
 
-1. Ahmedabad
-2. Bangalore MTC
-3. Bus dataset
-4. Chennai
-5. Delhi DTC
-6. Kochi Transport
-7. Mumbai
-8. Pune
-9. Rajkot
-10. Telangana TGSRTC
+### 3. Dataset
 
-The datasets were analyzed using available GTFS files, including `stops.txt`, `routes.txt`, `trips.txt`, and `stop_times.txt`, depending on availability.
+The EDA uses the combined Delhi bus feed under `dataset/bus`.
+
+The route service summary contains 2,403 Delhi routes. The EDA route IDs were independently compared with the prepared route-level feature dataset. Both contain 2,403 route IDs, with no IDs missing from either dataset.
 
 ### 4. Methodology
+
 The EDA workflow included:
 
-- Loading and inspecting GTFS data.
-- Extracting scheduled departure times.
-- Grouping departures by hour to identify peak scheduled service periods.
-- Plotting stop locations to understand their spatial distribution.
-- Generating route-review and low-service candidate reports.
-- Comparing ordered route stop sequences to identify potential matches.
-- Exporting charts and CSV reports for further analysis.
+- Summarizing scheduled trips and distinct stops served by route.
+- Grouping scheduled departures by hour.
+- Examining route-level duration and distance distributions.
+- Visualizing route and stop density.
+- Identifying low scheduled-service candidates.
+- Reviewing routes with unusual schedule characteristics.
+- Comparing shared stops and ordered stop sequences.
+
+All frequency and time-based findings are derived from GTFS schedule information unless explicitly identified as observed ticketing data.
 
 ### 5. Key Findings
 
-#### 5.1 Peak Scheduled Departure Hours
+#### 5.1 Route Service Summary
 
-| Dataset | Peak departure hour | Departures in peak hour |
-|---|---:|---:|
-| Ahmedabad | 07:00 | 1,072 |
-| Bangalore MTC | 08:00 | 4,504 |
-| Bus dataset | 15:00 | 5,982 |
-| Chennai | 14:00 | 3,071 |
-| Delhi DTC | 15:00 | 608 |
-| Kochi Transport | 06:00 | 933 |
-| Mumbai | 08:00 | 6,485 |
-| Pune | 08:00 | 1,186 |
-| Rajkot | 16:00 | 234 |
-| Telangana TGSRTC | 07:00 | 3,183 |
+The Delhi route service summary contains 2,403 route records. It includes scheduled trip counts and distinct stops served by route.
 
-These values represent scheduled trip departures, not actual passenger demand. The results indicate that peak scheduled service times vary across datasets.
+The prepared route-level feature dataset and EDA route summary have matching route-ID coverage.
 
-#### 5.2 Stop-Density Analysis
-Stop-density heatmaps were generated for all 10 datasets. These visualizations help examine the spatial distribution of transit stops and identify areas with relatively high or low stop concentrations.
+#### 5.2 Scheduled Departures
 
-#### 5.3 Route Overlap and Sequence Analysis
-The analysis generated candidate reports for potentially overlapping routes and matching ordered stop sequences. These matches can help identify routes for further investigation.
+The hourly scheduled departure profile is available in:
 
-A matching stop sequence does not automatically mean that two routes are duplicates. Direction, service patterns, timing, and route geometry must also be considered.
+`processed_data/eda/bus/hourly_scheduled_departures.csv`
 
-#### 5.4 Low-Service Route Candidates
-A CSV report was generated to identify routes that may warrant further review based on the implemented service-frequency criteria. These are candidates for investigation, not confirmed routes that should be removed.
+The corresponding visualization is:
+
+`processed_data/eda/bus/hourly_scheduled_departures.png`
+
+These outputs describe scheduled departures, not actual operated trips or passenger demand.
+
+#### 5.3 Low-Service Route Candidates
+
+The low-service candidate report contains 643 routes:
+
+`processed_data/eda/bus/low_service_route_candidates.csv`
+
+The report identifies routes for further schedule review based on the implemented service criteria. A low scheduled trip count alone does not establish that a route is inefficient or should be removed.
+
+#### 5.4 Routes Requiring Review
+
+The route review report contains 12 entries:
+
+`processed_data/eda/bus/routes_to_review.csv`
+
+These entries identify unusual schedule characteristics, including long trip durations or large gaps between scheduled stop times. They are review flags, not confirmed GTFS errors or evidence of actual service disruption.
+
+#### 5.5 Shared-Stop Overlap
+
+The shared-stop overlap candidate report contains 5,948 route pairs:
+
+`processed_data/eda/bus/shared_stop_overlap_candidates.csv`
+
+These pairs are candidates for further structural comparison. Shared stops do not prove that two routes are duplicates or suitable for merging.
+
+#### 5.6 Ordered Stop-Sequence Matches
+
+The ordered route-sequence comparison contains 68 exact ordered sequence matches:
+
+`processed_data/eda/bus/ordered_route_sequence_matches.csv`
+
+An exact sequence match is evidence of structural similarity in the compared data. It does not independently establish that the routes have identical service, direction, timing, operational ownership or passenger usage.
 
 ### 6. Generated Deliverables
 
-The main outputs are stored under `processed_data/eda_charts/`.
+The Delhi EDA outputs are stored under:
 
+`processed_data/eda/bus/`
+
+The available outputs include:
+
+- `route_service_summary.csv`
+- `hourly_scheduled_departures.csv`
 - `hourly_scheduled_departures.png`
-- `hourly_departure_profile_by_dataset.png`
-- `distance_distribution.png`
-- `trips_vs_distance.png`
-- `routes_to_review.csv`
 - `low_service_route_candidates.csv`
-- `route_overlap_candidates.csv`
+- `routes_to_review.csv`
+- `shared_stop_overlap_candidates.csv`
 - `ordered_route_sequence_matches.csv`
-- `stop_density/` — stop-density heatmaps for the 10 datasets
-
-The main analysis script is `eda_features.py`. Related scripts include `check_trip_durations.py` and `route_search.py`.
+- `missing_values.csv`
+- `numerical_summary.csv`
+- `top_routes.csv`
+- `bottom_routes.csv`
+- `top_15_routes.png`
+- `distance_distribution.png`
+- `duration_distribution.png`
+- `trips_vs_distance.png`
+- `trip_distribution.png`
+- `route_density_heatmap.png`
+- `stop_density_heatmap.png`
 
 ### 7. Limitations
-- GTFS scheduled times do not necessarily represent actual travel times.
-- Scheduled departure frequency does not directly measure passenger demand.
-- Low-service and route-overlap reports identify candidates that require validation.
-- Dataset coverage, time ranges, and service definitions may differ.
-- Further validation is required before using these results for operational route recommendations.
+
+- GTFS scheduled departures do not prove that trips operated.
+- Scheduled frequency is not a direct measure of passenger demand.
+- Long schedule gaps and unusual durations require contextual review.
+- Shared-stop overlap and matching sequences do not establish duplicate routes.
+- Candidate lists are intended for investigation, not automatic operational decisions.
+- Stop-density visualizations describe the available stop coordinates and do not measure passenger activity.
 
 ### 8. Next Steps
-1. Validate travel-time calculations and scheduled stop-time data.
-2. Investigate route-overlap and low-service candidates.
-3. Evaluate clustering results for route patterns.
-4. Integrate validated features into the RouteRanker optimization workflow.
-5. Document model evaluation and final results.
+
+The next stages use the validated Delhi features and EDA outputs for passenger-demand modelling, scheduled-service intensity classification and evidence-based route review. Model evaluation and proposed optimization scenarios must be assessed separately from operational implementation.
 
 ### 9. Conclusion
-Week 3 established the EDA outputs and initial route-analysis reports for 10 transit datasets. The generated visualizations and CSV reports provide a foundation for further travel-time validation, route-pattern evaluation, and optimization in RouteRanker.
+
+The Delhi EDA stage produced route service summaries, scheduled departure profiles, route and stop visualizations, low-service candidates and route-overlap investigation outputs. These artifacts provide an evidence base for subsequent modelling and route review while retaining the distinction between scheduled service and observed operations.

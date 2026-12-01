@@ -1,87 +1,116 @@
-# Week 2 Documentation – RouteRanker
-## Data Preparation, Cleaning and Feature Engineering
+﻿# Week 2 Documentation – RouteRanker
+
+## Delhi Data Preparation, Validation, EDA and Feature Engineering
 
 ### 1. Objective
-The objective of Week 2 was to prepare the collected GTFS datasets for analysis by checking data consistency, processing transit information and generating route-level features for the RouteRanker project.
+
+The objective of this milestone was to prepare the Delhi GTFS feed for route-level analysis, validate schedule data, engineer route features and produce exploratory data analysis outputs. The current RouteRanker project scope is Delhi only.
 
 ### 2. Data Preparation
-The GTFS datasets collected during Week 1 were used as the input for data preparation.
 
-The main files considered during processing included:
+The active GTFS source is the combined DTC/DIMTS feed in `dataset/bus`.
 
-- `stops.txt` – stop names and geographic coordinates.
-- `routes.txt` – route identifiers and route information.
-- `trips.txt` – trips associated with routes and service IDs.
-- `stop_times.txt` – scheduled arrival and departure times at stops.
-- `calendar.txt` – service operating days and date ranges, when available.
+The preparation process uses the principal GTFS tables:
 
-The data was organized to support route analysis across the available transit datasets.
+- `routes.txt`
+- `trips.txt`
+- `stops.txt`
+- `stop_times.txt`
+- `calendar.txt`
 
-### 3. Data Cleaning and Quality Handling
-The project included dataset validation and consistency checks to identify issues that could affect downstream processing.
+The feed contains 2,403 routes, 89,393 trips, 10,559 stops and 3,724,320 stop-time records. The prepared route-level dataset contains 2,403 rows and 71 columns:
 
-The checks covered duplicate identifiers, invalid references between GTFS tables, missing stop coordinates and trips without stop-time records.
+`processed_data/bus_route_features_with_observed_passengers.csv`
 
-These checks helped assess the structural quality of the input data. Any additional cleaning or correction should be documented according to the operations actually performed by the processing scripts.
+### 3. Data Quality and Schedule Validation
 
-### 4. Feature Engineering
-Route-level feature processing was performed to convert raw GTFS information into structured data suitable for further analysis.
+The Delhi feed was checked for duplicate identifiers, broken references and schedule-time consistency.
 
-The generated output files include:
+The identifier and reference checks found no duplicate route, trip or stop IDs and no broken references between the checked GTFS tables.
 
-- `Ahmedabad_gtfs_compat_route_features.csv`
-- `bangalore_mtc_route_features.csv`
-- `bus_route_features.csv`
-- `chennai-unified-gtfs_route_features.csv`
-- `delhi-dtc-20feb19_route_features.csv`
-- `KochiTransport_route_features.csv`
-- `mumbai_gtfs_compat_route_features.csv`
-- `pune_mdb-3137-202610080025_route_features.csv`
-- `Rajkot_gtfs_compat_route_features.csv`
-- `telangana_opendata_gtfs_tgsrtc_08_february_2026_route_features.csv`
+The schedule-time validation summary for the Delhi bus feed reported:
 
-These files are stored in the `processed_data` directory.
+- 89,393 trips examined.
+- Zero invalid stop sequences.
+- Zero invalid arrival/departure values.
+- Zero time-order violations.
+- Zero missing or negative trip durations.
+- Five trips longer than 12 hours.
+- 1,342 trips with stop-time gaps longer than 60 minutes.
 
-An additional file, `telangana_route_features.csv`, was also present as an earlier Telangana processing output.
+The long-duration and long-gap records were retained as review findings rather than automatically treated as errors. GTFS times can extend beyond 24:00 to represent service after midnight.
 
-### 5. Time-Based Features
-GTFS stop-time records contain scheduled arrival and departure times. These timestamps can be used to derive time-based features, such as:
+### 4. Route-Level Feature Engineering
 
-- Scheduled departure hour.
-- Time differences between consecutive stops.
-- Scheduled trip duration, where the required timestamps are available.
-- Day-of-week or weekday/weekend indicators, when service-calendar information is available and correctly applied.
+The prepared route-level feature dataset contains 2,403 unique route IDs and 71 columns.
 
-These features can support the analysis of transit schedules and travel-time patterns. Their actual availability in each generated CSV should be confirmed by inspecting the output columns.
+The observed-ticketing availability summary is:
 
-### 6. Route-Level Analysis
-Route-level features provide a structured representation of transit services and can support comparisons between routes and datasets.
+| Ticketing availability | Routes |
+|---|---:|
+| Observed ticketing data available | 969 |
+| No observed ticketing data available | 1,434 |
+| Total | 2,403 |
 
-Potential analysis areas include:
+The prepared dataset contains 1,044,671 uniquely mapped ticket records and 1,123,642 recorded passengers.
 
-- Number of trips associated with a route.
-- Scheduled service frequency.
-- Number and sequence of stops.
-- Scheduled travel time between stops.
-- Differences in service patterns across datasets.
+These counts represent mapped ticketing observations. Routes without mapped ticketing observations must not be assumed to have zero passenger demand.
 
-The exact features available depend on the implementation of the processing script and the source GTFS data.
+### 5. Missing-Value Review
 
-### 7. Week 2 Deliverables
-The principal deliverables identified for this stage are:
+The route-level EDA missing-value summary identified two missing feature values:
 
-1. Route-feature CSV outputs for 10 transit datasets.
-2. An earlier Telangana route-feature CSV.
-3. Data preparation and feature-processing scripts.
-4. Processed data organized for subsequent exploratory data analysis and route analysis.
+- `mean_trip_duration_minutes`: one route.
+- `median_trip_duration_minutes`: one route.
 
-### 8. Outcome
-Week 2 established the processed route-feature datasets needed for the next stages of RouteRanker. These outputs provide a basis for exploring scheduled transit patterns, comparing route characteristics and preparing data for further analysis.
+Both missing values belong to route 5329. Its five trips were excluded from the duration average. The missing values are documented rather than silently replaced with zero.
+
+### 6. Exploratory Data Analysis
+
+Delhi route-level EDA outputs are stored under:
+
+`processed_data/eda/bus/`
+
+The inspected outputs include:
+
+- Route service summaries.
+- Scheduled departures by hour.
+- Route and stop density visualizations.
+- Trip duration and distance distributions.
+- Low scheduled-service route candidates.
+- Routes requiring schedule review.
+- Shared-stop overlap candidates.
+- Ordered route-sequence comparisons.
+
+The route service summary contains 2,403 route records. Its route IDs match the prepared route-level feature dataset exactly: no route IDs were present in only one of the two files.
+
+The low-service candidate and route-overlap outputs are screening evidence. They do not, by themselves, establish operational inefficiency or justify merging or removing routes.
+
+### 7. Schedule-Time Interpretation
+
+GTFS arrival and departure times represent scheduled service. Derived trip durations, departure profiles and stop-time gaps are schedule-based measures, not observed vehicle travel times.
+
+Repeated stops, long gaps and unusual durations require contextual review. A flagged record is not automatically a data error or evidence of an actual service disruption.
+
+### 8. Week 2 Deliverables
+
+The principal outputs for this milestone include:
+
+1. `processed_data/bus_route_features_with_observed_passengers.csv`
+2. `processed_data/eda/bus/route_service_summary.csv`
+3. `processed_data/eda/bus/missing_values.csv`
+4. `processed_data/eda/bus/numerical_summary.csv`
+5. Delhi schedule-time validation outputs under `processed_data/validation/`
+6. Delhi route-level EDA tables and visualizations under `processed_data/eda/bus/`
 
 ### 9. Limitations
-GTFS schedule data describes planned transit operations. It does not, by itself, provide actual passenger counts or observed passenger demand. Similarly, scheduled travel times should not be presented as real-world measured travel times unless they have been validated against actual observations.
 
-### 10. Next Steps
-The next stage focuses on exploratory data analysis (EDA), including examining stop distributions, scheduled departures by hour, route patterns and possible service gaps. Further work includes validating travel-time calculations and evaluating clustering results.
+GTFS data describes planned service and does not prove that scheduled trips operated. Ticketing data covers only uniquely mapped records and is not necessarily a complete count of all passenger boardings.
 
-**Note:** This document describes the generated artifacts and intended processing workflow. The exact feature columns and completed cleaning operations should be verified against the project's scripts and CSV outputs before making more specific claims.
+Route-level features and EDA screening results should therefore be interpreted within their data-coverage limitations. Schedule-based frequency or duration measures must not be presented as observed passenger demand or measured vehicle performance.
+
+### 10. Outcome and Next Steps
+
+The Delhi route-level feature dataset and EDA outputs were checked for route coverage and key data-quality issues. The route summary and prepared feature dataset contain the same 2,403 route IDs.
+
+The next stages use these prepared outputs for passenger-demand modelling, scheduled-service intensity classification and evidence-based route review. Model evaluation and optimization scenarios must retain their separate limitations and must not be presented as implemented operational changes.
