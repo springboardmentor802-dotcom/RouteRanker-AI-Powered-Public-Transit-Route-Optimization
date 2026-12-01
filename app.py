@@ -45,7 +45,7 @@ PALETTE = [TEAL, BLUE, AMBER, "#7866A6", "#54836C", "#B56B5D"]
 
 PATHS = {
     "routes": PROC / "bus_route_features_with_observed_passengers.csv",
-    "screening": PROC / "optimization" / "inefficient_route_screening_all_active_routes.csv",
+    "screening": PROC / "optimization" / "delhi_inefficient_route_screening.csv",
     "headways": PROC / "optimization" / "delhi_full_day_headway_route_summary.csv",
     "simulation": PROC / "optimization" / "delhi_frequency_simulation_one_extra_trip.csv",
     "passenger_metrics": PROC / "delhi_passenger_demand" / "passenger_model_evaluation_metrics.csv",
