@@ -646,7 +646,7 @@ The following limitations remain important:
 - Passenger-ticketing overlay on selected route clusters
 - Delhi schedule-based route review candidate screening
 - Full-day scheduled headway reconstruction
-- Illustrative one-additional-departure simulation, including verified before/after gap comparison
+- Illustrative one-additional-departure simulation, including baseline and simulated scheduled-gap comparison
 - Proposed midpoint departure-time audit
 - Delhi-specific merge-pair schedule validation
 - Delhi-specific structural route split screening
