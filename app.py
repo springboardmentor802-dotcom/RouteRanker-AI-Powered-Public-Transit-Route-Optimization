@@ -812,7 +812,7 @@ elif page == "Ticketing Analytics":
     top_route_hours = route_hour_volume.head(20).copy()
     top_route_hours["route_hour"] = (
         top_route_hours["gtfs_route_id"].astype(str)
-        + " ? "
+        + " - "
         + top_route_hours["hour"].astype(int).astype(str).str.zfill(2)
         + ":00"
     )
@@ -821,7 +821,7 @@ elif page == "Ticketing Analytics":
         x="recorded_passengers",
         y="route_hour",
         orientation="h",
-        labels={"recorded_passengers": "Recorded passengers", "route_hour": "Route ? hour"},
+        labels={"recorded_passengers": "Recorded passengers", "route_hour": "Route - hour"},
         color_discrete_sequence=[TEAL],
     )
     st.plotly_chart(chart(fig, max(420, 24 * len(top_route_hours))), width="stretch")

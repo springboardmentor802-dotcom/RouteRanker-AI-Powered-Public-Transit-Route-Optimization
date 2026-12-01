@@ -32,6 +32,8 @@ TEST_START_DATE = "2026-10-25"
 
 TARGET = "recorded_passengers"
 
+CALENDAR_MIN_HISTORY = 3
+
 CATEGORICAL_FEATURES = [
     "gtfs_route_id",
     "agency_name",
@@ -93,11 +95,11 @@ if not INPUT_FILE.exists():
 
 df = pd.read_csv(INPUT_FILE, low_memory=False)
 
-# Validate original CSV columns first.
-# day_of_week and is_weekend are derived later from service_date.
 required_columns = (
-    [column for column in ALL_FEATURES
-     if column not in ["day_of_week", "is_weekend"]]
+    [
+        column for column in ALL_FEATURES
+        if column not in ["day_of_week", "is_weekend"]
+    ]
     + [
         TARGET,
         "service_date",
@@ -147,8 +149,14 @@ for column in CATEGORICAL_FEATURES:
 
 # The schedule availability flag must be explicit.
 df["schedule_record_available"] = (
-    df["schedule_record_available"].astype(int)
+    pd.to_numeric(
+        df["schedule_record_available"],
+        errors="raise"
+    ).astype(int)
 )
+
+if not df["schedule_record_available"].isin([0, 1]).all():
+    raise ValueError("Invalid schedule_record_available values detected.")
 
 # Do not silently accept invalid numeric predictors.
 for column in NUMERIC_FEATURES:
@@ -255,6 +263,63 @@ baseline_predictions = baseline_predictions.to_numpy(dtype=float)
 
 
 # ============================================================
+# WEEKDAY / WEEKEND CALENDAR BASELINE
+# ============================================================
+
+print("\nCalculating weekday/weekend calendar baseline...")
+
+calendar_group_columns = [
+    "gtfs_route_id",
+    "hour",
+    "is_weekend",
+]
+
+calendar_history = train.groupby(
+    calendar_group_columns
+)[TARGET].agg(["mean", "count"])
+
+eligible_calendar_history = calendar_history[
+    calendar_history["count"] >= CALENDAR_MIN_HISTORY
+]
+
+calendar_test_keys = pd.MultiIndex.from_frame(
+    test[calendar_group_columns]
+)
+
+calendar_baseline_series = pd.Series(
+    calendar_test_keys.map(eligible_calendar_history["mean"]),
+    index=test.index,
+    dtype=float,
+)
+
+# Fall back to the original route/hour baseline whenever
+# the weekday/weekend group has fewer than 3 observations.
+calendar_baseline_series = calendar_baseline_series.fillna(
+    pd.Series(baseline_predictions, index=test.index)
+)
+
+calendar_baseline_predictions = (
+    calendar_baseline_series.to_numpy(dtype=float)
+)
+
+calendar_specific_count = int(
+    calendar_test_keys.isin(eligible_calendar_history.index).sum()
+)
+
+calendar_fallback_count = int(
+    len(test) - calendar_specific_count
+)
+
+print("Calendar history threshold:", CALENDAR_MIN_HISTORY)
+print("Calendar-specific predictions:", calendar_specific_count)
+print("Fallback predictions:", calendar_fallback_count)
+print(
+    "Calendar-specific coverage:",
+    f"{calendar_specific_count / len(test) * 100:.2f}%"
+)
+
+
+# ============================================================
 # PREPROCESSING
 # ============================================================
 
@@ -276,6 +341,7 @@ preprocessor = ColumnTransformer(
     ],
     remainder="drop",
 )
+
 
 # Log-transform the target during fitting. Predictions are
 # automatically converted back to passenger-count units.
@@ -343,25 +409,37 @@ predictions = pd.DataFrame({
     "schedule_record_available": matched_mask.to_numpy(),
     "unseen_route": unseen_route_mask.to_numpy(),
     "baseline_route_hour": baseline_predictions,
+    "baseline_weekday_weekend": calendar_baseline_predictions,
 })
 
 all_metric_rows = []
 
 print("\n========== BASELINE EVALUATION ==========")
 
-for subset_name, mask in [
+evaluation_subsets = [
     ("all_test_rows", np.ones(len(test), dtype=bool)),
     ("schedule_matched", matched_mask.to_numpy()),
     ("schedule_unmatched", unmatched_mask.to_numpy()),
     ("unseen_routes", unseen_route_mask.to_numpy()),
+]
+
+for baseline_name, baseline_values in [
+    ("Route-hour historical baseline", baseline_predictions),
+    ("Weekday-weekend calendar baseline", calendar_baseline_predictions),
 ]:
-    add_metric_rows(
-        all_metric_rows,
-        "Route-hour historical baseline",
-        y_test[mask],
-        baseline_predictions[mask],
-        subset_name,
-    )
+    for subset_name, mask in evaluation_subsets:
+        add_metric_rows(
+            all_metric_rows,
+            baseline_name,
+            y_test[mask],
+            baseline_values[mask],
+            subset_name,
+        )
+
+
+# ============================================================
+# TRAIN MACHINE LEARNING MODELS
+# ============================================================
 
 for model_name, model in models.items():
     print(f"\n========== TRAINING {model_name.upper()} ==========")
@@ -386,12 +464,7 @@ for model_name, model in models.items():
 
     print("Model saved.")
 
-    for subset_name, mask in [
-        ("all_test_rows", np.ones(len(test), dtype=bool)),
-        ("schedule_matched", matched_mask.to_numpy()),
-        ("schedule_unmatched", unmatched_mask.to_numpy()),
-        ("unseen_routes", unseen_route_mask.to_numpy()),
-    ]:
+    for subset_name, mask in evaluation_subsets:
         add_metric_rows(
             all_metric_rows,
             model_name,
@@ -440,6 +513,17 @@ metadata = {
     ],
     "missing_ticket_observations_treated_as_zero": False,
     "schedule_unavailable_rows_retained": True,
+    "calendar_baseline": {
+        "grouping": [
+            "gtfs_route_id",
+            "hour",
+            "is_weekend",
+        ],
+        "minimum_training_observations": CALENDAR_MIN_HISTORY,
+        "fallback": "route_hour_historical_baseline",
+        "calendar_specific_test_predictions": calendar_specific_count,
+        "fallback_test_predictions": calendar_fallback_count,
+    },
     "random_seed": 42,
 }
 

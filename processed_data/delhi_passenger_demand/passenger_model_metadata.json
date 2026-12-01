@@ -11,6 +11,7 @@
     "testing_rows": 45064,
     "training_route_count": 961,
     "testing_route_count": 927,
+    "unseen_test_route_observation_count": 9,
     "unseen_test_route_count": 8,
     "features": [
         "gtfs_route_id",
@@ -31,6 +32,16 @@
     ],
     "missing_ticket_observations_treated_as_zero": false,
     "schedule_unavailable_rows_retained": true,
-    "random_seed": 42,
-    "unseen_test_route_observation_count": 9
+    "calendar_baseline": {
+        "grouping": [
+            "gtfs_route_id",
+            "hour",
+            "is_weekend"
+        ],
+        "minimum_training_observations": 3,
+        "fallback": "route_hour_historical_baseline",
+        "calendar_specific_test_predictions": 40681,
+        "fallback_test_predictions": 4383
+    },
+    "random_seed": 42
 }
