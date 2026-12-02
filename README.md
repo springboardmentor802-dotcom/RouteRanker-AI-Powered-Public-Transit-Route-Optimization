@@ -26,23 +26,23 @@ RouteRanker is an analytical decision-support prototype. It does not claim that 
 
 
 
-\- Validate Delhi GTFS routes, trips, stops, service calendars, and stop-time relationships.
+- Validate Delhi GTFS routes, trips, stops, service calendars, and stop-time relationships.
 
-\- Generate route-level features from scheduled service data.
+- Generate route-level features from scheduled service data.
 
-\- Match observed ticketing route labels to GTFS route patterns.
+- Match observed ticketing route labels to GTFS route patterns.
 
-\- Analyse ticketing activity by route, date, and hour.
+- Analyse ticketing activity by route, date, and hour.
 
-\- Evaluate passenger-count prediction using observed ticketing records.
+- Evaluate passenger-count prediction using observed ticketing records.
 
-\- Classify routes by GTFS-derived scheduled-service intensity.
+- Classify routes by GTFS-derived scheduled-service intensity.
 
-\- Identify low-frequency routes for further investigation.
+- Identify low-frequency routes for further investigation.
 
-\- Explore hypothetical schedule adjustments and route-pattern relationships.
+- Explore hypothetical schedule adjustments and route-pattern relationships.
 
-\- Present findings through an interactive Streamlit dashboard.
+- Present findings through an interactive Streamlit dashboard.
 
 
 
@@ -74,7 +74,7 @@ The primary bus feed combines DTC and DIMTS records.
 
 
 
-The audited feed contains `calendar.txt`. The files `calendar\_dates.txt` and `shapes.txt` were not present.
+The audited feed contains `calendar.txt`. The files `calendar_dates.txt` and `shapes.txt` were not present.
 
 
 
@@ -86,7 +86,7 @@ GTFS represents published scheduled service. It does not independently prove tha
 
 
 
-Source: `external\_data/delhi\_ticketing\_oct2026/October-Delhi.csv`
+Source: `external_data/delhi_ticketing_oct2026/October-Delhi.csv`
 
 
 
@@ -134,11 +134,11 @@ The passenger-count modelling workflow is implemented in:
 
 
 
-`scripts/train\_delhi\_passenger\_demand.py`
+`scripts/train_delhi_passenger_demand.py`
 
 
 
-The prediction target is `recorded\_passengers`, using rows with observed ticketing data.
+The prediction target is `recorded_passengers`, using rows with observed ticketing data.
 
 
 
@@ -198,7 +198,7 @@ The target variable is:
 
 
 
-`mean\_scheduled\_trips\_per\_active\_service\_day`
+`mean_scheduled_trips_per_active_service_day`
 
 
 
@@ -296,21 +296,46 @@ The dashboard in `app.py` presents the Delhi analysis, including:
 
 
 
-\- GTFS and ticketing coverage
+- GTFS and ticketing coverage
 
-\- Route-level ticketing summaries
+- Route-level ticketing summaries
 
-\- Passenger-count model evaluation
+- Passenger-count model evaluation
 
-\- Scheduled-service intensity classification
+- Scheduled-service intensity classification
+- Relative recorded passenger-volume screening by route and hour
 
-\- Route clustering and route screening
+- Route clustering and route screening
 
-\- Hypothetical additional-departure simulation
+- Hypothetical additional-departure simulation
 
-\- Route merge/split analytical review
+- Route merge/split analytical review
 
-\- Methodology and interpretation notes
+- Methodology and interpretation notes
+
+
+
+### Relative recorded passenger volume by route and hour
+
+The dashboard includes a relative ticketing-volume indicator that compares recorded ticket passengers with GTFS scheduled trip starts for each route and clock hour. Comparisons are made against other eligible route-hour groups from the same agency and clock hour.
+
+A route-hour group must have observations on at least five distinct service dates. The agency-hour reference distribution must contain at least ten eligible route-hour groups. The dashboard uses the lower-interpolation 25th and 75th percentiles (P25 and P75) to label eligible groups:
+
+- **Relatively low:** at or below P25.
+- **Middle:** between P25 and P75.
+- **Relatively high:** at or above P75.
+
+The verified dashboard results contain 6,585 eligible route-hour groups:
+
+| Agency | Total | Relatively high | Middle | Relatively low |
+|---|---:|---:|---:|---:|
+| DTC | 4,515 | 1,158 | 2,212 | 1,145 |
+| DIMTS | 2,070 | 539 | 999 | 532 |
+| **Total** | **6,585** | **1,697** | **3,211** | **1,677** |
+
+Date and agency filters are applied before classification. Route search is used to filter the displayed results after classification.
+
+These are relative recorded-ticketing-volume indicators, not measured passenger loads. GTFS schedules do not confirm that trips operated, ticket timestamps are not independently verified boarding times, ticket-to-route mapping is incomplete, and vehicle capacity or occupancy is unavailable. A relatively high result does not establish overcrowding, and a relatively low result does not establish underutilization.
 
 
 
@@ -324,7 +349,7 @@ From the repository root, activate the project environment and run:
 
 ```powershell
 
-streamlit run .\\app.py
+streamlit run .\app.py
 
 ```
 
@@ -348,29 +373,29 @@ RouteRanker-Team/
 
 │   └── bus/                         # Delhi DTC + DIMTS GTFS feed
 
-├── external\_data/
+├── external_data/
 
-│   └── delhi\_ticketing\_oct2026/     # October 2026 ticketing source
+│   └── delhi_ticketing_oct2026/     # October 2026 ticketing source
 
-├── processed\_data/
+├── processed_data/
 
-│   ├── delhi\_passenger\_demand/
+│   ├── delhi_passenger_demand/
 
 │   ├── eda/
 
-│   └── bus\_route\_features\_with\_observed\_passengers.csv
+│   └── bus_route_features_with_observed_passengers.csv
 
 ├── reports/
 
-│   └── DELHI\_FINAL\_PROJECT\_REPORT.md
+│   └── DELHI_FINAL_PROJECT_REPORT.md
 
 ├── scripts/
 
-│   └── train\_delhi\_passenger\_demand.py
+│   └── train_delhi_passenger_demand.py
 
 ├── docs/
 
-├── identify\_inefficient\_routes.py
+├── identify_inefficient_routes.py
 
 └── README.md
 
@@ -392,15 +417,15 @@ This is a high-level view of the main project components. Additional scripts, in
 
 | `dataset/bus/` | Combined Delhi DTC and DIMTS GTFS data |
 
-| `external\_data/delhi\_ticketing\_oct2026/October-Delhi.csv` | October 2026 ticketing source |
+| `external_data/delhi_ticketing_oct2026/October-Delhi.csv` | October 2026 ticketing source |
 
-| `processed\_data/bus\_route\_features\_with\_observed\_passengers.csv` | Route-level GTFS and observed-ticketing features |
+| `processed_data/bus_route_features_with_observed_passengers.csv` | Route-level GTFS and observed-ticketing features |
 
-| `processed\_data/delhi\_passenger\_demand/` | Passenger-count model outputs and evaluation |
+| `processed_data/delhi_passenger_demand/` | Passenger-count model outputs and evaluation |
 
-| `external\_data/delhi\_ticketing\_oct2026/delhi\_date\_aware\_route\_hour\_schedule\_passenger\_comparison\_oct2026.csv` | Date-aware schedule and ticketing comparison |
+| `external_data/delhi_ticketing_oct2026/delhi_date_aware_route_hour_schedule_passenger_comparison_oct2026.csv` | Date-aware schedule and ticketing comparison |
 
-| `reports/DELHI\_FINAL\_PROJECT\_REPORT.md` | Detailed Delhi project evidence report |
+| `reports/DELHI_FINAL_PROJECT_REPORT.md` | Detailed Delhi project evidence report |
 
 
 
@@ -449,25 +474,25 @@ A clean GitHub clone contains the committed processed evidence used by the dashb
 
 
 
-\- **Scheduled versus operated service:** GTFS represents published schedules. It does not prove that scheduled trips actually operated.
+- **Scheduled versus operated service:** GTFS represents published schedules. It does not prove that scheduled trips actually operated.
 
-\- **Ticketing coverage:** Approximately 40.8% of source ticket records were uniquely mapped to GTFS route patterns. Unmatched and ambiguous records limit coverage.
+- **Ticketing coverage:** Approximately 40.8% of source ticket records were uniquely mapped to GTFS route patterns. Unmatched and ambiguous records limit coverage.
 
-\- **Recorded passengers:** Ticketing passenger counts are observations from the supplied transaction source, not a complete census of boardings or vehicle occupancy.
+- **Recorded passengers:** Ticketing passenger counts are observations from the supplied transaction source, not a complete census of boardings or vehicle occupancy.
 
-\- **No occupancy evidence:** The project does not establish overcrowding, load factors, or passenger capacity utilization.
+- **No occupancy evidence:** The project does not establish overcrowding, load factors, or passenger capacity utilization.
 
-\- **Prediction scope:** Passenger-count models are evaluated on observed ticketing rows. The small number of unseen-route test observations does not support strong claims about new-route generalization.
+- **Prediction scope:** Passenger-count models are evaluated on observed ticketing rows. The small number of unseen-route test observations does not support strong claims about new-route generalization.
 
-\- **Classification scope:** Low, Medium, and High classes describe GTFS-derived scheduled-service intensity, not passenger demand.
+- **Classification scope:** Low, Medium, and High classes describe GTFS-derived scheduled-service intensity, not passenger demand.
 
-\- **Simulation scope:** Additional departures are hypothetical schedule changes. No operational implementation or before-and-after impact measurement has been performed.
+- **Simulation scope:** Additional departures are hypothetical schedule changes. No operational implementation or before-and-after impact measurement has been performed.
 
-\- **Route-pattern interpretation:** Shared stops or similar stop sequences do not by themselves prove that routes are duplicates or should be merged.
+- **Route-pattern interpretation:** Shared stops or similar stop sequences do not by themselves prove that routes are duplicates or should be merged.
 
-\- **Data availability:** The audited feed did not contain `calendar\_dates.txt` or `shapes.txt`. Analyses requiring those files or geographic route geometry are constrained accordingly.
+- **Data availability:** The audited feed did not contain `calendar_dates.txt` or `shapes.txt`. Analyses requiring those files or geographic route geometry are constrained accordingly.
 
-\- **No real-time evidence:** The current analysis does not establish real-time traffic, delays, vehicle locations, or observed journey times.
+- **No real-time evidence:** The current analysis does not establish real-time traffic, delays, vehicle locations, or observed journey times.
 
 
 
