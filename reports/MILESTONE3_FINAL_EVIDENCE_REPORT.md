@@ -106,7 +106,44 @@ The highest mapped hourly recorded passenger totals were:
 
 These are totals from uniquely mapped ticket records, not complete network passenger counts.
 
-### 3.2 Schedule intensity and observed ticketing association
+
+### 3.2 Relative route-hour passenger-volume screening
+
+The Delhi dashboard was extended with a schedule-normalized relative passenger-volume screening analysis using matched October 2026 ticketing observations and GTFS scheduled trip starts.
+
+For each route and clock hour, recorded passengers and scheduled trip starts are aggregated across eligible observations. The ratio of recorded passengers to scheduled trip starts is compared with other routes belonging to the same agency in the same hour.
+
+Eligibility and classification rules:
+
+- At least five distinct observed dates per route-hour group.
+- At least 10 route-hour groups in an agency-hour reference distribution.
+- Lower empirical quartile interpolation for the 25th and 75th percentile thresholds.
+- Relatively low: at or below P25.
+- Relatively high: at or above P75.
+- Middle range: between P25 and P75.
+
+**Validated combined results:**
+
+| Classification | Route-hour groups |
+|---|---:|
+| Relatively high | 1,697 |
+| Middle range | 3,211 |
+| Relatively low | 1,677 |
+| **Total** | **6,585** |
+
+**Agency-level results:**
+
+| Agency | Total | Relatively high | Middle range | Relatively low |
+|---|---:|---:|---:|---:|
+| DTC | 4,515 | 1,158 | 2,212 | 1,145 |
+| DIMTS | 2,070 | 539 | 999 | 532 |
+
+The dashboard was tested with date, agency, and route filters. The combined and DTC screening counts matched the independently validated analytical results. Route search filters displayed rows after classification, leaving the agency-hour benchmark distribution unchanged.
+
+These results describe relative recorded ticketing volume per scheduled trip start. They do not establish actual onboard loads, overcrowding, or underutilization. Scheduled trips are not verified operated trips; ticket timestamps are not independently verified boarding times; ticket mapping is incomplete; and vehicle capacity and occupancy data are unavailable. Insufficiently observed route-hour groups are excluded, not assigned zero passenger volume.
+
+
+### 3.3 Schedule intensity and observed ticketing association
 
 Across 969 uniquely mapped route profiles, the association between schedule activity and observed ticketing was:
 

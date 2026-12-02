@@ -132,6 +132,44 @@ or proof that no bus operated. Vehicle capacity, actual operated trips, and
 vehicle-level passenger loads are not available for this analysis.
 
 
+
+### 3.2 Relative route-hour passenger-volume screening
+
+A schedule-normalized relative passenger-volume screening feature was added to the Delhi Ticketing Analytics dashboard. It compares recorded ticket passengers with GTFS scheduled trip starts for each route and clock hour.
+
+The screening calculation uses:
+
+- Recorded passengers summed across eligible observations for each route-hour.
+- GTFS scheduled trip starts summed over the corresponding observations.
+- Recorded passengers per scheduled trip start as the comparison ratio.
+- A minimum of five distinct observed dates for each route-hour group.
+- Separate comparisons within each agency and clock hour, requiring at least 10 route-hour groups in the reference distribution.
+
+Groups are classified using the lower empirical quartile method. Values at or below the 25th percentile are labelled Relatively low; values at or above the 75th percentile are labelled Relatively high; values between the thresholds are labelled Middle range.
+
+**Combined Delhi screening results:**
+
+| Classification | Route-hour groups |
+|---|---:|
+| Relatively high | 1,697 |
+| Middle range | 3,211 |
+| Relatively low | 1,677 |
+| **Total classified** | **6,585** |
+
+Agency-level validation produced:
+
+| Agency | Classified groups | Relatively high | Middle range | Relatively low |
+|---|---:|---:|---:|---:|
+| DTC | 4,515 | 1,158 | 2,212 | 1,145 |
+| DIMTS | 2,070 | 539 | 999 | 532 |
+
+The dashboard applies date and agency filters to the comparison data. Route search filters the displayed results after classification and does not change the reference thresholds.
+
+These categories are relative ticketing-volume screening indicators, not measured passenger loads. GTFS scheduled trip starts do not confirm operated trips, ticket timestamps are not independently verified boarding times, and ticket mapping is incomplete. Vehicle capacity and onboard occupancy are unavailable. Therefore, relatively high does not establish overcrowding, and relatively low does not establish underutilization.
+
+Routes or route-hour groups without sufficient matched observations are excluded from this classification rather than treated as having zero passengers.
+
+
 ## 4. GTFS Schedule and Ticketing Comparison
 
 A date-aware comparison was constructed using:

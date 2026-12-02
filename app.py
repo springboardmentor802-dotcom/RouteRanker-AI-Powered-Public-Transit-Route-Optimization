@@ -58,6 +58,7 @@ PATHS = {
     "classification_predictions": PROC / "classification_evaluation" / "new_route_predictions" / "bus_inference_test_predictions.csv",
     "classification_metadata": PROC / "classification_evaluation" / "saved_models" / "bus_metadata.json",
     "ticket_route_hour": EXT / "delhi_route_hour_observed_ticket_counts.csv",
+    "ticket_schedule_comparison": EXT / "delhi_date_aware_route_hour_schedule_passenger_comparison_oct2026.csv",
     "ticket_hourly": EXT / "delhi_observed_hourly_passenger_summary.csv",
     "ticket_daily": EXT / "delhi_observed_daily_passenger_summary.csv",
     "ticket_agency": EXT / "delhi_observed_agency_passenger_summary.csv",
@@ -333,6 +334,30 @@ if not ticket.empty:
         ticket["service_date"] = pd.to_datetime(ticket["service_date"], errors="coerce")
     if "hour" in ticket:
         ticket["hour"] = numeric(ticket["hour"])
+
+
+comparison = DATA["ticket_schedule_comparison"].copy()
+if not comparison.empty:
+    comparison["gtfs_route_id"] = comparison["gtfs_route_id"].astype(str)
+    comparison["service_date"] = pd.to_datetime(
+        comparison["service_date"], errors="coerce"
+    )
+    for column in (
+        "hour",
+        "scheduled_stop_events",
+        "scheduled_stop_activity_index",
+        "scheduled_trip_starts",
+        "ticket_records",
+        "recorded_passengers",
+    ):
+        if column in comparison:
+            comparison[column] = numeric(comparison[column])
+    for column in (
+        "schedule_record_available",
+        "ticket_observation_available",
+    ):
+        if column in comparison:
+            comparison[column] = as_bool(comparison[column])
 
 for key in ("kmeans_metrics", "kmeans_assignments", "kmeans_profiles"):
     frame = DATA[key]
@@ -866,6 +891,219 @@ elif page == "Ticketing Analytics":
         )
         st.plotly_chart(chart(fig, 320), width="stretch")
         show_table(agency_volume, 220)
+
+    # Relative route-hour passenger volume against agency-hour benchmarks.
+    section(
+        "Relative recorded passenger volume by route and hour",
+        "Compares recorded ticket passengers per scheduled trip start against "
+        "other routes in the same agency and clock hour. "
+        "These are relative screening indicators, not onboard passenger loads.",
+    )
+
+    if comparison.empty:
+        st.info("The date-aware schedule and ticket comparison file is unavailable.")
+    else:
+        comparison_filtered = comparison.copy()
+
+        if isinstance(date_range, (tuple, list)):
+            if len(date_range) == 2:
+                comparison_filtered = comparison_filtered[
+                    comparison_filtered["service_date"].dt.date.between(
+                        date_range[0], date_range[1]
+                    )
+                ]
+            elif len(date_range) == 1:
+                comparison_filtered = comparison_filtered[
+                    comparison_filtered["service_date"].dt.date.eq(date_range[0])
+                ]
+        elif date_range:
+            comparison_filtered = comparison_filtered[
+                comparison_filtered["service_date"].dt.date.eq(date_range)
+            ]
+
+        if ticket_agency != "All agencies":
+            comparison_filtered = comparison_filtered[
+                comparison_filtered["agency_name"].astype(str).eq(ticket_agency)
+            ]
+
+        valid_comparison = comparison_filtered[
+            comparison_filtered["schedule_record_available"]
+            & comparison_filtered["ticket_observation_available"]
+            & (comparison_filtered["scheduled_trip_starts"] > 0)
+            & comparison_filtered["recorded_passengers"].notna()
+            & comparison_filtered["service_date"].notna()
+        ].copy()
+
+        if valid_comparison.empty:
+            st.info(
+                "No route-hour records have both ticket observations and "
+                "positive scheduled trip starts in this filter selection."
+            )
+        else:
+            route_hour_screening = (
+                valid_comparison.groupby(
+                    ["gtfs_route_id", "agency_name", "hour"],
+                    as_index=False,
+                )
+                .agg(
+                    observed_dates=("service_date", "nunique"),
+                    ticket_records=("ticket_records", "sum"),
+                    recorded_passengers=("recorded_passengers", "sum"),
+                    scheduled_trip_starts=("scheduled_trip_starts", "sum"),
+                )
+            )
+
+            route_hour_screening = route_hour_screening[
+                (route_hour_screening["observed_dates"] >= 5)
+                & (route_hour_screening["scheduled_trip_starts"] > 0)
+            ].copy()
+
+            if route_hour_screening.empty:
+                st.info(
+                    "No route-hour groups meet the minimum of five observed dates."
+                )
+            else:
+                route_hour_screening["passengers_per_scheduled_start"] = (
+                    route_hour_screening["recorded_passengers"]
+                    / route_hour_screening["scheduled_trip_starts"]
+                )
+
+                def lower_quartile(values: pd.Series, q: float) -> float:
+                    return float(values.quantile(q, interpolation="lower"))
+
+                reference = (
+                    route_hour_screening.groupby(
+                        ["agency_name", "hour"]
+                    )["passengers_per_scheduled_start"]
+                    .agg(
+                        comparison_count="count",
+                        p25=lambda values: lower_quartile(values, 0.25),
+                        p75=lambda values: lower_quartile(values, 0.75),
+                    )
+                    .reset_index()
+                )
+
+                reference = reference[
+                    reference["comparison_count"] >= 10
+                ].copy()
+
+                classified = route_hour_screening.merge(
+                    reference,
+                    on=["agency_name", "hour"],
+                    how="inner",
+                )
+
+                if classified.empty:
+                    st.info(
+                        "No agency-hour reference groups have at least "
+                        "10 eligible route comparisons."
+                    )
+                else:
+                    classified["relative_category"] = np.select(
+                        [
+                            classified["passengers_per_scheduled_start"]
+                            <= classified["p25"],
+                            classified["passengers_per_scheduled_start"]
+                            >= classified["p75"],
+                        ],
+                        ["Relatively low", "Relatively high"],
+                        default="Middle range",
+                    )
+
+                    st.caption(
+                        "Classification uses the lower empirical quartile "
+                        "method. Low means at or below P25; high means at or "
+                        "above P75; middle means between the two thresholds."
+                    )
+
+                    display_classified = classified.copy()
+
+                    if route_query.strip():
+                        display_classified = display_classified[
+                            display_classified["gtfs_route_id"].str.contains(
+                                route_query.strip(), case=False, na=False
+                            )
+                        ]
+
+                    counts = classified["relative_category"].value_counts()
+                    k1, k2, k3, k4 = st.columns(4)
+                    k1.metric("Classified route-hours", f"{len(classified):,}")
+                    k2.metric(
+                        "Relatively high",
+                        f"{counts.get('Relatively high', 0):,}",
+                    )
+                    k3.metric(
+                        "Middle range",
+                        f"{counts.get('Middle range', 0):,}",
+                    )
+                    k4.metric(
+                        "Relatively low",
+                        f"{counts.get('Relatively low', 0):,}",
+                    )
+
+                    category_order = [
+                        "Relatively low",
+                        "Middle range",
+                        "Relatively high",
+                    ]
+                    category_counts = (
+                        classified["relative_category"]
+                        .value_counts()
+                        .reindex(category_order, fill_value=0)
+                        .rename_axis("Category")
+                        .reset_index(name="Route-hour groups")
+                    )
+
+                    fig = px.bar(
+                        category_counts,
+                        x="Category",
+                        y="Route-hour groups",
+                        color="Category",
+                        labels={"Route-hour groups": "Classified route-hour groups"},
+                    )
+                    st.plotly_chart(chart(fig, 300), width="stretch")
+
+                    section("Route-hour screening results")
+
+                    display_columns = [
+                        "gtfs_route_id",
+                        "agency_name",
+                        "hour",
+                        "observed_dates",
+                        "ticket_records",
+                        "recorded_passengers",
+                        "scheduled_trip_starts",
+                        "passengers_per_scheduled_start",
+                        "p25",
+                        "p75",
+                        "relative_category",
+                    ]
+
+                    if display_classified.empty:
+                        st.info("No classified routes match the route search.")
+                    else:
+                        display_classified = display_classified.sort_values(
+                            "passengers_per_scheduled_start",
+                            ascending=False,
+                        )
+                        show_table(
+                            display_classified[display_columns],
+                            500,
+                        )
+                        export(
+                            display_classified[display_columns],
+                            "delhi_relative_route_hour_passenger_screening.csv",
+                        )
+
+                    st.warning(
+                        "Interpretation limits: scheduled trip starts come from "
+                        "GTFS and do not confirm that trips operated. Ticket "
+                        "timestamps are not independently verified boarding "
+                        "times, and ticket mapping is incomplete. No vehicle "
+                        "capacity or onboard occupancy data is available. "
+                        "Relatively high does not establish overcrowding; "
+                        "relatively low does not establish underutilization."
+                    )
 
     export(filtered, "delhi_ticketing_route_hour_filtered.csv")
     st.caption("A missing route-hour record is not proof that no bus operated or that no passenger travelled.")
