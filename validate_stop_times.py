@@ -106,9 +106,14 @@ def validate(folder):
     print("Remaining departure-order violations:", bad_departures)
 
 
-for folder in sorted(p for p in ROOT.iterdir() if p.is_dir()):
-    if not (folder / "stop_times.txt").exists():
-        continue
+def main():
+    for folder in sorted(p for p in ROOT.iterdir() if p.is_dir()):
+        if not (folder / "stop_times.txt").exists():
+            continue
 
-    print(f"\n--- {folder.name} ---")
-    validate(folder)
+        print(f"\n--- {folder.name} ---")
+        validate(folder)
+
+
+if __name__ == "__main__":
+    main()

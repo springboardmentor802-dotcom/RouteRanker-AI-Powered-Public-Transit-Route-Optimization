@@ -1682,8 +1682,8 @@ elif page == "Data & Methodology":
             "Analysis output": key.replace("_", " ").title(),
             "Expected path": relative(path),
             "Status": "Available" if exists and not error else "Read error" if error else "Missing",
-            "Rows loaded": row_count if key not in ("passenger_metadata", "classification_metadata") else "—",
-            "Size (KB)": size_kb if size_kb is not None else "—",
+            "Rows loaded": str(row_count) if key not in ("passenger_metadata", "classification_metadata") else "N/A",
+            "Size (KB)": str(size_kb) if size_kb is not None else "N/A",
             "Read issue": error or "",
         })
     show_table(pd.DataFrame(rows), 420)
