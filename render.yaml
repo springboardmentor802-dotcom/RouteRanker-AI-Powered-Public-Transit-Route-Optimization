@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: routeranker-transit-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && cd frontend && npm install && npm run build
+    startCommand: python run_backend.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENV
+        value: production
+      - key: PYTHON_VERSION
+        value: 3.11.9

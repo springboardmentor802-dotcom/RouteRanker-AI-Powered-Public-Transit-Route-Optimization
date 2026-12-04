@@ -1,0 +1,15 @@
+{
+  "num_nodes": 5028,
+  "num_edges": 12155,
+  "density": 0.000481,
+  "weakly_connected_components": 1,
+  "largest_wcc_size": 5028,
+  "largest_wcc_coverage_pct": 100.0,
+  "strongly_connected_components": 154,
+  "largest_scc_size": 4874,
+  "largest_scc_coverage_pct": 96.94,
+  "avg_in_degree": 2.42,
+  "max_in_degree": 28,
+  "avg_out_degree": 2.42,
+  "max_out_degree": 34
+}

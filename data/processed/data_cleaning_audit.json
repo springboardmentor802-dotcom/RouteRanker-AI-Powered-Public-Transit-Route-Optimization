@@ -1,0 +1,43 @@
+{
+  "tables": {
+    "routes": {
+      "initial_rows": 1031,
+      "cleaned_rows": 1031,
+      "removed_duplicates": 0,
+      "columns": [
+        "route_id",
+        "route_long_name",
+        "agency_id",
+        "route_type"
+      ]
+    },
+    "stops": {
+      "initial_rows": 5028,
+      "cleaned_rows": 5028,
+      "removed_duplicates": 0,
+      "invalid_coordinates_removed": 0,
+      "geographic_bounds": {
+        "lat_min": 16.098974256136803,
+        "lat_max": 18.59765257092564,
+        "lon_min": 77.436724,
+        "lon_max": 79.95350286
+      }
+    },
+    "trips": {
+      "initial_rows": 44892,
+      "cleaned_rows": 44892,
+      "removed_duplicates": 0,
+      "orphan_trips_pruned": 0,
+      "direction_distribution": {
+        "0": 23682,
+        "1": 21210
+      }
+    },
+    "stop_times": {
+      "initial_rows": 1132807,
+      "cleaned_rows": 1132807,
+      "removed_duplicates": 0,
+      "referential_pruned_records": 0
+    }
+  }
+}

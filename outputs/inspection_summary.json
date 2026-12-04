@@ -1,0 +1,545 @@
+{
+  "routes": {
+    "table_name": "routes.txt",
+    "row_count": 1031,
+    "column_count": 4,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 0.21,
+    "columns": [
+      {
+        "column_name": "route_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1031,
+        "sample_values": [
+          "1",
+          "10",
+          "100/299"
+        ]
+      },
+      {
+        "column_name": "route_long_name",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1031,
+        "sample_values": [
+          "1",
+          "10",
+          "100/299"
+        ]
+      },
+      {
+        "column_name": "agency_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "TGSRTC"
+        ]
+      },
+      {
+        "column_name": "route_type",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "3"
+        ]
+      }
+    ]
+  },
+  "trips": {
+    "table_name": "trips.txt",
+    "row_count": 44892,
+    "column_count": 5,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 12.81,
+    "columns": [
+      {
+        "column_name": "route_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1031,
+        "sample_values": [
+          "219",
+          "17H/219",
+          "9X"
+        ]
+      },
+      {
+        "column_name": "trip_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 44892,
+        "sample_values": [
+          "41847696",
+          "41777424",
+          "41847702"
+        ]
+      },
+      {
+        "column_name": "service_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "MTWTFSS"
+        ]
+      },
+      {
+        "column_name": "direction_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "sample_values": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "column_name": "trip_short_name",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4047,
+        "sample_values": [
+          "217C-LINGAMPALLY-TO-CBS-HCU",
+          "217C-SILVER-PATANCHERU-TO-CBS",
+          "10KM-219- PATANCHERUVU-TO-SECUNDERABAD-CGCL"
+        ]
+      }
+    ]
+  },
+  "stop_times": {
+    "table_name": "stop_times.txt",
+    "row_count": 1132807,
+    "column_count": 6,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 308.74,
+    "columns": [
+      {
+        "column_name": "trip_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 44892,
+        "sample_values": [
+          "41847696",
+          "41777424",
+          "41847702"
+        ]
+      },
+      {
+        "column_name": "stop_sequence",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 87,
+        "sample_values": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "column_name": "stop_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5028,
+        "sample_values": [
+          "NvZJ6Bq3",
+          "WnogEKf8",
+          "4WOwv4iE"
+        ]
+      },
+      {
+        "column_name": "departure_time",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 163620,
+        "sample_values": [
+          "14:10:00",
+          "14:12:28",
+          "14:16:35"
+        ]
+      },
+      {
+        "column_name": "arrival_time",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 163620,
+        "sample_values": [
+          "14:10:00",
+          "14:12:28",
+          "14:16:35"
+        ]
+      },
+      {
+        "column_name": "timepoint",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "0"
+        ]
+      }
+    ]
+  },
+  "stops": {
+    "table_name": "stops.txt",
+    "row_count": 5028,
+    "column_count": 6,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 1.32,
+    "columns": [
+      {
+        "column_name": "stop_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5028,
+        "sample_values": [
+          "RgqMpbyP",
+          "ZesADyKB",
+          "CSCQevOc"
+        ]
+      },
+      {
+        "column_name": "stop_name",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2691,
+        "sample_values": [
+          "Charminar",
+          "Shahalibanda",
+          "Kilwat"
+        ]
+      },
+      {
+        "column_name": "zone_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2691,
+        "sample_values": [
+          "Charminar",
+          "Shahalibanda",
+          "Kilwat"
+        ]
+      },
+      {
+        "column_name": "stop_lat",
+        "data_type": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4834,
+        "sample_values": [
+          17.358677937923357,
+          17.354749930187328,
+          17.3601274663828
+        ]
+      },
+      {
+        "column_name": "stop_lon",
+        "data_type": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4836,
+        "sample_values": [
+          78.47402769352765,
+          78.47302439964548,
+          78.4713749367239
+        ]
+      },
+      {
+        "column_name": "stop_desc",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5005,
+        "sample_values": [
+          "CHARMINAR",
+          "SHALIBANDA twd  Charminar",
+          "KILWATH twd Afzalgunj"
+        ]
+      }
+    ]
+  },
+  "calendar": {
+    "table_name": "calendar.txt",
+    "row_count": 1,
+    "column_count": 10,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 0.0,
+    "columns": [
+      {
+        "column_name": "service_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "MTWTFSS"
+        ]
+      },
+      {
+        "column_name": "start_date",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "20260201"
+        ]
+      },
+      {
+        "column_name": "end_date",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "20310201"
+        ]
+      },
+      {
+        "column_name": "monday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "tuesday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "wednesday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "thursday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "friday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "saturday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      },
+      {
+        "column_name": "sunday",
+        "data_type": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          1
+        ]
+      }
+    ]
+  },
+  "agency": {
+    "table_name": "agency.txt",
+    "row_count": 1,
+    "column_count": 5,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 0.0,
+    "columns": [
+      {
+        "column_name": "agency_id",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "TGSRTC"
+        ]
+      },
+      {
+        "column_name": "agency_name",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "Telangana State Road Transport Corporation"
+        ]
+      },
+      {
+        "column_name": "agency_url",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "https://tgsrtc.telangana.gov.in/"
+        ]
+      },
+      {
+        "column_name": "agency_timezone",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "Asia/Kolkata"
+        ]
+      },
+      {
+        "column_name": "agency_lang",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "en"
+        ]
+      }
+    ]
+  },
+  "feed_info": {
+    "table_name": "feed_info.txt",
+    "row_count": 1,
+    "column_count": 8,
+    "duplicate_rows": 0,
+    "duplicate_pct": 0.0,
+    "memory_usage_mb": 0.0,
+    "columns": [
+      {
+        "column_name": "feed_publisher_name",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "Open Data Telangana"
+        ]
+      },
+      {
+        "column_name": "feed_publisher_url",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "https://data.telangana.gov.in/"
+        ]
+      },
+      {
+        "column_name": "feed_contact_email",
+        "data_type": "object",
+        "missing_count": 1,
+        "missing_pct": 100.0,
+        "unique_count": 1,
+        "sample_values": [
+          "nan"
+        ]
+      },
+      {
+        "column_name": "feed_contact_url",
+        "data_type": "object",
+        "missing_count": 1,
+        "missing_pct": 100.0,
+        "unique_count": 1,
+        "sample_values": [
+          "nan"
+        ]
+      },
+      {
+        "column_name": "feed_lang",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "en"
+        ]
+      },
+      {
+        "column_name": "feed_start_date",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "20260201"
+        ]
+      },
+      {
+        "column_name": "feed_end_date",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "20310201"
+        ]
+      },
+      {
+        "column_name": "feed_version",
+        "data_type": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "sample_values": [
+          "20260201"
+        ]
+      }
+    ]
+  }
+}

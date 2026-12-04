@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased font-sans min-h-screen;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Leaflet Dark Theme Overrides */
+.leaflet-container {
+  background-color: #020617 !important;
+  font-family: inherit !important;
+}
+
+.leaflet-dark-tooltip {
+  background: rgba(15, 23, 42, 0.92) !important;
+  border: 1px solid rgba(51, 65, 85, 0.7) !important;
+  color: #f8fafc !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(8px) !important;
+  padding: 6px 10px !important;
+}
+
+.leaflet-dark-tooltip:before {
+  border-top-color: rgba(15, 23, 42, 0.92) !important;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #334155 !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+  background-color: #0f172a !important;
+  color: #94a3b8 !important;
+  border-bottom: 1px solid #334155 !important;
+}
+
+.leaflet-control-zoom-in:hover,
+.leaflet-control-zoom-out:hover {
+  background-color: #1e293b !important;
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   RouteRanker Cyber-Transit Map Animations & Neon Glows
+   ========================================================= */
+@keyframes routeFlow {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes routeFlowSlow {
+  0% {
+    stroke-dashoffset: 36;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes radarPing {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  75%, 100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.route-flow-fast {
+  animation: routeFlow 1.1s linear infinite;
+}
+
+.route-flow-medium {
+  animation: routeFlowSlow 2.2s linear infinite;
+}
+
+.route-flow-selected {
+  animation: routeFlow 0.75s linear infinite;
+}
+
+.route-glow-overcrowded {
+  filter: drop-shadow(0 0 6px rgba(244, 63, 94, 0.75));
+}
+
+.route-glow-balanced {
+  filter: drop-shadow(0 0 5px rgba(34, 211, 238, 0.65));
+}
+
+.route-glow-underutilized {
+  filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.55));
+}
+
+.route-glow-selected {
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.95));
+}
+
+/* Animated Radar Beacon Markers */
+.transit-beacon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.transit-beacon-ring {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  animation: radarPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.transit-beacon-core {
+  position: relative;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  border: 2px solid #020617;
+  box-shadow: 0 0 12px currentColor;
+}
+
+.live-bus-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.95), 0 0 6px rgba(255, 255, 255, 0.8);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+}

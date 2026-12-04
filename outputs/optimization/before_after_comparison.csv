@@ -1,0 +1,9 @@
+kpi_name,unit,current_baseline,proposed_optimized,net_change,pct_change,strategic_impact
+Active Transit Route Lines,Routes,1031.0,1591.0,560.0,54.3,Consolidates overlapping corridors while introducing dedicated express branches
+Total Daily Scheduled Trips,Scheduled Trips,44892.0,44929.0,37.0,0.1,Reallocates fleet capacity from deadhead stubs into high-demand trunk corridors
+Average Network Headway,Minutes,52.2,45.9,-6.3,-12.0,Reduces passenger waiting time across general operating hours
+Peak-Hour Commuter Headway,Minutes,53.6,41.8,-11.8,-22.1,Sharp improvement during 07-11h and 16-20h commuter rush windows
+Average Route Journey Duration,Minutes,1043.0,886.6,-156.4,-15.0,Splitting ultra-long routes limits compounding traffic delay propagation
+Balanced Performance Routes,Routes,503.0,673.0,170.0,33.8,"Expands proportion of sustainably scheduled, reliable transit lines"
+Overcrowded / Pressure Routes,Routes,259.0,169.0,-90.0,-34.7,Relieves service pressure by injecting targeted frequency
+Underutilized / Low-Service Routes,Routes,269.0,189.0,-80.0,-29.7,Restructures low-demand stubs into feeder microtransit
