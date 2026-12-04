@@ -7,5 +7,5 @@ xgboost
 joblib
 folium
 streamlit-folium
-geopy
 requests
+streamlit-searchbox
