@@ -216,8 +216,18 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+
 # Local runner helper
 powershell.cmd
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Uploaded data
+data/uploaded/
+
+# Map Geometries cache
+outputs/route_map_geometries.json

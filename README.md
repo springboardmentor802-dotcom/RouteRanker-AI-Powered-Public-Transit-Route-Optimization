@@ -1,5 +1,5 @@
 # RouteRanker – AI-Powered Public Transit Route Optimization
-> **Infosys Springboard Project | Milestones 1, 2 & 3 Complete Deliverables (Weeks 1–6)**
+> **Infosys Springboard Project | Milestones 1, 2, 3 & 4 (Week 7) Complete Deliverables**
 
 RouteRanker is an AI-powered public transit route optimization platform designed to evaluate, rank, and optimize urban bus transit networks using General Transit Feed Specification (GTFS) data.
 
@@ -49,6 +49,14 @@ RouteRanker is an AI-powered public transit route optimization platform designed
   - Developed a rule-based Route Optimization Recommendation Engine generating 602 actionable proposals across 4 strategies: **Merging**, **Splitting**, **Frequency Increase**, and **Service Review / Reduction** (`outputs/optimization/route_optimization_suggestions.csv`).
   - Conducted a Before vs. After operational impact simulation (`outputs/optimization/before_after_comparison.csv`), projecting a **21.8% reduction in peak commuter headway**, an **11.8% overall network headway improvement**, and a **15.0% reduction in average trip duration**.
   - Generated 9 high-resolution model visualizations in `outputs/models/visualizations/`.
+
+- [x] **Week 7: React-Based Dashboard Development & FastAPI Backend**
+  - Built production **React.js + Vite** single-page web dashboard with **Tailwind CSS**, **Recharts**, and **Lucide React icons**.
+  - Implemented 7 full-featured views: **Overview**, **GTFS Upload**, **Route Clustering**, **Model Predictions**, **Route Optimization**, **Scenario Comparison**, and **Reports & Downloads**.
+  - Developed asynchronous **FastAPI backend** in Python with RESTful endpoints for KPIs, predictions, clustering, optimization suggestions, GTFS validation, and CSV export.
+  - Interactive Live Prediction Sandbox for real-time model evaluation with custom transit inputs.
+  - Integrated single-command production deployment: `python run_backend.py` serves both the backend API and compiled React dashboard on `http://127.0.0.1:8000`.
+  - Captured actual full-page dashboard screenshots in `docs/screenshots/` and compiled `docs/WEEK_7_TECHNICAL_DOCUMENTATION.md` and `docs/STAKEHOLDER_PRESENTATION.md`.
 
 ---
 
@@ -110,6 +118,35 @@ RouteRanker – AI-Powered Public Transit Route Optimization/
 │       └── scalers/
 │           ├── standard_scaler.joblib      (Fitted StandardScaler on training data)
 │           └── minmax_scaler.joblib        (Fitted MinMaxScaler on training data)
+├── backend/                                # FastAPI Backend API (Week 7)
+│   ├── app.py                              # Main FastAPI app, routes & static mounting
+│   └── services/                           # Backend services
+│       ├── data_service.py                 # Transit KPIs, predictions & recommendations
+│       ├── ml_service.py                   # Model inference & feature importances
+│       └── gtfs_service.py                 # Multi-file GTFS upload & validation
+├── docs/                                   # Technical Documentation & Deliverables
+│   ├── WEEK_7_TECHNICAL_DOCUMENTATION.md   # Week 7 Full Architectural & API Reference
+│   ├── STAKEHOLDER_PRESENTATION.md         # Stakeholder slide deck with actual screenshots
+│   └── screenshots/                        # Actual live dashboard views (1440x900)
+│       ├── 01_overview_dashboard.png
+│       ├── 02_gtfs_upload.png
+│       ├── 03_route_clustering.png
+│       ├── 04_model_predictions.png
+│       ├── 05_route_optimization.png
+│       ├── 06_scenario_comparison.png
+│       └── 07_reports_and_downloads.png
+├── frontend/                               # React.js + Vite Single Page Application (Week 7)
+│   ├── index.html
+│   ├── package.json
+│   ├── vite.config.js                      # Vite config with Tailwind & proxy
+│   ├── dist/                               # Production compiled web assets
+│   └── src/
+│       ├── api/client.js                   # Axios client
+│       ├── components/                     # Sidebar, Navbar, KPICard, LoadingSpinner
+│       ├── pages/                          # 7 Dashboard Views (Overview, Upload, etc.)
+│       ├── App.jsx                         # Main Router
+│       ├── index.css                       # Tailwind CSS styling
+│       └── main.jsx                        # React root entrypoint
 ├── models/                                 # Serialized Machine Learning Models (Week 5)
 │   ├── kmeans_model.joblib                 (Fitted K-Means K=3 clusterer)
 │   ├── dbscan_model.joblib                 (Fitted DBSCAN density clusterer)
@@ -135,20 +172,12 @@ RouteRanker – AI-Powered Public Transit Route Optimization/
 │   │   ├── clustering_evaluation_metrics.json
 │   │   ├── classification_evaluation_metrics.json
 │   │   └── visualizations/                 (9 High-Resolution 300 DPI PNGs)
-│   │       ├── 01_kmeans_elbow_silhouette.png
-│   │       ├── 02_kmeans_cluster_projection.png
-│   │       ├── 03_dbscan_cluster_projection.png
-│   │       ├── 04_rf_vs_xgb_performance_comparison.png
-│   │       ├── 05_confusion_matrices.png
-│   │       ├── 06_feature_importance.png
-│   │       ├── 07_route_performance_predictions.png
-│   │       ├── 08_before_after_comparison.png
-│   │       └── 09_optimization_recommendation_summary.png
 │   ├── inference/                          # Week 6 Model predictions
 │   │   └── route_predictions.csv
 │   └── optimization/                       # Week 6 Operational recommendations
 │       ├── route_optimization_suggestions.csv
 │       └── before_after_comparison.csv
+├── run_backend.py                          # Single-command runner for FastAPI & React dashboard
 └── src/
     ├── __init__.py
     ├── data_loader.py                      # GTFS typed loader
@@ -176,7 +205,32 @@ RouteRanker – AI-Powered Public Transit Route Optimization/
 
 ---
 
-## How to Execute the Pipelines
+## How to Run the React Dashboard & FastAPI Backend
+
+### 1. Launch the Integrated Application (FastAPI + React Dashboard)
+Run the unified backend server from the project root:
+```powershell
+python run_backend.py
+```
+- Open your browser to **`http://127.0.0.1:8000`** to access the complete interactive React analytics dashboard.
+- Access the interactive OpenAPI / Swagger API docs at **`http://127.0.0.1:8000/docs`**.
+
+### 2. Full-Stack Development Mode (With Hot Reloading)
+If you wish to make live modifications to the React code with instant Hot Module Replacement:
+- **Terminal 1 (Backend API):**
+  ```powershell
+  python run_backend.py
+  ```
+- **Terminal 2 (Frontend Dev Server):**
+  ```powershell
+  cd frontend
+  npm run dev
+  ```
+- Access the Vite development server at **`http://localhost:5173`**.
+
+---
+
+## How to Execute Prior Milestones (Batch Pipelines)
 
 ### 1. Prerequisites
 Ensure Python 3.10+ is installed with required packages:
