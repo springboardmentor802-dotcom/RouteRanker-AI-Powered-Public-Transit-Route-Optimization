@@ -22,10 +22,18 @@ RouteRanker is an analytical decision-support prototype. It does not claim that 
 
 
 
+## Live dashboard
+
+**Open the deployed Delhi dashboard:**
+
+https://routeranker-delhi-dashboard-xsujcbg6n8fb2z9aymhsgu.streamlit.app/
+
+**Deployment repository:**
+
+https://github.com/KNikithaGoud/RouteRanker-Delhi-Dashboard
+
+---
 ## Project objectives
-
-
-
 - Validate Delhi GTFS routes, trips, stops, service calendars, and stop-time relationships.
 
 - Generate route-level features from scheduled service data.
