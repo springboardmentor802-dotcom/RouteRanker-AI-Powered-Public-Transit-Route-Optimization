@@ -1,9 +1,8 @@
 from __future__ import annotations
 import sys
 from pathlib import Path
-from tkinter import Image
 import numpy as np
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = Path(__file__).resolve().parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 import pandas as pd
@@ -28,8 +27,11 @@ from backend.pipeline_engine import (
 from pathlib import Path
 from PIL import Image
 import streamlit as st
-_ICON_PATH = Path(r"C:\Users\iamit\GitHub\RouteRanker-AI-Powered-Public-Transit-Route-Optimization\icon_r.ico")
-_PAGE_ICON = Image.open(_ICON_PATH) 
+_ICON_PATH = ROOT_DIR / "icon_r.ico"
+try:
+    _PAGE_ICON = Image.open(_ICON_PATH) if _ICON_PATH.exists() else "🚌"
+except Exception:
+    _PAGE_ICON = "🚌" 
 st.set_page_config(
     page_title="RouteRanker | AI Transit Optimization",
     page_icon=_PAGE_ICON,
@@ -520,7 +522,11 @@ elif page == "Route Clustering":
                     st.plotly_chart(style_fig(px.line(sweep_df, x="K", y="Inertia", markers=True, color_discrete_sequence=[CRIMSON]), "Elbow Method (Inertia)", height=320), use_container_width=True)
                 with sc2:
                     st.plotly_chart(style_fig(px.line(sweep_df, x="K", y="Silhouette_Score", markers=True, color_discrete_sequence=["#38BDF8"]), "Silhouette Score by K", height=320), use_container_width=True)
-            k_val = st.slider("Number of KMeans Clusters (K)", 2, 10, 7)
+            max_k = min(10, len(trained["data"]) - 1)
+            if max_k < 2:
+                st.info("At least 3 routes are required for KMeans clustering.")
+                st.stop()
+            k_val = st.slider("Number of KMeans Clusters (K)", 2, max_k, min(7, max_k))
             vals = trained["data"][chosen_feats].apply(pd.to_numeric, errors="coerce")
             mat = StandardScaler().fit_transform(SimpleImputer(strategy="median").fit_transform(vals))
             labels = KMeans(n_clusters=k_val, random_state=42, n_init=10).fit_predict(mat)
@@ -648,7 +654,8 @@ elif page == "Model Explorer":
     st.markdown("## Trained Model Explorer")
     tab_reg, tab_cls, tab_workflow = st.tabs(["Regression Models", "Classification Models", "Workflow"])
     with tab_reg:
-        st.success(f"Auto-selected Regression Model (Lowest CV RMSE): **{trained['selected_reg_name']}**")
+        selection_basis = "Lowest CV RMSE" if trained["reg_metrics"]["CV_RMSE_Mean"].notna().any() else "Lowest holdout RMSE"
+        st.success(f"Auto-selected Regression Model ({selection_basis}): **{trained['selected_reg_name']}**")
         st.dataframe(trained["reg_metrics"], use_container_width=True, hide_index=True)
         fig_rm = px.bar(
             trained["reg_metrics"], x="Model", y=["Holdout_RMSE", "CV_RMSE_Mean"],
@@ -672,7 +679,7 @@ elif page == "Model Explorer":
         st.markdown("### RouteRanker System Architecture & Workflow")
         wf_path = ROOT_DIR / "backend" / "architect.png"
         if not wf_path.exists():
-            wf_path = Path(r"C:\Users\iamit\GitHub\RouteRanker-AI-Powered-Public-Transit-Route-Optimization\backend\architect.png")
+            wf_path = ROOT_DIR / "backend" / "architect.png"
         if wf_path.exists():
             st.image(str(wf_path), caption="RouteRanker End-to-End Architecture & Workflow", use_container_width=True)
         else:

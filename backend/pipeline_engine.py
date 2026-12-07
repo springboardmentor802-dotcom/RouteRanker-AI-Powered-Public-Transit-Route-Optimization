@@ -282,14 +282,18 @@ def train_milestone3_models(
             "Holdout_MAE": round(hold_mae, 3),
             "Holdout_RMSE": round(hold_rmse, 3),
             "Holdout_R2": round(hold_r2, 4),
-            "CV_MAE_Mean": round(cv_mae, 3) if run_cv else round(hold_mae, 3),
-            "CV_MAE_Std": round(cv_mae_std, 3) if run_cv else 0.0,
-            "CV_RMSE_Mean": round(cv_rmse, 3) if run_cv else round(hold_rmse, 3),
-            "CV_R2_Mean": round(cv_r2, 4) if run_cv else round(hold_r2, 4),
+            # Keep CV fields missing when CV is disabled; holdout metrics have
+            # their own columns and must never be mislabeled as cross-validation.
+            "CV_MAE_Mean": round(cv_mae, 3) if run_cv else np.nan,
+            "CV_MAE_Std": round(cv_mae_std, 3) if run_cv else np.nan,
+            "CV_RMSE_Mean": round(cv_rmse, 3) if run_cv else np.nan,
+            "CV_R2_Mean": round(cv_r2, 4) if run_cv else np.nan,
         })
         fitted_reg[name] = pipe
 
-    reg_metrics_df = pd.DataFrame(reg_rows).sort_values(["CV_RMSE_Mean", "CV_MAE_Mean"]).reset_index(drop=True)
+    reg_metrics_df = pd.DataFrame(reg_rows)
+    sort_cols = ["CV_RMSE_Mean", "CV_MAE_Mean"] if run_cv else ["Holdout_RMSE", "Holdout_MAE"]
+    reg_metrics_df = reg_metrics_df.sort_values(sort_cols).reset_index(drop=True)
     selected_reg_name = str(reg_metrics_df.iloc[0]["Model"])
     selected_reg_model = fitted_reg[selected_reg_name]
     #Classification: Random Forest & XGBoost 
@@ -337,8 +341,8 @@ def train_milestone3_models(
             "Precision_Weighted": round(prec, 4),
             "Recall_Weighted": round(rec, 4),
             "Holdout_F1": round(f1, 4),
-            "CV_Accuracy": round(cv_acc, 4) if run_cv else round(acc, 4),
-            "CV_F1_Weighted": round(cv_f1, 4) if run_cv else round(f1, 4),
+            "CV_Accuracy": round(cv_acc, 4) if run_cv else np.nan,
+            "CV_F1_Weighted": round(cv_f1, 4) if run_cv else np.nan,
         })
         fitted_cls[name] = pipe
         confusion_matrices[name] = confusion_matrix(yc_test, pred_cls, labels=range(len(le.classes_)))
@@ -366,6 +370,10 @@ def run_week6_inference(
     max_cap_pct: float = 0.10,
 ) -> pd.DataFrame:
     """Run Week 6 inference on unseen holdout routes or full dataset."""
+    if not 0.0 <= threshold_pct <= 1.0:
+        raise ValueError("threshold_pct must be between 0 and 1.")
+    if not 0.0 <= max_cap_pct <= 1.0:
+        raise ValueError("max_cap_pct must be between 0 and 1.")
     data = trained["data"]
     if scope.startswith("Unseen"):
         inf = data.loc[trained["X_test_index"]].copy()
@@ -415,8 +423,10 @@ def run_week6_inference(
         ["High", "Medium"],
         default="Low",
     )
-    max_step = np.maximum(inf["Actual_Trips"] * max_cap_pct, 1.0)
-    movement = (inf["Predicted_Trips"] - inf["Actual_Trips"]).clip(-max_step, max_step)
+    # Trips are discrete counts. Floor the permitted movement so rounding
+    # cannot exceed the configured percentage cap (small routes may allow 0).
+    max_step = np.floor(inf["Actual_Trips"].clip(lower=0) * max_cap_pct)
+    movement = (inf["Predicted_Trips"] - inf["Actual_Trips"]).clip(lower=-max_step, upper=max_step)
     movement = movement.where(inf["Route_Status"] != "Balanced", 0.0)
     inf["Scenario_Trips_Capped"] = np.maximum(0.0, np.rint(inf["Actual_Trips"] + movement))
     inf["Scenario_Trip_Change"] = inf["Scenario_Trips_Capped"] - inf["Actual_Trips"]
