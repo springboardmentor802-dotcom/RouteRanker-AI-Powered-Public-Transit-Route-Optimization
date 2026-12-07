@@ -351,7 +351,10 @@ The effective upload and processing limits may also depend on the hosting platfo
 - Simulated frequency adjustments are scenario estimates, not guaranteed reductions in cost, vehicles, trips, or travel time.
 - Real deployment should be validated using passenger counts, GPS/AVL records, service reliability, vehicle capacity, and transit-operator feedback.
 
-##  Future Scope
+## ⚠️ Important Notes
+
+## Future Scope
+
 
 - Integrate passenger-count and vehicle-occupancy data.
 - Include real-time GPS / Automatic Vehicle Location (AVL) feeds.
