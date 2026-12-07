@@ -16,10 +16,22 @@ st.set_page_config(page_title="RouteRanker", layout="wide")
 st.title("RouteRanker - AI Transit Route Optimizer")
 st.caption("Identify inefficiencies, predict route performance, and simulate optimizations.")
 
+# 1. LOAD THE BENGALURU CSV
 try:
-    df = pd.read_csv("data/processed/route_recommendations.csv", encoding='utf-8')
+    df = pd.read_csv("data/processed/route_recommendations_bengaluru.csv", encoding='utf-8')
 except UnicodeDecodeError:
-    df = pd.read_csv("data/processed/route_recommendations.csv", encoding='latin1')
+    df = pd.read_csv("data/processed/route_recommendations_bengaluru.csv", encoding='latin1')
+except FileNotFoundError:
+    df = pd.read_csv("data/processed/route_recommendations.csv", encoding='utf-8')
+
+# Ensure route_id is string for all comparisons
+df["route_id"] = df["route_id"].astype(str)
+
+# Create a unified display name for dropdowns across the app
+if 'route_long_name' in df.columns:
+    df['display_name'] = df['route_id'].astype(str) + " - " + df['route_long_name'].astype(str)
+else:
+    df['display_name'] = df['route_id'].astype(str)
 
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Total routes", len(df))
@@ -51,6 +63,7 @@ with tab2:
     if os.path.exists("data/processed/stops_slim.csv") and os.path.exists("data/processed/shapes_slim.csv"):
         stops = pd.read_csv("data/processed/stops_slim.csv")
         shapes = pd.read_csv("data/processed/shapes_slim.csv")
+        shapes["route_id"] = shapes["route_id"].astype(str) 
         
         m = folium.Map(
             location=[12.9716, 77.5946],
@@ -126,8 +139,15 @@ with tab2:
 # --- TAB 3: OPTIMIZATION ---
 with tab3:
     st.subheader("Route Recommendations")
-    rid = st.selectbox("Choose a route", df["route_id"].tolist())
-    row = df[df["route_id"] == rid].iloc[0]
+    
+    selected_name = st.selectbox("Choose a route", df["display_name"].tolist())
+    row = df[df["display_name"] == selected_name].iloc[0]
+    
+    if 'route_long_name' in df.columns:
+        st.markdown(f"**Route ID:** `{row['route_id']}` | **Route Name:** `{row['route_long_name']}`")
+    else:
+        st.markdown(f"**Route ID:** `{row['route_id']}`")
+        
     st.markdown(f"**Performance:** `{row['performance']}` | **Cluster:** `{row['cluster']}`")
     st.write("Suggestions:", row.get("suggestions", "No suggestions available"))
 
@@ -136,18 +156,30 @@ with tab4:
     st.subheader("Why did the AI predict this? (SHAP)")
     try:
         model = joblib.load("models/xgb.pkl")
-        scaler = joblib.load("models/scaler.pkl")
         feature_cols = joblib.load("models/feature_columns.pkl")
         
-        rid = st.selectbox("Select Route", df["route_id"].tolist(), key="shap_route")
-        row = df[df["route_id"] == rid].iloc[0]
-        X = row[feature_cols].values.reshape(1, -1).astype(float)
-        X_scaled = scaler.transform(X)
-        pred_class = model.predict(X_scaled)[0]
+        # Load the EXACT numpy array the model was trained on
+        X_scaled = np.load("data/processed/X_scaled_bengaluru.npy")
         
-        st.write(f"Predicted Performance: **{row['performance']}**")
+        selected_name = st.selectbox("Select Route", df["display_name"].tolist(), key="shap_route")
+        
+        # Get the actual route_id from the selection
+        rid = df[df["display_name"] == selected_name]["route_id"].iloc[0]
+        route_ids = df["route_id"].tolist()
+        
+        # Find index of this route
+        try:
+            idx = route_ids.index(rid)
+        except ValueError:
+            idx = 0 
+            
+        X_row = X_scaled[idx].reshape(1, -1)
+        pred_class = model.predict(X_row)[0]
+        
+        st.write(f"Predicted Performance: **{df[df['route_id'] == rid]['performance'].iloc[0]}**")
+        
         explainer = shap.TreeExplainer(model)
-        shap_values = explainer.shap_values(X_scaled)
+        shap_values = explainer.shap_values(X_row)
         
         if isinstance(shap_values, list):
             vals = shap_values[pred_class][0]
@@ -160,27 +192,40 @@ with tab4:
         feature_importance = pd.DataFrame({
             'Feature': feature_cols,
             'SHAP Value': vals
-        }).sort_values(by='SHAP Value', key=abs, ascending=False).head(5)
+        }).sort_values(by='SHAP Value', key=abs, ascending=False).head(8)
         
         fig = px.bar(feature_importance, x='SHAP Value', y='Feature', orientation='h',
                      color='SHAP Value', color_continuous_scale='RdBu')
         st.plotly_chart(fig, use_container_width=True)
     except Exception as e:
-        st.error(f"SHAP Error: {e}")
+        st.error(f"⚠️ SHAP Error: {e}")
 
 # --- TAB 5: SIMULATION ---
 with tab5:
     st.subheader("Simulate Route Changes (What-If Analysis)")
     try:
         model = joblib.load("models/xgb.pkl")
-        scaler = joblib.load("models/scaler.pkl")
         feature_cols = joblib.load("models/feature_columns.pkl")
         le = joblib.load("models/label_encoder.pkl")
         
-        sim_rid = st.selectbox("Select a route", df["route_id"].tolist(), key="sim_route")
-        base_row = df[df["route_id"] == sim_rid].iloc[0].copy()
+        # Load the EXACT numpy array
+        X_scaled = np.load("data/processed/X_scaled_bengaluru.npy")
         
-        original_trips = int(base_row["trip_count"])
+        selected_name = st.selectbox("Select a route", df["display_name"].tolist(), key="sim_route")
+        
+        # Get the actual route_id from the selection
+        sim_rid = df[df["display_name"] == selected_name]["route_id"].iloc[0]
+        route_ids = df["route_id"].tolist()
+        
+        try:
+            idx = route_ids.index(sim_rid)
+        except ValueError:
+            idx = 0
+            
+        base_features = X_scaled[idx].reshape(1, -1)
+        
+        original_trips = int(df[df["route_id"] == sim_rid]["trip_count"].iloc[0])
+        
         new_trips = st.slider(
             "Adjust Trip Frequency", 
             min_value=max(1, int(original_trips * 0.5)), 
@@ -188,14 +233,13 @@ with tab5:
             value=original_trips
         )
         
-        base_features = base_row[feature_cols].values.reshape(1, -1).astype(float)
         new_features = base_features.copy()
         if "trip_count" in feature_cols:
-            idx = feature_cols.index("trip_count")
-            new_features[0, idx] = new_trips
+            idx_tc = feature_cols.index("trip_count")
+            new_features[0, idx_tc] = new_trips 
         
-        base_pred = le.inverse_transform(model.predict(scaler.transform(base_features)))[0]
-        new_pred = le.inverse_transform(model.predict(scaler.transform(new_features)))[0]
+        base_pred = le.inverse_transform(model.predict(base_features))[0]
+        new_pred = le.inverse_transform(model.predict(new_features))[0]
         
         col1, col2, col3 = st.columns(3)
         col1.metric("Original Trips", original_trips)
@@ -214,7 +258,7 @@ with tab5:
         fig.update_layout(title="Original vs Simulated Status", yaxis={'visible': False}, barmode='group')
         st.plotly_chart(fig, use_container_width=True)
     except Exception as e:
-        st.error(f"Simulation Error: {e}")
+        st.error(f"⚠️ Simulation Error: {e}")
 
 # --- TAB 6: UPLOAD NEW CITY ---
 with tab6:
@@ -317,4 +361,4 @@ with tab7:
         st.plotly_chart(fig, use_container_width=True)
         
     except Exception as e:
-        st.error(f"Insights Error: {e}")
+        st.error(f"⚠️ Insights Error: {e}")
